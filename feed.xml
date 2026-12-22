@@ -3,22 +3,9 @@
   <title>Perspectives</title>
   <subtitle>A collection of metadata: perspectives shared by individuals through written works.</subtitle>
   <id>https://gabblinganalyst.github.io/perspectives/</id>
-  <updated>2026-12-22T12:34:19Z</updated>
+  <updated>2026-12-22T12:58:15Z</updated>
   <link href="https://gabblinganalyst.github.io/perspectives/" rel="alternate" type="text/html" />
   <link href="https://gabblinganalyst.github.io/perspectives/feed.xml" rel="self" type="application/atom+xml" />
-  <entry>
-    <id>https://ivanleo.com/blog/letter-to-my-sister</id>
-    <title>Turning 30: A Letter to My Sister Lessons I've learned turning 30, written as a letter to my sister. — Ivan Leo</title>
-    <link href="https://ivanleo.com/blog/letter-to-my-sister" rel="alternate" type="text/html" />
-    <updated>2026-12-22T00:00:00Z</updated>
-    <published>2026-12-22T00:00:00Z</published>
-    <author>
-      <name>Ivan Leo</name>
-      <uri>https://ivanleo.com/blog</uri>
-    </author>
-    <category term="Technology builder" />
-    <summary type="text">Ivan Leo (Technology builder).</summary>
-  </entry>
   <entry>
     <id>https://borischerny.com/ai/2026/12/21/software-singularity.html</id>
     <title>We are entering the software singularity — Boris Cherny</title>
@@ -30,7 +17,7 @@
       <uri>https://borischerny.com/</uri>
     </author>
     <category term="Technology builder" />
-    <summary type="text">Boris Cherny (Technology builder). In 1948, the era of software began. Starting with machine code, we began to program by loading virtual instructions into a computer’s memory rather than using physical punch cards and switches as we had done in the decades prior. We then built the first high level languages.…</summary>
+    <summary type="text">Boris Cherny (Boris Cherny's Blog).</summary>
   </entry>
   <entry>
     <id>https://snscratchpad.com/posts/the-asymmetry-of-fire/</id>
@@ -44,7 +31,7 @@
     </author>
     <category term="Technology researcher" />
     <category term="Technology builder" />
-    <summary type="text">Satya Nadella (Technology researcher, Technology builder). Jamie Dimon recently compared paying frontier AI labs for cyber defense to “buying a fire extinguisher from the arsonists.” I’ve been reflecting on that, and I understand his frustration. In fact, it gets at one of my biggest concerns: As AI advances, are we breaking more…</summary>
+    <summary type="text">Satya Nadella (sn scratchpad).</summary>
   </entry>
   <entry>
     <id>https://eugeneyan.com/speaking/neurips-2026</id>
@@ -58,7 +45,7 @@
     </author>
     <category term="Technology builder" />
     <category term="Technology researcher" />
-    <summary type="text">Eugene Yan (Technology builder, Technology researcher). The nuance behind an aggregated eval score, and where evals go next.</summary>
+    <summary type="text">Eugene Yan (eugeneyan).</summary>
   </entry>
   <entry>
     <id>https://snscratchpad.com/posts/two-frontiers-of-intelligence/</id>
@@ -72,7 +59,7 @@
     </author>
     <category term="Technology researcher" />
     <category term="Technology builder" />
-    <summary type="text">Satya Nadella (Technology researcher, Technology builder). There are two frontiers we need to pursue: the frontier of building intelligence, and the frontier of building with intelligence. After all, building a frontier economy requires more than a datacenter full of geniuses! There’s a lot of debate right now about the first frontier…</summary>
+    <summary type="text">Satya Nadella (sn scratchpad).</summary>
   </entry>
   <entry>
     <id>https://felixrieseberg.com/the-slop-machine-is-a-great-editor/</id>
@@ -85,7 +72,7 @@
       <uri>https://felixrieseberg.com/#posts</uri>
     </author>
     <category term="Technology builder" />
-    <summary type="text">Felix Rieseberg (Technology builder). Even though LLMs still write the textural equivalent of elevator music, you can use them as excellent editors to fix your writing. In this post: How to improve your writing.</summary>
+    <summary type="text">Felix Rieseberg (Felix Rieseberg).</summary>
   </entry>
   <entry>
     <id>https://eugeneyan.com/writing/public-evals</id>
@@ -99,7 +86,7 @@
     </author>
     <category term="Technology builder" />
     <category term="Technology researcher" />
-    <summary type="text">Eugene Yan (Technology builder, Technology researcher). How benchmarks are built, the bugs they have, and hot takes on what should change.</summary>
+    <summary type="text">Eugene Yan (eugeneyan).</summary>
   </entry>
   <entry>
     <id>https://carlkolon.com/2026/11/21/careers-age-of-ai/</id>
@@ -113,7 +100,7 @@
     </author>
     <category term="Technology builder" />
     <category term="Technology researcher" />
-    <summary type="text">Carl Kolon (Technology builder, Technology researcher). What should you focus on to have a successful career in the presence of powerful AI?</summary>
+    <summary type="text">Carl Kolon (Carl Kolon's Blog).</summary>
   </entry>
   <entry>
     <id>https://x.com/paw_lean/status/2117718865509863687</id>
@@ -127,7 +114,7 @@
     </author>
     <category term="Technology builder" />
     <category term="Technology seller" />
-    <summary type="text">Pauline Bakhtiari (Pawlean) (Technology builder, Technology seller). Pauline shares a moment from OpenAI DevDay Exchange with the London developer community.</summary>
+    <summary type="text">Pauline Bakhtiari (Pawlean) (The Internet of Pauline Bakhtiari).</summary>
   </entry>
   <entry>
     <id>https://felixrieseberg.com/hunger-beats-tenure-advice-for-junior-engineers/</id>
@@ -140,6 +127,6 @@
       <uri>https://felixrieseberg.com/#posts</uri>
     </author>
     <category term="Technology builder" />
-    <summary type="text">Felix Rieseberg (Technology builder). The coding interview is dead, at least for my team at Anthropic. I've seen enough to know that it no longer provides signal. I have a spicily optimistic take: I think there's a huge opportunity for junior engineers.</summary>
+    <summary type="text">Felix Rieseberg (Felix Rieseberg).</summary>
   </entry>
 </feed>

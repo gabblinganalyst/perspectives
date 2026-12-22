@@ -1,6 +1,6 @@
 # Perspectives
 
-![Last updated 2026-12-22 19:10:05 SGT](badges/last-updated-2026-12-22.svg)
+![Last updated 2026-12-22 20:08:36 SGT](badges/last-updated-2026-12-22.svg)
 
 ## Disclaimer
 
@@ -20,8 +20,6 @@ The written works of [8](https://gabblinganalyst.github.io/perspectives/#writers
     * Structured Writers JSON: [`data/writers.json`](https://gabblinganalyst.github.io/perspectives/data/writers.json)
     * LLM Agent Guide: [`llms.txt`](https://gabblinganalyst.github.io/perspectives/llms.txt)
 
-## Appendix
+## Footnote
 
-* If a request for correction or a request for removal is needed, then: 1. Open an [issue](https://github.com/gabblinganalyst/perspectives/issues/new), or 2. Send an email to [gabblinganalyst@gmail.com](mailto:gabblinganalyst@gmail.com).
-* Table: [Writers](https://gabblinganalyst.github.io/perspectives/#writers)
-* Note: "Technology Perspectives" indexes written works published in the past 56 days.
+If a request for correction or a request for removal is needed, then: 1. Open an [issue](https://github.com/gabblinganalyst/perspectives/issues/new), or 2. Send an email to [gabblinganalyst@gmail.com](mailto:gabblinganalyst@gmail.com).

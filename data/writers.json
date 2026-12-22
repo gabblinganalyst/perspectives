@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_sgt": "2026-12-22 21:08:43",
-  "total_writers": 17,
+  "generated_at_sgt": "2026-12-22 22:16:34",
+  "total_writers": 20,
   "allowed_role_categories": [
     "Technology financier",
     "Technology researcher",
@@ -90,6 +90,20 @@
       ]
     },
     {
+      "id": "elad_gil",
+      "name": "Elad Gil",
+      "blog_name": "Elad Blog",
+      "blog_url": "https://blog.eladgil.com/",
+      "technology_ecosystem_role_category": "Technology financier, Technology builder",
+      "tier": "RSS_ATOM",
+      "endpoint_url": "https://blog.eladgil.com/feed",
+      "primary_role": "Technology financier",
+      "roles": [
+        "Technology financier",
+        "Technology builder"
+      ]
+    },
+    {
       "id": "eugene_yan",
       "name": "Eugene Yan",
       "blog_name": "eugeneyan",
@@ -154,6 +168,34 @@
       "primary_role": "Technology builder",
       "roles": [
         "Technology builder"
+      ]
+    },
+    {
+      "id": "marc_andreessen",
+      "name": "Marc Andreessen",
+      "blog_name": "Marc Andreessen Substack",
+      "blog_url": "https://pmarca.substack.com/",
+      "technology_ecosystem_role_category": "Technology financier, Technology builder",
+      "tier": "RSS_ATOM",
+      "endpoint_url": "https://pmarca.substack.com/feed",
+      "primary_role": "Technology financier",
+      "roles": [
+        "Technology financier",
+        "Technology builder"
+      ]
+    },
+    {
+      "id": "patrick_collison",
+      "name": "Patrick Collison",
+      "blog_name": "Patrick Collison",
+      "blog_url": "https://patrickcollison.com/dispatches",
+      "technology_ecosystem_role_category": "Technology builder, Technology financier",
+      "tier": "STATIC_HTML",
+      "endpoint_url": "https://patrickcollison.com/dispatches",
+      "primary_role": "Technology builder",
+      "roles": [
+        "Technology builder",
+        "Technology financier"
       ]
     },
     {

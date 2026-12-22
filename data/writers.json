@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "generated_at_sgt": "2026-12-22 15:08:43",
+  "total_writers": 8,
+  "allowed_role_categories": [
+    "Technology financier",
+    "Technology researcher",
+    "Technology builder",
+    "Technology seller"
+  ],
+  "writers": [
+    {
+      "id": "sh_reya",
+      "name": "Shreya Shankar",
+      "blog_name": "Shreya Shankar's Blog",
+      "blog_url": "https://www.sh-reya.com/blog",
+      "verification_url": "https://www.sh-reya.com/",
+      "technology_ecosystem_role_category": "Technology researcher, Technology builder",
+      "tier": "RSS_ATOM",
+      "endpoint_url": "https://www.sh-reya.com/rss.xml",
+      "primary_role": "Technology researcher",
+      "roles": [
+        "Technology researcher",
+        "Technology builder"
+      ]
+    },
+    {
+      "id": "boris_cherny",
+      "name": "Boris Cherny",
+      "blog_name": "Boris Cherny's Blog",
+      "blog_url": "https://borischerny.com/",
+      "verification_url": "https://borischerny.com/about/",
+      "technology_ecosystem_role_category": "Technology builder",
+      "tier": "RSS_ATOM",
+      "endpoint_url": "https://borischerny.com/feed.xml",
+      "primary_role": "Technology builder",
+      "roles": [
+        "Technology builder"
+      ]
+    },
+    {
+      "id": "sn_scratchpad",
+      "name": "sn scratchpad",
+      "blog_name": "sn scratchpad",
+      "blog_url": "https://snscratchpad.com/",
+      "verification_url": "https://snscratchpad.com/",
+      "technology_ecosystem_role_category": "Technology researcher, Technology builder",
+      "tier": "RSS_ATOM",
+      "endpoint_url": "https://snscratchpad.com/index.xml",
+      "primary_role": "Technology researcher",
+      "roles": [
+        "Technology researcher",
+        "Technology builder"
+      ]
+    },
+    {
+      "id": "carl_kolon",
+      "name": "Carl Kolon",
+      "blog_name": "Carl Kolon's Blog",
+      "blog_url": "https://carlkolon.com/blog/",
+      "verification_url": "https://carlkolon.com/about/",
+      "technology_ecosystem_role_category": "Technology builder, Technology researcher",
+      "tier": "RSS_ATOM",
+      "endpoint_url": "https://carlkolon.com/feed.xml",
+      "primary_role": "Technology builder",
+      "roles": [
+        "Technology builder",
+        "Technology researcher"
+      ]
+    },
+    {
+      "id": "paul_graham",
+      "name": "Paul Graham",
+      "blog_name": "Paul Graham's Essays",
+      "blog_url": "https://paulgraham.com/",
+      "verification_url": "https://paulgraham.com/bio.html",
+      "technology_ecosystem_role_category": "Technology financier, Technology builder",
+      "tier": "STATIC_HTML",
+      "endpoint_url": "https://paulgraham.com/articles.html",
+      "primary_role": "Technology financier",
+      "roles": [
+        "Technology financier",
+        "Technology builder"
+      ]
+    },
+    {
+      "id": "pauline_bakhtiari",
+      "name": "Pauline Bakhtiari (Pawlean)",
+      "blog_name": "The Internet of Pauline Bakhtiari",
+      "blog_url": "https://www.pawlean.com/",
+      "verification_url": "https://www.pawlean.com/pawlean",
+      "technology_ecosystem_role_category": "Technology builder, Technology seller",
+      "tier": "RSS_ATOM",
+      "endpoint_url": "https://www.pawlean.com/feed",
+      "primary_role": "Technology builder",
+      "roles": [
+        "Technology builder",
+        "Technology seller"
+      ]
+    },
+    {
+      "id": "lauren_tan",
+      "name": "Lauren Tan",
+      "blog_name": "no.lol",
+      "blog_url": "https://www.no.lol/",
+      "verification_url": "https://www.no.lol/",
+      "technology_ecosystem_role_category": "Technology builder",
+      "tier": "RSS_ATOM",
+      "endpoint_url": "https://www.no.lol/rss.xml",
+      "primary_role": "Technology builder",
+      "roles": [
+        "Technology builder"
+      ]
+    },
+    {
+      "id": "brian_chew",
+      "name": "Brian Chew",
+      "blog_name": "Brian Chew — Writing",
+      "blog_url": "https://bchewy.com/blog/",
+      "verification_url": "https://bchewy.com/",
+      "technology_ecosystem_role_category": "Technology builder",
+      "tier": "RSS_ATOM",
+      "endpoint_url": "https://bchewy.com/blog/feed.xml",
+      "primary_role": "Technology builder",
+      "roles": [
+        "Technology builder"
+      ]
+    }
+  ]
+}

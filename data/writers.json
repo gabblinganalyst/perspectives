@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_sgt": "2026-12-22 20:12:41",
-  "total_writers": 8,
+  "generated_at_sgt": "2026-12-22 20:34:03",
+  "total_writers": 17,
   "allowed_role_categories": [
     "Technology financier",
     "Technology researcher",
@@ -9,6 +9,46 @@
     "Technology seller"
   ],
   "writers": [
+    {
+      "id": "addy_osmani",
+      "name": "Addy Osmani",
+      "blog_name": "Addy Osmani's Blog",
+      "blog_url": "https://addyosmani.com/blog/",
+      "technology_ecosystem_role_category": "Technology builder",
+      "tier": "RSS_ATOM",
+      "endpoint_url": "https://addyosmani.com/rss.xml",
+      "primary_role": "Technology builder",
+      "roles": [
+        "Technology builder"
+      ]
+    },
+    {
+      "id": "ado_kukic",
+      "name": "Ado Kukic",
+      "blog_name": "ado complete",
+      "blog_url": "https://adocomplete.com/#writings",
+      "technology_ecosystem_role_category": "Technology builder, Technology seller",
+      "tier": "RSS_ATOM",
+      "endpoint_url": "https://adocomplete.com/rss.xml",
+      "primary_role": "Technology builder",
+      "roles": [
+        "Technology builder",
+        "Technology seller"
+      ]
+    },
+    {
+      "id": "anthony_morris",
+      "name": "Anthony Morris",
+      "blog_name": "Anthony Morris — Words",
+      "blog_url": "https://anthonymorris.dev/words",
+      "technology_ecosystem_role_category": "Technology builder",
+      "tier": "STATIC_HTML",
+      "endpoint_url": "https://anthonymorris.dev/words",
+      "primary_role": "Technology builder",
+      "roles": [
+        "Technology builder"
+      ]
+    },
     {
       "id": "boris_cherny",
       "name": "Boris Cherny",
@@ -47,6 +87,60 @@
       "roles": [
         "Technology builder",
         "Technology researcher"
+      ]
+    },
+    {
+      "id": "eugene_yan",
+      "name": "Eugene Yan",
+      "blog_name": "eugeneyan",
+      "blog_url": "https://eugeneyan.com/writing",
+      "technology_ecosystem_role_category": "Technology builder, Technology researcher",
+      "tier": "RSS_ATOM",
+      "endpoint_url": "https://eugeneyan.com/rss/",
+      "primary_role": "Technology builder",
+      "roles": [
+        "Technology builder",
+        "Technology researcher"
+      ]
+    },
+    {
+      "id": "felix_rieseberg",
+      "name": "Felix Rieseberg",
+      "blog_name": "Felix Rieseberg",
+      "blog_url": "https://felixrieseberg.com/#posts",
+      "technology_ecosystem_role_category": "Technology builder",
+      "tier": "RSS_ATOM",
+      "endpoint_url": "https://felixrieseberg.com/rss/",
+      "primary_role": "Technology builder",
+      "roles": [
+        "Technology builder"
+      ]
+    },
+    {
+      "id": "fuzhao_xue",
+      "name": "Fuzhao Xue",
+      "blog_name": "Fuzhao Xue's Blog Space",
+      "blog_url": "https://xuefuzhao.notion.site/Fuzhao-Xue-s-Blog-Space-01103bd34d2f465ba90198d8ecd08cf0",
+      "technology_ecosystem_role_category": "Technology researcher, Technology builder",
+      "tier": "STATIC_HTML",
+      "endpoint_url": "https://xuefuzhao.notion.site/Fuzhao-Xue-s-Blog-Space-01103bd34d2f465ba90198d8ecd08cf0",
+      "primary_role": "Technology researcher",
+      "roles": [
+        "Technology researcher",
+        "Technology builder"
+      ]
+    },
+    {
+      "id": "ivan_leo",
+      "name": "Ivan Leo",
+      "blog_name": "Ivan Leo's Blog",
+      "blog_url": "https://ivanleo.com/blog",
+      "technology_ecosystem_role_category": "Technology builder",
+      "tier": "STATIC_HTML",
+      "endpoint_url": "https://ivanleo.com/blog",
+      "primary_role": "Technology builder",
+      "roles": [
+        "Technology builder"
       ]
     },
     {
@@ -116,6 +210,33 @@
       "roles": [
         "Technology researcher",
         "Technology builder"
+      ]
+    },
+    {
+      "id": "sunnie_kapar",
+      "name": "Sunnie Kapar",
+      "blog_name": "Sunnie Kapar",
+      "blog_url": "https://sunniekapar.com/",
+      "technology_ecosystem_role_category": "Technology builder",
+      "tier": "STATIC_HTML",
+      "endpoint_url": "https://sunniekapar.com/",
+      "primary_role": "Technology builder",
+      "roles": [
+        "Technology builder"
+      ]
+    },
+    {
+      "id": "thor_schaeff",
+      "name": "Thor Schaeff",
+      "blog_name": "Thor's Blog",
+      "blog_url": "https://thorweb.dev/blog/introduction",
+      "technology_ecosystem_role_category": "Technology builder, Technology seller",
+      "tier": "STATIC_HTML",
+      "endpoint_url": "https://thorweb.dev/blog/introduction",
+      "primary_role": "Technology builder",
+      "roles": [
+        "Technology builder",
+        "Technology seller"
       ]
     }
   ]

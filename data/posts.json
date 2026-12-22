@@ -1,10 +1,23 @@
 {
   "schema_version": 1,
-  "generated_at_sgt": "2026-12-22 20:12:41",
+  "generated_at_sgt": "2026-12-22 20:34:03",
   "window_start_sgt": "2026-10-27",
   "window_end_sgt": "2026-12-22",
-  "total_posts": 5,
+  "total_posts": 10,
   "posts": [
+    {
+      "url": "https://ivanleo.com/blog/letter-to-my-sister",
+      "title": "Turning 30: A Letter to My Sister Lessons I've learned turning 30, written as a letter to my sister.",
+      "writer_id": "ivan_leo",
+      "writer_name": "Ivan Leo",
+      "blog_name": "Ivan Leo's Blog",
+      "blog_url": "https://ivanleo.com/blog",
+      "technology_ecosystem_role_category": "Technology builder",
+      "published_at": "2026-12-22T00:00:00Z",
+      "published_date": "2026-12-22",
+      "summary": "",
+      "first_seen_at_sgt": "2026-12-22 20:34:03"
+    },
     {
       "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
       "title": "We are entering the software singularity",
@@ -32,6 +45,19 @@
       "first_seen_at_sgt": "2026-12-22 14:46:02"
     },
     {
+      "url": "https://eugeneyan.com/speaking/neurips-2026",
+      "title": "NeurIPS 2026 Keynote - Evals: The Rest of the Iceberg and Horizons to Explore",
+      "writer_id": "eugene_yan",
+      "writer_name": "Eugene Yan",
+      "blog_name": "eugeneyan",
+      "blog_url": "https://eugeneyan.com/writing",
+      "technology_ecosystem_role_category": "Technology builder, Technology researcher",
+      "published_at": "2026-12-12T00:00:00Z",
+      "published_date": "2026-12-12",
+      "summary": "The nuance behind an aggregated eval score, and where evals go next.",
+      "first_seen_at_sgt": "2026-12-22 20:34:03"
+    },
+    {
       "url": "https://snscratchpad.com/posts/two-frontiers-of-intelligence/",
       "title": "The Two Frontiers of Intelligence",
       "writer_id": "sn_scratchpad",
@@ -43,6 +69,32 @@
       "published_date": "2026-12-06",
       "summary": "There are two frontiers we need to pursue: the frontier of building intelligence, and the frontier of building with intelligence. After all, building a frontier economy requires more than a datacenter full of geniuses! There’s a lot of debate right now about the first frontier…",
       "first_seen_at_sgt": "2026-12-22 14:46:02"
+    },
+    {
+      "url": "https://felixrieseberg.com/the-slop-machine-is-a-great-editor/",
+      "title": "The slop machine is a great editor",
+      "writer_id": "felix_rieseberg",
+      "writer_name": "Felix Rieseberg",
+      "blog_name": "Felix Rieseberg",
+      "blog_url": "https://felixrieseberg.com/#posts",
+      "technology_ecosystem_role_category": "Technology builder",
+      "published_at": "2026-12-04T19:01:02Z",
+      "published_date": "2026-12-04",
+      "summary": "Even though LLMs still write the textural equivalent of elevator music, you can use them as excellent editors to fix your writing. In this post: How to improve your writing.",
+      "first_seen_at_sgt": "2026-12-22 20:34:03"
+    },
+    {
+      "url": "https://eugeneyan.com/writing/public-evals",
+      "title": "Lessons from 12 Evals: Where They Break and What to Measure Instead",
+      "writer_id": "eugene_yan",
+      "writer_name": "Eugene Yan",
+      "blog_name": "eugeneyan",
+      "blog_url": "https://eugeneyan.com/writing",
+      "technology_ecosystem_role_category": "Technology builder, Technology researcher",
+      "published_at": "2026-11-22T00:00:00Z",
+      "published_date": "2026-11-22",
+      "summary": "How benchmarks are built, the bugs they have, and hot takes on what should change.",
+      "first_seen_at_sgt": "2026-12-22 20:34:03"
     },
     {
       "url": "https://carlkolon.com/2026/11/21/careers-age-of-ai/",
@@ -69,6 +121,19 @@
       "published_date": "2026-11-03",
       "summary": "Pauline shares a moment from OpenAI DevDay Exchange with the London developer community.",
       "first_seen_at_sgt": "2026-12-22 14:46:02"
+    },
+    {
+      "url": "https://felixrieseberg.com/hunger-beats-tenure-advice-for-junior-engineers/",
+      "title": "Hunger beats tenure: Advice for junior engineers",
+      "writer_id": "felix_rieseberg",
+      "writer_name": "Felix Rieseberg",
+      "blog_name": "Felix Rieseberg",
+      "blog_url": "https://felixrieseberg.com/#posts",
+      "technology_ecosystem_role_category": "Technology builder",
+      "published_at": "2026-10-27T21:38:50Z",
+      "published_date": "2026-10-27",
+      "summary": "The coding interview is dead, at least for my team at Anthropic. I've seen enough to know that it no longer provides signal. I have a spicily optimistic take: I think there's a huge opportunity for junior engineers.",
+      "first_seen_at_sgt": "2026-12-22 20:34:03"
     }
   ]
 }

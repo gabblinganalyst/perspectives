@@ -2,9 +2,9 @@
 
 > A collection of metadata: perspectives shared by individuals through written works.
 
-Last updated: 2026-12-22 20:12:41 SGT
-Writers in scope: 8
-Indexed works: 5
+Last updated: 2026-12-22 20:34:03 SGT
+Writers in scope: 17
+Indexed works: 10
 
 ## Machine-Readable Endpoints
 
@@ -15,11 +15,20 @@ Indexed works: 5
 
 ## Writers
 
+- Addy Osmani: https://addyosmani.com/blog/
+- Ado Kukic: https://adocomplete.com/#writings
+- Anthony Morris: https://anthonymorris.dev/words
 - Boris Cherny: https://borischerny.com/
 - Brian Chew: https://bchewy.com/blog/
 - Carl Kolon: https://carlkolon.com/blog/
+- Eugene Yan: https://eugeneyan.com/writing
+- Felix Rieseberg: https://felixrieseberg.com/#posts
+- Fuzhao Xue: https://xuefuzhao.notion.site/Fuzhao-Xue-s-Blog-Space-01103bd34d2f465ba90198d8ecd08cf0
+- Ivan Leo: https://ivanleo.com/blog
 - Lauren Tan: https://www.no.lol/
 - Paul Graham: https://paulgraham.com/
 - Pauline Bakhtiari (Pawlean): https://www.pawlean.com/
 - Satya Nadella: https://snscratchpad.com/
 - Shreya Shankar: https://www.sh-reya.com/blog
+- Sunnie Kapar: https://sunniekapar.com/
+- Thor Schaeff: https://thorweb.dev/blog/introduction

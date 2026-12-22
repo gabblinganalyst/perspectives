@@ -55,21 +55,11 @@
   color: var(--stark-black);
   border-bottom: 1.5px solid rgba(26, 26, 26, 0.15);
   padding-bottom: 0.3rem;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-}
-.section-count {
-  font-size: 0.78rem;
-  font-weight: 500;
-  color: #777;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
 }
 .publication-list { display: flex; flex-direction: column; gap: 0.5rem; }
 .publication-item {
   display: flex;
-  align-items: flex-start;
+  align-items: center;
   gap: 0.9rem;
   padding: 0.85rem 1.05rem;
   background-color: #ffffff;
@@ -96,7 +86,6 @@
   font-size: 0.78rem;
   font-weight: 600;
   color: #555;
-  margin-top: 2px;
 }
 .publication-content { flex: 1; min-width: 0; }
 .post-meta {
@@ -104,7 +93,8 @@
   align-items: center;
   flex-wrap: wrap;
   gap: 0.4rem;
-  margin-bottom: 0.3rem;
+  margin-bottom: 0.1rem;
+  line-height: 1.2;
   font-size: 0.78rem;
   font-weight: 500;
   color: #666;
@@ -114,7 +104,16 @@
 .meta-blog a {
   font-size: 0.78rem;
   font-weight: 500;
+  color: #666;
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+.meta-blog a:hover,
+.meta-blog a:active,
+.meta-blog a:focus-visible {
   color: var(--vibrant-blue);
+  text-decoration: underline;
+  text-underline-offset: 2px;
 }
 .publication-title {
   font-size: 1.02rem;
@@ -126,8 +125,11 @@
   color: var(--stark-black);
   font-weight: 600;
   text-decoration: none;
+  transition: color 0.15s ease;
 }
-.publication-title a:hover {
+.publication-title a:hover,
+.publication-title a:active,
+.publication-title a:focus-visible {
   color: var(--vibrant-blue);
   text-decoration: underline;
   text-underline-offset: 2px;
@@ -236,14 +238,13 @@
     <article class="card">
       <header id="page-header">
         <h1>Perspectives</h1>
-        <div class="metric-label publication-date">Last updated: 2026-12-22 20:08:36 SGT</div>
+        <div class="metric-label publication-date">Last updated: 2026-12-22 20:09:57 SGT</div>
         <p class="intro-copy">A collection of metadata: perspectives shared by individuals through written works.</p>
       </header>
 
       <section class="section-block" id="recent-works">
         <div class="section-header">
           <span>Recently Published Written Works</span>
-          <span class="section-count">5 works</span>
         </div>
         <div class="publication-list">
           <div class="publication-item">

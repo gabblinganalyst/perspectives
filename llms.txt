@@ -1,8 +1,8 @@
 # Perspectives
 
-> A collection of metadata of perspectives by individuals. This collection is meant to be read by people and programmable agents.
+> A collection of metadata: perspectives shared by individuals through written works.
 
-Published: 2026-12-22 17:27:25 SGT
+Last updated: 2026-12-22 17:33:57 SGT
 Writers in scope: 8
 Indexed works: 5
 

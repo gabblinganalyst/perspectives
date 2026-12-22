@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at_sgt": "2026-12-22 22:30:01",
-  "window_start_sgt": "2026-10-27",
-  "window_end_sgt": "2026-12-22",
-  "total_posts": 19,
+  "generated_at_sgt": "2026-12-23 00:16:55",
+  "window_start_sgt": "2026-10-28",
+  "window_end_sgt": "2026-12-23",
+  "total_posts": 18,
   "posts": [
     {
       "url": "https://ivanleo.com/blog/letter-to-my-sister",
@@ -220,18 +220,6 @@
       "published_at": "2026-10-31T00:00:00Z",
       "published_date": "2026-10-31",
       "first_seen_at_sgt": "2026-12-22 22:16:34"
-    },
-    {
-      "url": "https://felixrieseberg.com/hunger-beats-tenure-advice-for-junior-engineers/",
-      "title": "Hunger beats tenure: Advice for junior engineers",
-      "writer_id": "felix_rieseberg",
-      "writer_name": "Felix Rieseberg",
-      "blog_name": "Felix Rieseberg",
-      "blog_url": "https://felixrieseberg.com/#posts",
-      "technology_ecosystem_role_category": "Technology builder",
-      "published_at": "2026-10-27T21:38:50Z",
-      "published_date": "2026-10-27",
-      "first_seen_at_sgt": "2026-12-22 20:34:03"
     }
   ]
 }

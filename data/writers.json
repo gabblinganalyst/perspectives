@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_sgt": "2026-12-22 15:33:56",
+  "generated_at_sgt": "2026-12-22 15:50:01",
   "total_writers": 8,
   "allowed_role_categories": [
     "Technology financier",
@@ -9,20 +9,6 @@
     "Technology seller"
   ],
   "writers": [
-    {
-      "id": "sh_reya",
-      "name": "Shreya Shankar",
-      "blog_name": "Shreya Shankar's Blog",
-      "blog_url": "https://www.sh-reya.com/blog",
-      "technology_ecosystem_role_category": "Technology researcher, Technology builder",
-      "tier": "RSS_ATOM",
-      "endpoint_url": "https://www.sh-reya.com/rss.xml",
-      "primary_role": "Technology researcher",
-      "roles": [
-        "Technology researcher",
-        "Technology builder"
-      ]
-    },
     {
       "id": "boris_cherny",
       "name": "Boris Cherny",
@@ -37,16 +23,15 @@
       ]
     },
     {
-      "id": "sn_scratchpad",
-      "name": "sn scratchpad",
-      "blog_name": "sn scratchpad",
-      "blog_url": "https://snscratchpad.com/",
-      "technology_ecosystem_role_category": "Technology researcher, Technology builder",
+      "id": "brian_chew",
+      "name": "Brian Chew",
+      "blog_name": "Brian Chew — Writing",
+      "blog_url": "https://bchewy.com/blog/",
+      "technology_ecosystem_role_category": "Technology builder",
       "tier": "RSS_ATOM",
-      "endpoint_url": "https://snscratchpad.com/index.xml",
-      "primary_role": "Technology researcher",
+      "endpoint_url": "https://bchewy.com/blog/feed.xml",
+      "primary_role": "Technology builder",
       "roles": [
-        "Technology researcher",
         "Technology builder"
       ]
     },
@@ -62,6 +47,19 @@
       "roles": [
         "Technology builder",
         "Technology researcher"
+      ]
+    },
+    {
+      "id": "lauren_tan",
+      "name": "Lauren Tan",
+      "blog_name": "no.lol",
+      "blog_url": "https://www.no.lol/",
+      "technology_ecosystem_role_category": "Technology builder",
+      "tier": "RSS_ATOM",
+      "endpoint_url": "https://www.no.lol/rss.xml",
+      "primary_role": "Technology builder",
+      "roles": [
+        "Technology builder"
       ]
     },
     {
@@ -93,28 +91,30 @@
       ]
     },
     {
-      "id": "lauren_tan",
-      "name": "Lauren Tan",
-      "blog_name": "no.lol",
-      "blog_url": "https://www.no.lol/",
-      "technology_ecosystem_role_category": "Technology builder",
+      "id": "sh_reya",
+      "name": "Shreya Shankar",
+      "blog_name": "Shreya Shankar's Blog",
+      "blog_url": "https://www.sh-reya.com/blog",
+      "technology_ecosystem_role_category": "Technology researcher, Technology builder",
       "tier": "RSS_ATOM",
-      "endpoint_url": "https://www.no.lol/rss.xml",
-      "primary_role": "Technology builder",
+      "endpoint_url": "https://www.sh-reya.com/rss.xml",
+      "primary_role": "Technology researcher",
       "roles": [
+        "Technology researcher",
         "Technology builder"
       ]
     },
     {
-      "id": "brian_chew",
-      "name": "Brian Chew",
-      "blog_name": "Brian Chew — Writing",
-      "blog_url": "https://bchewy.com/blog/",
-      "technology_ecosystem_role_category": "Technology builder",
+      "id": "sn_scratchpad",
+      "name": "sn scratchpad",
+      "blog_name": "sn scratchpad",
+      "blog_url": "https://snscratchpad.com/",
+      "technology_ecosystem_role_category": "Technology researcher, Technology builder",
       "tier": "RSS_ATOM",
-      "endpoint_url": "https://bchewy.com/blog/feed.xml",
-      "primary_role": "Technology builder",
+      "endpoint_url": "https://snscratchpad.com/index.xml",
+      "primary_role": "Technology researcher",
       "roles": [
+        "Technology researcher",
         "Technology builder"
       ]
     }

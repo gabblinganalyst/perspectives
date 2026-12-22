@@ -1,10 +1,8 @@
 # Perspectives
 
-> A collection of metadata of perspectives by individuals. This is a collection meant to be read by people and programmable agents.
+> A collection of metadata of perspectives by individuals. This collection is meant to be read by people and programmable agents.
 
-Updated: 2026-12-22 15:33:56 SGT
-Metadata indexed begins on: 2026-10-27
-Metadata indexed ends on: 2026-12-22
+Published: 2026-12-22 15:50:01 SGT
 Writers in scope: 8
 Indexed works: 5
 
@@ -15,20 +13,13 @@ Indexed works: 5
 - [Atom Feed](https://gabblinganalyst.github.io/perspectives/feed.xml): Indexed written works in Atom 1.0 format.
 - [Human Index](https://gabblinganalyst.github.io/perspectives/): Markdown-rendered table with same-tab links to each writer's domain.
 
-## Role Category Taxonomy
+## Writers
 
-- Technology financier
-- Technology researcher
-- Technology builder
-- Technology seller
-
-## Directory: Writers
-
-- Shreya Shankar (Technology researcher): https://www.sh-reya.com/blog
-- Boris Cherny (Technology builder): https://borischerny.com/
-- sn scratchpad (Technology researcher): https://snscratchpad.com/
-- Carl Kolon (Technology builder): https://carlkolon.com/blog/
-- Paul Graham (Technology financier): https://paulgraham.com/
-- Pauline Bakhtiari (Pawlean) (Technology builder): https://www.pawlean.com/
-- Lauren Tan (Technology builder): https://www.no.lol/
-- Brian Chew (Technology builder): https://bchewy.com/blog/
+- Boris Cherny: https://borischerny.com/
+- Brian Chew: https://bchewy.com/blog/
+- Carl Kolon: https://carlkolon.com/blog/
+- Lauren Tan: https://www.no.lol/
+- Paul Graham: https://paulgraham.com/
+- Pauline Bakhtiari (Pawlean): https://www.pawlean.com/
+- Shreya Shankar: https://www.sh-reya.com/blog
+- sn scratchpad: https://snscratchpad.com/

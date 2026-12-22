@@ -1,16 +1,18 @@
-# Technology Perspectives
+# Perspectives
 
-> Curated index of written works by people with verified experience as a technology financier, technology researcher, technology builder, or technology seller.
+> A collection of metadata of perspectives by individuals. This is a collection meant to be read by people and programmable agents.
 
-Updated: 2026-12-22 15:08:43 SGT
-Writers tracked: 8
-Total indexed works: 337
+Updated: 2026-12-22 15:33:56 SGT
+Metadata indexed begins on: 2026-10-27
+Metadata indexed ends on: 2026-12-22
+Writers in scope: 8
+Indexed works: 5
 
 ## Machine-Readable Endpoints
 
-- [Posts JSON](https://gabblinganalyst.github.io/perspectives/data/posts.json): Full archive with titles, canonical URLs, dates, summaries, writers, and role categories.
-- [Writers JSON](https://gabblinganalyst.github.io/perspectives/data/writers.json): Writer roster with blog URLs, verification URLs, and fixed role categories.
-- [Atom Feed](https://gabblinganalyst.github.io/perspectives/feed.xml): Latest 100 written works in Atom 1.0 format.
+- [Posts JSON](https://gabblinganalyst.github.io/perspectives/data/posts.json): Indexed works with titles, canonical URLs, dates, summaries, writers, and role categories.
+- [Writers JSON](https://gabblinganalyst.github.io/perspectives/data/writers.json): Writer roster with blog URLs and fixed role categories.
+- [Atom Feed](https://gabblinganalyst.github.io/perspectives/feed.xml): Indexed written works in Atom 1.0 format.
 - [Human Index](https://gabblinganalyst.github.io/perspectives/): Markdown-rendered table with same-tab links to each writer's domain.
 
 ## Role Category Taxonomy
@@ -20,13 +22,13 @@ Total indexed works: 337
 - Technology builder
 - Technology seller
 
-## Writers
+## Directory: Writers
 
-- Shreya Shankar (Technology researcher, Technology builder): https://www.sh-reya.com/blog (verify: https://www.sh-reya.com/)
-- Boris Cherny (Technology builder): https://borischerny.com/ (verify: https://borischerny.com/about/)
-- sn scratchpad (Technology researcher, Technology builder): https://snscratchpad.com/ (verify: https://snscratchpad.com/)
-- Carl Kolon (Technology builder, Technology researcher): https://carlkolon.com/blog/ (verify: https://carlkolon.com/about/)
-- Paul Graham (Technology financier, Technology builder): https://paulgraham.com/ (verify: https://paulgraham.com/bio.html)
-- Pauline Bakhtiari (Pawlean) (Technology builder, Technology seller): https://www.pawlean.com/ (verify: https://www.pawlean.com/pawlean)
-- Lauren Tan (Technology builder): https://www.no.lol/ (verify: https://www.no.lol/)
-- Brian Chew (Technology builder): https://bchewy.com/blog/ (verify: https://bchewy.com/)
+- Shreya Shankar (Technology researcher): https://www.sh-reya.com/blog
+- Boris Cherny (Technology builder): https://borischerny.com/
+- sn scratchpad (Technology researcher): https://snscratchpad.com/
+- Carl Kolon (Technology builder): https://carlkolon.com/blog/
+- Paul Graham (Technology financier): https://paulgraham.com/
+- Pauline Bakhtiari (Pawlean) (Technology builder): https://www.pawlean.com/
+- Lauren Tan (Technology builder): https://www.no.lol/
+- Brian Chew (Technology builder): https://bchewy.com/blog/

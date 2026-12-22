@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <meta content="A collection of metadata: perspectives shared by individuals through written works." name="description"/>
+  <meta property="og:title" content="Perspectives"/>
+  <meta property="og:description" content="A collection of metadata: perspectives shared by individuals through written works."/>
+  <meta property="og:url" content="https://gabblinganalyst.github.io/perspectives/"/>
+  <meta property="og:type" content="website"/>
+  <link rel="canonical" href="https://gabblinganalyst.github.io/perspectives/"/>
+  <title>Perspectives</title>
+  <link rel="preload" href="./fonts/outfit/Outfit-latin-variable.woff2" as="font" type="font/woff2" crossorigin/>
+  <link href="./gabblinganalyst.jpg" rel="icon" type="image/jpeg"/>
+  <link href="./styles.css" rel="stylesheet"/>
+  <style>
+:root { --muted-grey: #777; }
+.container { max-width: 860px; margin: 0 auto; padding: 1.5rem 1.25rem 2rem; }
+.card {
+  background-color: var(--pure-white);
+  padding: 2rem 2.25rem;
+  margin-bottom: 0;
+  border: 1px solid var(--hairline);
+  border-radius: 6px;
+  box-shadow: none;
+  box-sizing: border-box;
+}
+.card h1 {
+  font-size: 1.65rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  margin-bottom: 0.25rem;
+  line-height: 1.2;
+  color: var(--stark-black);
+}
+.metric-label.publication-date {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: #777;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.85rem;
+}
+.intro-copy {
+  font-size: 0.98rem;
+  color: #333;
+  margin-bottom: 1.35rem;
+}
+.section-block { margin-top: 1.25rem; }
+.section-header {
+  font-size: 1.15rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  margin-bottom: 0.65rem;
+  color: var(--stark-black);
+  border-bottom: 1.5px solid rgba(26, 26, 26, 0.15);
+  padding-bottom: 0.3rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.section-count {
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: #777;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.publication-list { display: flex; flex-direction: column; gap: 0.5rem; }
+.publication-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.9rem;
+  padding: 0.85rem 1.05rem;
+  background-color: #ffffff;
+  border: 1px solid rgba(26, 26, 26, 0.13);
+  border-radius: 8px;
+  transition: background-color 0.18s ease, border-color 0.18s ease,
+    box-shadow 0.18s ease;
+}
+.publication-item:hover {
+  background-color: rgba(55, 98, 227, 0.025);
+  border-color: rgba(55, 98, 227, 0.35);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.04);
+}
+.item-num {
+  width: 26px;
+  height: 26px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  background: #F4F1EA;
+  border: 1px solid var(--hairline);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #555;
+  margin-top: 2px;
+}
+.publication-content { flex: 1; min-width: 0; }
+.post-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: 0.3rem;
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: #666;
+}
+.meta-text { font-size: 0.78rem; font-weight: 500; color: #666; }
+.meta-sep { color: #999; user-select: none; }
+.meta-blog a {
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--vibrant-blue);
+}
+.publication-title {
+  font-size: 1.02rem;
+  font-weight: 500;
+  line-height: 1.35;
+  margin: 0;
+}
+.publication-title a {
+  color: var(--stark-black);
+  font-weight: 600;
+  text-decoration: none;
+}
+.publication-title a:hover {
+  color: var(--vibrant-blue);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.footnote {
+  padding: 0.55rem 0.8rem;
+  border: 1px solid #d8d4ca;
+  border-radius: 6px;
+  background-color: #faf9f6;
+  margin-top: 0.85rem;
+  font-size: 0.74rem;
+  line-height: 1.5;
+  color: #666;
+}
+.footnote-details summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: #555;
+  width: fit-content;
+}
+.footnote-details[open] summary { margin-bottom: 0.4rem; }
+.footnote-details ol {
+  margin: 0;
+  padding-left: 1.15rem;
+  list-style-position: outside;
+}
+.footnote-details li { margin-bottom: 0.25rem; }
+.appendix-box {
+  margin-top: 0.75rem;
+  font-size: 0.84rem;
+  color: #6e7781;
+}
+.appendix-box .footnote-details summary { color: #6e7781; }
+.appendix-sub {
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: #6e7781;
+  margin: 0.75rem 0 0.4rem;
+}
+.appendix-sub:first-of-type { margin-top: 0.2rem; }
+.writers-table-wrap { overflow-x: auto; }
+.writers-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.82rem;
+  color: #6e7781;
+}
+.writers-table th,
+.writers-table td {
+  text-align: left;
+  padding: 0.38rem 0.6rem;
+  border-bottom: 1px solid #ece8df;
+  white-space: nowrap;
+}
+.writers-table th {
+  font-weight: 600;
+  color: #6e7781;
+  background: #f4f1ea;
+}
+.agent-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  list-style: none;
+  margin: 0.35rem 0 0;
+  padding: 0;
+}
+.agent-links li { margin: 0; }
+.agent-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.24rem 0.62rem;
+  border: 1px solid var(--hairline);
+  border-radius: 999px;
+  background: #ffffff;
+  font-size: 0.76rem;
+  font-weight: 500;
+  color: var(--vibrant-blue);
+}
+.agent-pill:hover {
+  border-color: var(--vibrant-blue);
+  background: rgba(55, 98, 227, 0.05);
+}
+.empty-group {
+  color: var(--muted-grey);
+  font-size: 0.9rem;
+  font-style: italic;
+  margin: 0;
+  padding: 0.95rem 1.15rem;
+  border: 1px solid rgba(26, 26, 26, 0.13);
+  border-radius: 8px;
+  background: #ffffff;
+}
+@media (max-width: 860px) {
+  .container { padding: 1.25rem 1rem 1.75rem; }
+  .card { padding: 1.5rem 1.5rem; }
+}
+@media (max-width: 640px) {
+  .container { padding: 0.85rem 0.6rem 1.5rem; }
+  .card { padding: 1.15rem 0.9rem; }
+  .card h1 { font-size: 1.3rem; }
+  .publication-item { padding: 0.75rem 0.8rem; gap: 0.65rem; }
+  .publication-title { font-size: 0.94rem; }
+}
+  </style>
+</head>
+<body>
+  <main class="container">
+    <article class="card">
+      <header id="page-header">
+        <h1>Perspectives</h1>
+        <div class="metric-label publication-date">Last updated: 2026-12-22 19:10:05 SGT</div>
+        <p class="intro-copy">A collection of metadata: perspectives shared by individuals through written works.</p>
+      </header>
+
+      <section class="section-block" id="recent-works">
+        <div class="section-header">
+          <span>Written Works, Recently Published</span>
+          <span class="section-count">5 works</span>
+        </div>
+        <div class="publication-list">
+          <div class="publication-item">
+            <span class="item-num">1</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">2026-12-21</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Boris Cherny</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://borischerny.com/">Boris Cherny&#x27;s Blog</a></span>
+              </div>
+              <p class="publication-title"><a href="https://borischerny.com/ai/2026/12/21/software-singularity.html">We are entering the software singularity</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">2</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">2026-12-20</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Satya Nadella</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://snscratchpad.com/">sn scratchpad</a></span>
+              </div>
+              <p class="publication-title"><a href="https://snscratchpad.com/posts/the-asymmetry-of-fire/">The asymmetry of fire and new physics of cyber</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">3</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">2026-12-06</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Satya Nadella</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://snscratchpad.com/">sn scratchpad</a></span>
+              </div>
+              <p class="publication-title"><a href="https://snscratchpad.com/posts/two-frontiers-of-intelligence/">The Two Frontiers of Intelligence</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">4</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">2026-11-21</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Carl Kolon</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://carlkolon.com/blog/">Carl Kolon&#x27;s Blog</a></span>
+              </div>
+              <p class="publication-title"><a href="https://carlkolon.com/2026/11/21/careers-age-of-ai/">Careers in the Age of AI</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">5</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">2026-11-03</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Pauline Bakhtiari (Pawlean)</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://www.pawlean.com/">The Internet of Pauline Bakhtiari</a></span>
+              </div>
+              <p class="publication-title"><a href="https://x.com/paw_lean/status/2117718865509863687">DevDay Exchange London</a></p>
+            </div>
+          </div>
+        </div>
+
+        <footer class="footnote" id="footnotes">
+          <details class="footnote-details">
+            <summary>Footnotes</summary>
+            <ol>
+              <li>"Written Works, Recently Published" refers to written works published in the past 56 days.</li>
+              <li>This repository presents a collection of metadata of perspectives by individuals. All underlying data which the metadata points to is the property of the respective individuals. The repository&#x27;s owner does not have a partnership and is likely not acquainted with any of the individuals within the scope of this repository&#x27;s coverage.</li>
+              <li>If a request for correction or a request for removal is needed, then: 1. Open an <a href="https://github.com/gabblinganalyst/perspectives/issues/new">issue</a>, or 2. Send an email to <a href="mailto:gabblinganalyst@gmail.com">gabblinganalyst@gmail.com</a>.</li>
+            </ol>
+          </details>
+        </footer>
+      </section>
+
+      <section class="footnote appendix-box" id="appendix">
+        <details class="footnote-details">
+          <summary>Appendix</summary>
+          <h3 class="appendix-sub" id="writers">Writers</h3>
+          <div class="writers-table-wrap">
+            <table class="writers-table">
+              <thead>
+                <tr><th>#</th><th>Writer</th><th>Blog Name</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>1</td><td>Boris Cherny</td><td><a href="https://borischerny.com/">Boris Cherny&#x27;s Blog</a></td></tr>
+                <tr><td>2</td><td>Brian Chew</td><td><a href="https://bchewy.com/blog/">Brian Chew — Writing</a></td></tr>
+                <tr><td>3</td><td>Carl Kolon</td><td><a href="https://carlkolon.com/blog/">Carl Kolon&#x27;s Blog</a></td></tr>
+                <tr><td>4</td><td>Lauren Tan</td><td><a href="https://www.no.lol/">no.lol</a></td></tr>
+                <tr><td>5</td><td>Paul Graham</td><td><a href="https://paulgraham.com/">Paul Graham&#x27;s Essays</a></td></tr>
+                <tr><td>6</td><td>Pauline Bakhtiari (Pawlean)</td><td><a href="https://www.pawlean.com/">The Internet of Pauline Bakhtiari</a></td></tr>
+                <tr><td>7</td><td>Satya Nadella</td><td><a href="https://snscratchpad.com/">sn scratchpad</a></td></tr>
+                <tr><td>8</td><td>Shreya Shankar</td><td><a href="https://www.sh-reya.com/blog">Shreya Shankar&#x27;s Blog</a></td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 class="appendix-sub" id="agent-channels">Agent &amp; Feed Channels</h3>
+          <ul class="agent-links">
+            <li><a class="agent-pill" href="./feed.xml">Atom 1.0 Feed (feed.xml)</a></li>
+            <li><a class="agent-pill" href="./data/posts.json">Posts JSON</a></li>
+            <li><a class="agent-pill" href="./data/writers.json">Writers JSON</a></li>
+            <li><a class="agent-pill" href="./llms.txt">LLM Guide (llms.txt)</a></li>
+          </ul>
+        </details>
+      </section>
+    </article>
+  </main>
+</body>
+</html>

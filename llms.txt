@@ -2,7 +2,7 @@
 
 > A collection of metadata: perspectives shared by individuals through written works.
 
-Last updated: 2026-12-22 17:42:01 SGT
+Last updated: 2026-12-22 19:10:05 SGT
 Writers in scope: 8
 Indexed works: 5
 
@@ -11,7 +11,7 @@ Indexed works: 5
 - [Posts JSON](https://gabblinganalyst.github.io/perspectives/data/posts.json): Indexed works with titles, canonical URLs, dates, summaries, writers, and role categories.
 - [Writers JSON](https://gabblinganalyst.github.io/perspectives/data/writers.json): Writer roster with blog URLs and fixed role categories.
 - [Atom Feed](https://gabblinganalyst.github.io/perspectives/feed.xml): Indexed written works in Atom 1.0 format.
-- [Human Index](https://gabblinganalyst.github.io/perspectives/): Markdown-rendered table with same-tab links to each writer's domain.
+- [Human Index](https://gabblinganalyst.github.io/perspectives/): Web page with same-tab links to each writer's domain.
 
 ## Writers
 

@@ -2,9 +2,9 @@
 
 > A collection of metadata: perspectives shared by individuals through written works.
 
-Last updated: 2026-12-22 22:16:34 SGT
-Writers in scope: 20
-Indexed works: 18
+Last updated: 2026-12-22 22:30:01 SGT
+Writers in scope: 28
+Indexed works: 19
 
 ## Machine-Readable Endpoints
 
@@ -17,21 +17,29 @@ Indexed works: 18
 
 - Addy Osmani: https://addyosmani.com/blog/
 - Ado Kukic: https://adocomplete.com/#writings
+- Alexandr Wang: https://alexw.substack.com/
+- Andrew Bosworth: https://boz.com/
 - Anthony Morris: https://anthonymorris.dev/words
 - Boris Cherny: https://borischerny.com/
 - Brian Chew: https://bchewy.com/blog/
 - Carl Kolon: https://carlkolon.com/blog/
+- Daniel Gross: https://danielgross.substack.com/
+- Edward Z. Yang: https://blog.ezyang.com/
 - Elad Gil: https://blog.eladgil.com/
 - Eugene Yan: https://eugeneyan.com/writing
 - Felix Rieseberg: https://felixrieseberg.com/#posts
 - Fuzhao Xue: https://xuefuzhao.notion.site/Fuzhao-Xue-s-Blog-Space-01103bd34d2f465ba90198d8ecd08cf0
 - Ivan Leo: https://ivanleo.com/blog
+- Jason Wei: https://www.jasonwei.net/blog
 - Lauren Tan: https://www.no.lol/
+- Lucas Beyer: https://lucasb.eyer.be/#articles
 - Marc Andreessen: https://pmarca.substack.com/
 - Patrick Collison: https://patrickcollison.com/dispatches
 - Paul Graham: https://paulgraham.com/
 - Pauline Bakhtiari (Pawlean): https://www.pawlean.com/
+- Rob Leathern: https://robleathern.substack.com/
 - Satya Nadella: https://snscratchpad.com/
 - Shreya Shankar: https://www.sh-reya.com/blog
+- Soumith Chintala: https://soumith.ch/blog
 - Sunnie Kapar: https://sunniekapar.com/
 - Thor Schaeff: https://thorweb.dev/blog/introduction

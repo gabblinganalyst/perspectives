@@ -3,7 +3,7 @@
   <title>Perspectives</title>
   <subtitle>A collection of metadata: perspectives shared by individuals through written works.</subtitle>
   <id>https://gabblinganalyst.github.io/perspectives/</id>
-  <updated>2026-12-22T14:16:55Z</updated>
+  <updated>2026-12-22T14:38:38Z</updated>
   <link href="https://gabblinganalyst.github.io/perspectives/" rel="alternate" type="text/html" />
   <link href="https://gabblinganalyst.github.io/perspectives/feed.xml" rel="self" type="application/atom+xml" />
   <entry>
@@ -184,6 +184,19 @@
     <category term="Technology builder" />
     <category term="Technology researcher" />
     <summary type="text">Carl Kolon (Carl Kolon's Blog).</summary>
+  </entry>
+  <entry>
+    <id>https://robleathern.substack.com/p/robs-notes-51-why-im-concerned</id>
+    <title>Rob’s Notes 51: Why I’m Concerned* — Rob Leathern</title>
+    <link href="https://robleathern.substack.com/p/robs-notes-51-why-im-concerned" rel="alternate" type="text/html" />
+    <updated>2026-11-20T15:11:28Z</updated>
+    <published>2026-11-20T15:11:28Z</published>
+    <author>
+      <name>Rob Leathern</name>
+      <uri>https://robleathern.substack.com/</uri>
+    </author>
+    <category term="Technology builder" />
+    <summary type="text">Rob Leathern (Rob's Notes).</summary>
   </entry>
   <entry>
     <id>https://patrickcollison.com/dispatches/post-scarcity-incentives</id>

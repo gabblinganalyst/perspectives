@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_sgt": "2026-12-22 22:16:34",
-  "total_writers": 20,
+  "generated_at_sgt": "2026-12-22 22:30:01",
+  "total_writers": 28,
   "allowed_role_categories": [
     "Technology financier",
     "Technology researcher",
@@ -34,6 +34,33 @@
       "roles": [
         "Technology builder",
         "Technology seller"
+      ]
+    },
+    {
+      "id": "alexandr_wang",
+      "name": "Alexandr Wang",
+      "blog_name": "Rational in the Fullness of Time",
+      "blog_url": "https://alexw.substack.com/",
+      "technology_ecosystem_role_category": "Technology builder, Technology researcher",
+      "tier": "RSS_ATOM",
+      "endpoint_url": "https://alexw.substack.com/feed",
+      "primary_role": "Technology builder",
+      "roles": [
+        "Technology builder",
+        "Technology researcher"
+      ]
+    },
+    {
+      "id": "andrew_bosworth",
+      "name": "Andrew Bosworth",
+      "blog_name": "boz.",
+      "blog_url": "https://boz.com/",
+      "technology_ecosystem_role_category": "Technology builder",
+      "tier": "RSS_ATOM",
+      "endpoint_url": "https://boz.com/rss.xml",
+      "primary_role": "Technology builder",
+      "roles": [
+        "Technology builder"
       ]
     },
     {
@@ -83,6 +110,34 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "tier": "RSS_ATOM",
       "endpoint_url": "https://carlkolon.com/feed.xml",
+      "primary_role": "Technology builder",
+      "roles": [
+        "Technology builder",
+        "Technology researcher"
+      ]
+    },
+    {
+      "id": "daniel_gross",
+      "name": "Daniel Gross",
+      "blog_name": "Daniel's Corner",
+      "blog_url": "https://danielgross.substack.com/",
+      "technology_ecosystem_role_category": "Technology financier, Technology builder",
+      "tier": "RSS_ATOM",
+      "endpoint_url": "https://danielgross.substack.com/feed",
+      "primary_role": "Technology financier",
+      "roles": [
+        "Technology financier",
+        "Technology builder"
+      ]
+    },
+    {
+      "id": "edward_z_yang",
+      "name": "Edward Z. Yang",
+      "blog_name": "ezyang's blog",
+      "blog_url": "https://blog.ezyang.com/",
+      "technology_ecosystem_role_category": "Technology builder, Technology researcher",
+      "tier": "RSS_ATOM",
+      "endpoint_url": "https://blog.ezyang.com/feed.xml",
       "primary_role": "Technology builder",
       "roles": [
         "Technology builder",
@@ -158,6 +213,20 @@
       ]
     },
     {
+      "id": "jason_wei",
+      "name": "Jason Wei",
+      "blog_name": "Blog — Jason Wei",
+      "blog_url": "https://www.jasonwei.net/blog",
+      "technology_ecosystem_role_category": "Technology researcher, Technology builder",
+      "tier": "RSS_ATOM",
+      "endpoint_url": "https://www.jasonwei.net/blog?format=rss",
+      "primary_role": "Technology researcher",
+      "roles": [
+        "Technology researcher",
+        "Technology builder"
+      ]
+    },
+    {
       "id": "lauren_tan",
       "name": "Lauren Tan",
       "blog_name": "no.lol",
@@ -167,6 +236,20 @@
       "endpoint_url": "https://www.no.lol/rss.xml",
       "primary_role": "Technology builder",
       "roles": [
+        "Technology builder"
+      ]
+    },
+    {
+      "id": "lucas_beyer",
+      "name": "Lucas Beyer",
+      "blog_name": "Lucas Beyer's home",
+      "blog_url": "https://lucasb.eyer.be/#articles",
+      "technology_ecosystem_role_category": "Technology researcher, Technology builder",
+      "tier": "STATIC_HTML",
+      "endpoint_url": "https://lucasb.eyer.be/",
+      "primary_role": "Technology researcher",
+      "roles": [
+        "Technology researcher",
         "Technology builder"
       ]
     },
@@ -227,6 +310,19 @@
       ]
     },
     {
+      "id": "rob_leathern",
+      "name": "Rob Leathern",
+      "blog_name": "Rob's Notes",
+      "blog_url": "https://robleathern.substack.com/",
+      "technology_ecosystem_role_category": "Technology builder",
+      "tier": "RSS_ATOM",
+      "endpoint_url": "https://robleathern.substack.com/feed",
+      "primary_role": "Technology builder",
+      "roles": [
+        "Technology builder"
+      ]
+    },
+    {
       "id": "sn_scratchpad",
       "name": "Satya Nadella",
       "blog_name": "sn scratchpad",
@@ -252,6 +348,20 @@
       "roles": [
         "Technology researcher",
         "Technology builder"
+      ]
+    },
+    {
+      "id": "soumith_chintala",
+      "name": "Soumith Chintala",
+      "blog_name": "Soumith Chintala",
+      "blog_url": "https://soumith.ch/blog",
+      "technology_ecosystem_role_category": "Technology builder, Technology researcher",
+      "tier": "STATIC_HTML",
+      "endpoint_url": "https://soumith.ch/blog",
+      "primary_role": "Technology builder",
+      "roles": [
+        "Technology builder",
+        "Technology researcher"
       ]
     },
     {

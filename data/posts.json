@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at_sgt": "2026-12-22 22:16:34",
+  "generated_at_sgt": "2026-12-22 22:30:01",
   "window_start_sgt": "2026-10-27",
   "window_end_sgt": "2026-12-22",
-  "total_posts": 18,
+  "total_posts": 19,
   "posts": [
     {
       "url": "https://ivanleo.com/blog/letter-to-my-sister",
@@ -160,6 +160,18 @@
       "published_at": "2026-11-21T00:00:00Z",
       "published_date": "2026-11-21",
       "first_seen_at_sgt": "2026-12-22 14:46:02"
+    },
+    {
+      "url": "https://robleathern.substack.com/p/robs-notes-51-why-im-concerned",
+      "title": "Rob’s Notes 51: Why I’m Concerned*",
+      "writer_id": "rob_leathern",
+      "writer_name": "Rob Leathern",
+      "blog_name": "Rob's Notes",
+      "blog_url": "https://robleathern.substack.com/",
+      "technology_ecosystem_role_category": "Technology builder",
+      "published_at": "2026-11-20T15:11:28Z",
+      "published_date": "2026-11-20",
+      "first_seen_at_sgt": "2026-12-22 22:30:01"
     },
     {
       "url": "https://patrickcollison.com/dispatches/post-scarcity-incentives",

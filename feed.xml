@@ -3,9 +3,22 @@
   <title>Perspectives</title>
   <subtitle>A collection of metadata: perspectives shared by individuals through written works.</subtitle>
   <id>https://gabblinganalyst.github.io/perspectives/</id>
-  <updated>2026-12-22T12:58:15Z</updated>
+  <updated>2026-12-22T13:09:00Z</updated>
   <link href="https://gabblinganalyst.github.io/perspectives/" rel="alternate" type="text/html" />
   <link href="https://gabblinganalyst.github.io/perspectives/feed.xml" rel="self" type="application/atom+xml" />
+  <entry>
+    <id>https://ivanleo.com/blog/letter-to-my-sister</id>
+    <title>Turning 30: A Letter to My Sister — Ivan Leo</title>
+    <link href="https://ivanleo.com/blog/letter-to-my-sister" rel="alternate" type="text/html" />
+    <updated>2026-12-22T00:00:00Z</updated>
+    <published>2026-12-22T00:00:00Z</published>
+    <author>
+      <name>Ivan Leo</name>
+      <uri>https://ivanleo.com/blog</uri>
+    </author>
+    <category term="Technology builder" />
+    <summary type="text">Ivan Leo (Ivan Leo's Blog).</summary>
+  </entry>
   <entry>
     <id>https://borischerny.com/ai/2026/12/21/software-singularity.html</id>
     <title>We are entering the software singularity — Boris Cherny</title>

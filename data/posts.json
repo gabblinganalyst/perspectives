@@ -1,10 +1,22 @@
 {
   "schema_version": 1,
-  "generated_at_sgt": "2026-12-22 20:57:59",
+  "generated_at_sgt": "2026-12-22 21:08:43",
   "window_start_sgt": "2026-10-27",
   "window_end_sgt": "2026-12-22",
-  "total_posts": 9,
+  "total_posts": 10,
   "posts": [
+    {
+      "url": "https://ivanleo.com/blog/letter-to-my-sister",
+      "title": "Turning 30: A Letter to My Sister",
+      "writer_id": "ivan_leo",
+      "writer_name": "Ivan Leo",
+      "blog_name": "Ivan Leo's Blog",
+      "blog_url": "https://ivanleo.com/blog",
+      "technology_ecosystem_role_category": "Technology builder",
+      "published_at": "2026-12-22T00:00:00Z",
+      "published_date": "2026-12-22",
+      "first_seen_at_sgt": "2026-12-22 20:34:03"
+    },
     {
       "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
       "title": "We are entering the software singularity",

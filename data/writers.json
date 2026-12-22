@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_sgt": "2026-12-22 15:50:01",
+  "generated_at_sgt": "2026-12-22 17:27:25",
   "total_writers": 8,
   "allowed_role_categories": [
     "Technology financier",
@@ -91,13 +91,13 @@
       ]
     },
     {
-      "id": "sh_reya",
-      "name": "Shreya Shankar",
-      "blog_name": "Shreya Shankar's Blog",
-      "blog_url": "https://www.sh-reya.com/blog",
+      "id": "sn_scratchpad",
+      "name": "Satya Nadella",
+      "blog_name": "sn scratchpad",
+      "blog_url": "https://snscratchpad.com/",
       "technology_ecosystem_role_category": "Technology researcher, Technology builder",
       "tier": "RSS_ATOM",
-      "endpoint_url": "https://www.sh-reya.com/rss.xml",
+      "endpoint_url": "https://snscratchpad.com/index.xml",
       "primary_role": "Technology researcher",
       "roles": [
         "Technology researcher",
@@ -105,13 +105,13 @@
       ]
     },
     {
-      "id": "sn_scratchpad",
-      "name": "sn scratchpad",
-      "blog_name": "sn scratchpad",
-      "blog_url": "https://snscratchpad.com/",
+      "id": "sh_reya",
+      "name": "Shreya Shankar",
+      "blog_name": "Shreya Shankar's Blog",
+      "blog_url": "https://www.sh-reya.com/blog",
       "technology_ecosystem_role_category": "Technology researcher, Technology builder",
       "tier": "RSS_ATOM",
-      "endpoint_url": "https://snscratchpad.com/index.xml",
+      "endpoint_url": "https://www.sh-reya.com/rss.xml",
       "primary_role": "Technology researcher",
       "roles": [
         "Technology researcher",

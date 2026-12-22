@@ -1,6 +1,6 @@
 # Perspectives
 
-![Published 2026-12-22 15:50:01 SGT](badges/published-2026-12-22.svg)
+![Last updated 2026-12-22 17:27:25 SGT](badges/last-updated-2026-12-22.svg)
 
 ## Disclaimer
 

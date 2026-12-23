@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_sgt": "2026-12-23 14:57:00",
-  "total_writers": 42,
+  "generated_at_sgt": "2026-12-23 15:21:28",
+  "total_writers": 54,
   "allowed_role_categories": [
     "Technology financier",
     "Technology researcher",
@@ -34,6 +34,19 @@
       "roles": [
         "Technology builder",
         "Technology seller"
+      ]
+    },
+    {
+      "id": "alex_kladov",
+      "name": "Alex Kladov (matklad)",
+      "blog_name": "matklad",
+      "blog_url": "https://matklad.github.io/",
+      "technology_ecosystem_role_category": "Technology builder",
+      "tier": "RSS_ATOM",
+      "endpoint_url": "https://matklad.github.io/feed.xml",
+      "primary_role": "Technology builder",
+      "roles": [
+        "Technology builder"
       ]
     },
     {
@@ -90,6 +103,19 @@
       ]
     },
     {
+      "id": "armin_ronacher",
+      "name": "Armin Ronacher",
+      "blog_name": "Armin Ronacher's Thoughts and Writings",
+      "blog_url": "https://lucumr.pocoo.org/",
+      "technology_ecosystem_role_category": "Technology builder",
+      "tier": "RSS_ATOM",
+      "endpoint_url": "https://lucumr.pocoo.org/feed.atom",
+      "primary_role": "Technology builder",
+      "roles": [
+        "Technology builder"
+      ]
+    },
+    {
       "id": "boris_cherny",
       "name": "Boris Cherny",
       "blog_name": "Boris Cherny's Blog",
@@ -127,6 +153,19 @@
       "roles": [
         "Technology builder",
         "Technology researcher"
+      ]
+    },
+    {
+      "id": "dan_abramov",
+      "name": "Dan Abramov",
+      "blog_name": "overreacted",
+      "blog_url": "https://overreacted.io/",
+      "technology_ecosystem_role_category": "Technology builder",
+      "tier": "RSS_ATOM",
+      "endpoint_url": "https://overreacted.io/atom.xml",
+      "primary_role": "Technology builder",
+      "roles": [
+        "Technology builder"
       ]
     },
     {
@@ -172,6 +211,19 @@
       ]
     },
     {
+      "id": "eli_bendersky",
+      "name": "Eli Bendersky",
+      "blog_name": "Eli Bendersky's website",
+      "blog_url": "https://eli.thegreenplace.net/",
+      "technology_ecosystem_role_category": "Technology builder",
+      "tier": "RSS_ATOM",
+      "endpoint_url": "https://eli.thegreenplace.net/feeds/all.atom.xml",
+      "primary_role": "Technology builder",
+      "roles": [
+        "Technology builder"
+      ]
+    },
+    {
       "id": "eric_migicovsky",
       "name": "Eric Migicovsky",
       "blog_name": "Eric Migicovsky's Blog",
@@ -197,6 +249,19 @@
       "roles": [
         "Technology builder",
         "Technology researcher"
+      ]
+    },
+    {
+      "id": "evan_hahn",
+      "name": "Evan Hahn",
+      "blog_name": "Evan Hahn (dot com)",
+      "blog_url": "https://evanhahn.com/",
+      "technology_ecosystem_role_category": "Technology builder",
+      "tier": "RSS_ATOM",
+      "endpoint_url": "https://evanhahn.com/blog/index.xml",
+      "primary_role": "Technology builder",
+      "roles": [
+        "Technology builder"
       ]
     },
     {
@@ -364,6 +429,60 @@
       ]
     },
     {
+      "id": "matt_cutts",
+      "name": "Matt Cutts",
+      "blog_name": "Matt Cutts: Gadgets, Google, and SEO",
+      "blog_url": "https://www.mattcutts.com/blog/",
+      "technology_ecosystem_role_category": "Technology builder, Technology researcher",
+      "tier": "RSS_ATOM",
+      "endpoint_url": "https://www.mattcutts.com/blog/feed/",
+      "primary_role": "Technology builder",
+      "roles": [
+        "Technology builder",
+        "Technology researcher"
+      ]
+    },
+    {
+      "id": "matt_godbolt",
+      "name": "Matt Godbolt",
+      "blog_name": "Matt Godbolt's blog (xania.org)",
+      "blog_url": "https://xania.org/",
+      "technology_ecosystem_role_category": "Technology builder",
+      "tier": "RSS_ATOM",
+      "endpoint_url": "https://xania.org/feed.atom",
+      "primary_role": "Technology builder",
+      "roles": [
+        "Technology builder"
+      ]
+    },
+    {
+      "id": "michal_zalewski",
+      "name": "Michal Zalewski (lcamtuf)",
+      "blog_name": "lcamtuf's thing",
+      "blog_url": "https://lcamtuf.substack.com/",
+      "technology_ecosystem_role_category": "Technology researcher, Technology builder",
+      "tier": "RSS_ATOM",
+      "endpoint_url": "https://blog.coredump.cx/feed",
+      "primary_role": "Technology researcher",
+      "roles": [
+        "Technology researcher",
+        "Technology builder"
+      ]
+    },
+    {
+      "id": "mitchell_hashimoto",
+      "name": "Mitchell Hashimoto",
+      "blog_name": "Mitchell Hashimoto",
+      "blog_url": "https://mitchellh.com/",
+      "technology_ecosystem_role_category": "Technology builder",
+      "tier": "RSS_ATOM",
+      "endpoint_url": "https://mitchellh.com/feed.xml",
+      "primary_role": "Technology builder",
+      "roles": [
+        "Technology builder"
+      ]
+    },
+    {
       "id": "olivia_tanuwidjaja",
       "name": "Olivia Tanuwidjaja",
       "blog_name": "Olivia Tanuwidjaja on Medium",
@@ -447,6 +566,19 @@
       ]
     },
     {
+      "id": "raymond_chen",
+      "name": "Raymond Chen",
+      "blog_name": "The Old New Thing",
+      "blog_url": "https://devblogs.microsoft.com/oldnewthing/",
+      "technology_ecosystem_role_category": "Technology builder",
+      "tier": "RSS_ATOM",
+      "endpoint_url": "https://devblogs.microsoft.com/oldnewthing/feed/",
+      "primary_role": "Technology builder",
+      "roles": [
+        "Technology builder"
+      ]
+    },
+    {
       "id": "rob_leathern",
       "name": "Rob Leathern",
       "blog_name": "Rob's Notes",
@@ -527,6 +659,20 @@
       ]
     },
     {
+      "id": "simon_willison",
+      "name": "Simon Willison",
+      "blog_name": "Simon Willison's Weblog",
+      "blog_url": "https://simonwillison.net/",
+      "technology_ecosystem_role_category": "Technology builder, Technology researcher",
+      "tier": "RSS_ATOM",
+      "endpoint_url": "https://simonwillison.net/atom/everything/",
+      "primary_role": "Technology builder",
+      "roles": [
+        "Technology builder",
+        "Technology researcher"
+      ]
+    },
+    {
       "id": "soumith_chintala",
       "name": "Soumith Chintala",
       "blog_name": "Soumith Chintala",
@@ -574,6 +720,20 @@
       "technology_ecosystem_role_category": "Technology builder, Technology seller",
       "tier": "STATIC_HTML",
       "endpoint_url": "https://thorweb.dev/blog/introduction",
+      "primary_role": "Technology builder",
+      "roles": [
+        "Technology builder",
+        "Technology seller"
+      ]
+    },
+    {
+      "id": "xe_iaso",
+      "name": "Xe Iaso",
+      "blog_name": "Xe Iaso",
+      "blog_url": "https://xeiaso.net/",
+      "technology_ecosystem_role_category": "Technology builder, Technology seller",
+      "tier": "RSS_ATOM",
+      "endpoint_url": "https://xeiaso.net/blog.json",
       "primary_role": "Technology builder",
       "roles": [
         "Technology builder",

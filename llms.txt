@@ -2,8 +2,8 @@
 
 > A collection of metadata: perspectives shared by individuals through written works.
 
-Last updated: 2026-12-23 14:57:00 SGT
-Writers in scope: 42
+Last updated: 2026-12-23 15:21:28 SGT
+Writers in scope: 54
 Indexed works: 8
 
 ## Machine-Readable Endpoints
@@ -17,18 +17,23 @@ Indexed works: 8
 
 - Addy Osmani: https://addyosmani.com/blog/
 - Ado Kukic: https://adocomplete.com/#writings
+- Alex Kladov (matklad): https://matklad.github.io/
 - Alex Stamos: https://alexstamos.substack.com/
 - Alexandr Wang: https://alexw.substack.com/
 - Andrew Bosworth: https://boz.com/
 - Anthony Morris: https://anthonymorris.dev/words
+- Armin Ronacher: https://lucumr.pocoo.org/
 - Boris Cherny: https://borischerny.com/
 - Brian Chew: https://bchewy.com/blog/
 - Carl Kolon: https://carlkolon.com/blog/
+- Dan Abramov: https://overreacted.io/
 - Daniel Gross: https://danielgross.substack.com/
 - Edward Z. Yang: https://blog.ezyang.com/
 - Elad Gil: https://blog.eladgil.com/
+- Eli Bendersky: https://eli.thegreenplace.net/
 - Eric Migicovsky: https://ericmigi.com/
 - Eugene Yan: https://eugeneyan.com/writing
+- Evan Hahn: https://evanhahn.com/
 - Felix Rieseberg: https://felixrieseberg.com/#posts
 - fofr: https://fofr.ai/
 - Fuzhao Xue: https://xuefuzhao.notion.site/Fuzhao-Xue-s-Blog-Space-01103bd34d2f465ba90198d8ecd08cf0
@@ -41,19 +46,26 @@ Indexed works: 8
 - Lauren Tan: https://www.no.lol/
 - Lucas Beyer: https://lucasb.eyer.be/#articles
 - Marc Andreessen: https://pmarca.substack.com/
+- Matt Cutts: https://www.mattcutts.com/blog/
+- Matt Godbolt: https://xania.org/
+- Michal Zalewski (lcamtuf): https://lcamtuf.substack.com/
+- Mitchell Hashimoto: https://mitchellh.com/
 - Olivia Tanuwidjaja: https://tanuwidjajaolivia.medium.com/
 - Palmer Luckey: https://palmerluckey.com/
 - Patrick Collison: https://patrickcollison.com/dispatches
 - Paul Graham: https://paulgraham.com/
 - Pauline Bakhtiari (Pawlean): https://www.pawlean.com/
 - Phil Schmid: https://www.philschmid.de/
+- Raymond Chen: https://devblogs.microsoft.com/oldnewthing/
 - Rob Leathern: https://robleathern.substack.com/
 - Salvatore Sanfilippo (antirez): https://antirez.com/
 - Satya Nadella: https://snscratchpad.com/
 - Sean Goedecke: https://www.seangoedecke.com/
 - Shengzhe: https://shengzhe.ai/posts/
 - Shreya Shankar: https://www.sh-reya.com/blog
+- Simon Willison: https://simonwillison.net/
 - Soumith Chintala: https://soumith.ch/blog
 - Sunnie Kapar: https://sunniekapar.com/
 - Sylvia Look: https://sylvialook.medium.com/
 - Thor Schaeff: https://thorweb.dev/blog/introduction
+- Xe Iaso: https://xeiaso.net/

@@ -2,9 +2,9 @@
 
 > A collection of metadata: perspectives shared by individuals through written works.
 
-Last updated: 2026-12-23 10:30:07 SGT
-Writers in scope: 36
-Indexed works: 10
+Last updated: 2026-12-23 10:42:11 SGT
+Writers in scope: 35
+Indexed works: 8
 
 ## Machine-Readable Endpoints
 
@@ -35,7 +35,6 @@ Indexed works: 10
 - Ivan Leo: https://ivanleo.com/blog
 - Jason Wei: https://www.jasonwei.net/blog
 - Joshua Saxe: https://joshuasaxe181906.substack.com/
-- Katie Harbath: https://anchorchange.substack.com/
 - Lauren Tan: https://www.no.lol/
 - Lucas Beyer: https://lucasb.eyer.be/#articles
 - Marc Andreessen: https://pmarca.substack.com/

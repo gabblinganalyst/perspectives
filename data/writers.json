@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_sgt": "2026-12-23 10:30:07",
-  "total_writers": 36,
+  "generated_at_sgt": "2026-12-23 10:42:11",
+  "total_writers": 35,
   "allowed_role_categories": [
     "Technology financier",
     "Technology researcher",
@@ -278,20 +278,6 @@
       "roles": [
         "Technology builder",
         "Technology researcher"
-      ]
-    },
-    {
-      "id": "katie_harbath",
-      "name": "Katie Harbath",
-      "blog_name": "Anchor Change",
-      "blog_url": "https://anchorchange.substack.com/",
-      "technology_ecosystem_role_category": "Technology seller, Technology builder",
-      "tier": "RSS_ATOM",
-      "endpoint_url": "https://anchorchange.substack.com/feed",
-      "primary_role": "Technology seller",
-      "roles": [
-        "Technology seller",
-        "Technology builder"
       ]
     },
     {

@@ -3,7 +3,7 @@
   <title>Perspectives</title>
   <subtitle>A collection of metadata: perspectives shared by individuals through written works.</subtitle>
   <id>https://gabblinganalyst.github.io/perspectives/</id>
-  <updated>2026-12-23T02:30:42Z</updated>
+  <updated>2026-12-23T02:42:46Z</updated>
   <link href="https://gabblinganalyst.github.io/perspectives/" rel="alternate" type="text/html" />
   <link href="https://gabblinganalyst.github.io/perspectives/feed.xml" rel="self" type="application/atom+xml" />
   <entry>
@@ -18,20 +18,6 @@
     </author>
     <category term="Technology builder" />
     <summary type="text">Ivan Leo (Ivan Leo's Blog).</summary>
-  </entry>
-  <entry>
-    <id>https://anchorchange.substack.com/p/personal-branding-lessons-2026</id>
-    <title>I outsourced my personal branding this year. It failed. — Katie Harbath</title>
-    <link href="https://anchorchange.substack.com/p/personal-branding-lessons-2026" rel="alternate" type="text/html" />
-    <updated>2026-12-21T14:02:19Z</updated>
-    <published>2026-12-21T14:02:19Z</published>
-    <author>
-      <name>Katie Harbath</name>
-      <uri>https://anchorchange.substack.com/</uri>
-    </author>
-    <category term="Technology seller" />
-    <category term="Technology builder" />
-    <summary type="text">Katie Harbath (Anchor Change).</summary>
   </entry>
   <entry>
     <id>https://borischerny.com/ai/2026/12/21/software-singularity.html</id>
@@ -87,20 +73,6 @@
     <category term="Technology financier" />
     <category term="Technology builder" />
     <summary type="text">Elad Gil (Elad Blog).</summary>
-  </entry>
-  <entry>
-    <id>https://anchorchange.substack.com/p/my-favorite-books-and-podcasts-of</id>
-    <title>My favorite books and podcasts of 2026 — Katie Harbath</title>
-    <link href="https://anchorchange.substack.com/p/my-favorite-books-and-podcasts-of" rel="alternate" type="text/html" />
-    <updated>2026-12-13T20:22:20Z</updated>
-    <published>2026-12-13T20:22:20Z</published>
-    <author>
-      <name>Katie Harbath</name>
-      <uri>https://anchorchange.substack.com/</uri>
-    </author>
-    <category term="Technology seller" />
-    <category term="Technology builder" />
-    <summary type="text">Katie Harbath (Anchor Change).</summary>
   </entry>
   <entry>
     <id>https://eugeneyan.com/speaking/neurips-2026</id>

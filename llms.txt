@@ -2,9 +2,9 @@
 
 > A collection of metadata: perspectives shared by individuals through written works.
 
-Last updated: 2026-12-23 19:23:54 SGT
-Writers in scope: 52
-Indexed works: 67
+Last updated: 2026-12-23 20:39:53 SGT
+Writers in scope: 53
+Indexed works: 96
 
 ## Machine-Readable Endpoints
 
@@ -62,6 +62,7 @@ Indexed works: 67
 - Sean Goedecke: https://www.seangoedecke.com/
 - Shengzhe: https://shengzhe.ai/posts/
 - Shreya Shankar: https://www.sh-reya.com/blog
+- Simon Willison: https://simonwillison.net/
 - Soumith Chintala: https://soumith.ch/blog
 - Sunnie Kapar: https://sunniekapar.com/
 - Sylvia Look: https://sylvialook.medium.com/

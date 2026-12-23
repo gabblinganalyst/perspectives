@@ -3,65 +3,9 @@
   <title>Perspectives</title>
   <subtitle>A collection of metadata: perspectives shared by individuals through written works.</subtitle>
   <id>https://gabblinganalyst.github.io/perspectives/</id>
-  <updated>2026-12-23T08:48:32Z</updated>
+  <updated>2026-12-23T11:24:43Z</updated>
   <link href="https://gabblinganalyst.github.io/perspectives/" rel="alternate" type="text/html" />
   <link href="https://gabblinganalyst.github.io/perspectives/feed.xml" rel="self" type="application/atom+xml" />
-  <entry>
-    <id>https://simonwillison.net/2026/Dec/22/opentelemetry-traces/</id>
-    <title>Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) — Simon Willison</title>
-    <link href="https://simonwillison.net/2026/Dec/22/opentelemetry-traces/" rel="alternate" type="text/html" />
-    <updated>2026-12-22T23:58:27Z</updated>
-    <published>2026-12-22T23:58:27Z</published>
-    <author>
-      <name>Simon Willison</name>
-      <uri>https://simonwillison.net/</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology researcher" />
-    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
-  </entry>
-  <entry>
-    <id>https://simonwillison.net/2026/Dec/22/llm-anthropic/</id>
-    <title>llm-anthropic 0.32 — Simon Willison</title>
-    <link href="https://simonwillison.net/2026/Dec/22/llm-anthropic/" rel="alternate" type="text/html" />
-    <updated>2026-12-22T23:53:09Z</updated>
-    <published>2026-12-22T23:53:09Z</published>
-    <author>
-      <name>Simon Willison</name>
-      <uri>https://simonwillison.net/</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology researcher" />
-    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
-  </entry>
-  <entry>
-    <id>https://simonwillison.net/2026/Dec/22/datasette-export-database/</id>
-    <title>datasette-export-database 0.3a3 — Simon Willison</title>
-    <link href="https://simonwillison.net/2026/Dec/22/datasette-export-database/" rel="alternate" type="text/html" />
-    <updated>2026-12-22T23:57:20Z</updated>
-    <published>2026-12-22T23:57:20Z</published>
-    <author>
-      <name>Simon Willison</name>
-      <uri>https://simonwillison.net/</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology researcher" />
-    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
-  </entry>
-  <entry>
-    <id>https://simonwillison.net/2026/Dec/22/asgi-gzip/</id>
-    <title>asgi-gzip 0.4 — Simon Willison</title>
-    <link href="https://simonwillison.net/2026/Dec/22/asgi-gzip/" rel="alternate" type="text/html" />
-    <updated>2026-12-22T23:49:26Z</updated>
-    <published>2026-12-22T23:49:26Z</published>
-    <author>
-      <name>Simon Willison</name>
-      <uri>https://simonwillison.net/</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology researcher" />
-    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
-  </entry>
   <entry>
     <id>https://seangoedecke.com/2026-wrapup/</id>
     <title>2026 was another great year for this blog — Sean Goedecke</title>
@@ -89,20 +33,6 @@
     <summary type="text">Ivan Leo (Ivan Leo's Blog).</summary>
   </entry>
   <entry>
-    <id>https://simonwillison.net/2026/Dec/21/artificial-analysis/</id>
-    <title>Quoting Artificial Analysis — Simon Willison</title>
-    <link href="https://simonwillison.net/2026/Dec/21/artificial-analysis/" rel="alternate" type="text/html" />
-    <updated>2026-12-21T23:59:32Z</updated>
-    <published>2026-12-21T23:59:32Z</published>
-    <author>
-      <name>Simon Willison</name>
-      <uri>https://simonwillison.net/</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology researcher" />
-    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
-  </entry>
-  <entry>
     <id>https://xeiaso.net/blog/2026/anubis-v2-hcl/</id>
     <title>Proposal for Anubis v2's configuration parser via HCL — Xe Iaso</title>
     <link href="https://xeiaso.net/blog/2026/anubis-v2-hcl/" rel="alternate" type="text/html" />
@@ -115,48 +45,6 @@
     <category term="Technology builder" />
     <category term="Technology seller" />
     <summary type="text">Xe Iaso (Xe Iaso).</summary>
-  </entry>
-  <entry>
-    <id>https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/</id>
-    <title>Fetching and streaming user-provided URLs with safehttpx — Simon Willison</title>
-    <link href="https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/" rel="alternate" type="text/html" />
-    <updated>2026-12-21T04:55:00Z</updated>
-    <published>2026-12-21T04:55:00Z</published>
-    <author>
-      <name>Simon Willison</name>
-      <uri>https://simonwillison.net/</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology researcher" />
-    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
-  </entry>
-  <entry>
-    <id>https://simonwillison.net/2026/Dec/21/datasette-files/</id>
-    <title>Datasette Files (Datasette Advent Day 21) — Simon Willison</title>
-    <link href="https://simonwillison.net/2026/Dec/21/datasette-files/" rel="alternate" type="text/html" />
-    <updated>2026-12-21T20:27:51Z</updated>
-    <published>2026-12-21T20:27:51Z</published>
-    <author>
-      <name>Simon Willison</name>
-      <uri>https://simonwillison.net/</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology researcher" />
-    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
-  </entry>
-  <entry>
-    <id>https://simonwillison.net/2026/Dec/21/claude-5-6/</id>
-    <title>Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you — Simon Willison</title>
-    <link href="https://simonwillison.net/2026/Dec/21/claude-5-6/" rel="alternate" type="text/html" />
-    <updated>2026-12-21T23:47:39Z</updated>
-    <published>2026-12-21T23:47:39Z</published>
-    <author>
-      <name>Simon Willison</name>
-      <uri>https://simonwillison.net/</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology researcher" />
-    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
   </entry>
   <entry>
     <id>https://devblogs.microsoft.com/oldnewthing/20261221-00/?p=112968/</id>
@@ -227,20 +115,6 @@
     <summary type="text">John Gruber (Daring Fireball).</summary>
   </entry>
   <entry>
-    <id>https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/</id>
-    <title>The Web Component (Datasette Advent Day 20) — Simon Willison</title>
-    <link href="https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/" rel="alternate" type="text/html" />
-    <updated>2026-12-20T22:50:17Z</updated>
-    <published>2026-12-20T22:50:17Z</published>
-    <author>
-      <name>Simon Willison</name>
-      <uri>https://simonwillison.net/</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology researcher" />
-    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
-  </entry>
-  <entry>
     <id>https://snscratchpad.com/posts/the-asymmetry-of-fire/</id>
     <title>The asymmetry of fire and new physics of cyber — Satya Nadella</title>
     <link href="https://snscratchpad.com/posts/the-asymmetry-of-fire/" rel="alternate" type="text/html" />
@@ -267,34 +141,6 @@
     <category term="Technology builder" />
     <category term="Technology researcher" />
     <summary type="text">John Gruber (Daring Fireball).</summary>
-  </entry>
-  <entry>
-    <id>https://simonwillison.net/2026/Dec/19/maciej-ceglowski/</id>
-    <title>Quoting Maciej Cegłowski — Simon Willison</title>
-    <link href="https://simonwillison.net/2026/Dec/19/maciej-ceglowski/" rel="alternate" type="text/html" />
-    <updated>2026-12-19T21:53:24Z</updated>
-    <published>2026-12-19T21:53:24Z</published>
-    <author>
-      <name>Simon Willison</name>
-      <uri>https://simonwillison.net/</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology researcher" />
-    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
-  </entry>
-  <entry>
-    <id>https://simonwillison.net/2026/Dec/19/datasette-io/</id>
-    <title>How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) — Simon Willison</title>
-    <link href="https://simonwillison.net/2026/Dec/19/datasette-io/" rel="alternate" type="text/html" />
-    <updated>2026-12-19T23:56:01Z</updated>
-    <published>2026-12-19T23:56:01Z</published>
-    <author>
-      <name>Simon Willison</name>
-      <uri>https://simonwillison.net/</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology researcher" />
-    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
   </entry>
   <entry>
     <id>https://blog.coredump.cx/p/basic-beep-theory</id>
@@ -366,48 +212,6 @@
     <summary type="text">Sean Goedecke (Sean Goedecke).</summary>
   </entry>
   <entry>
-    <id>https://simonwillison.net/2026/Dec/18/search-open-data-portals/</id>
-    <title>Search open data portals and import data into Datasette (Datasette Advent Day 18) — Simon Willison</title>
-    <link href="https://simonwillison.net/2026/Dec/18/search-open-data-portals/" rel="alternate" type="text/html" />
-    <updated>2026-12-18T21:31:00Z</updated>
-    <published>2026-12-18T21:31:00Z</published>
-    <author>
-      <name>Simon Willison</name>
-      <uri>https://simonwillison.net/</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology researcher" />
-    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
-  </entry>
-  <entry>
-    <id>https://simonwillison.net/2026/Dec/18/hang-xu/</id>
-    <title>Quoting Hang Xu — Simon Willison</title>
-    <link href="https://simonwillison.net/2026/Dec/18/hang-xu/" rel="alternate" type="text/html" />
-    <updated>2026-12-18T08:03:51Z</updated>
-    <published>2026-12-18T08:03:51Z</published>
-    <author>
-      <name>Simon Willison</name>
-      <uri>https://simonwillison.net/</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology researcher" />
-    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
-  </entry>
-  <entry>
-    <id>https://simonwillison.net/2026/Dec/18/gilad-edelman/</id>
-    <title>Quoting Gilad Edelman — Simon Willison</title>
-    <link href="https://simonwillison.net/2026/Dec/18/gilad-edelman/" rel="alternate" type="text/html" />
-    <updated>2026-12-18T00:27:27Z</updated>
-    <published>2026-12-18T00:27:27Z</published>
-    <author>
-      <name>Simon Willison</name>
-      <uri>https://simonwillison.net/</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology researcher" />
-    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
-  </entry>
-  <entry>
     <id>https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/</id>
     <title>One of These News Organizations Is Not Like the Others — John Gruber</title>
     <link href="https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/" rel="alternate" type="text/html" />
@@ -422,20 +226,6 @@
     <summary type="text">John Gruber (Daring Fireball).</summary>
   </entry>
   <entry>
-    <id>https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/</id>
-    <title>llm-openai-via-codex 0.1a1 — Simon Willison</title>
-    <link href="https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/" rel="alternate" type="text/html" />
-    <updated>2026-12-18T07:10:13Z</updated>
-    <published>2026-12-18T07:10:13Z</published>
-    <author>
-      <name>Simon Willison</name>
-      <uri>https://simonwillison.net/</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology researcher" />
-    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
-  </entry>
-  <entry>
     <id>https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html?unlocked_article_code=1.YVE.urxw.dCW9GoiJstEy&amp;smid=nytcore-ios-share</id>
     <title>Jensen Huang Admitted to Affairs With More Foreign Women — John Gruber</title>
     <link href="https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html?unlocked_article_code=1.YVE.urxw.dCW9GoiJstEy&amp;smid=nytcore-ios-share" rel="alternate" type="text/html" />
@@ -448,20 +238,6 @@
     <category term="Technology builder" />
     <category term="Technology researcher" />
     <summary type="text">John Gruber (Daring Fireball).</summary>
-  </entry>
-  <entry>
-    <id>https://simonwillison.net/2026/Dec/18/ijson-pyodide/</id>
-    <title>ijson-pyodide 3.6.0.post1 — Simon Willison</title>
-    <link href="https://simonwillison.net/2026/Dec/18/ijson-pyodide/" rel="alternate" type="text/html" />
-    <updated>2026-12-18T17:30:39Z</updated>
-    <published>2026-12-18T17:30:39Z</published>
-    <author>
-      <name>Simon Willison</name>
-      <uri>https://simonwillison.net/</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology researcher" />
-    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
   </entry>
   <entry>
     <id>https://devblogs.microsoft.com/oldnewthing/20261218-00/?p=112961/</id>
@@ -489,48 +265,6 @@
     <category term="Technology builder" />
     <category term="Technology researcher" />
     <summary type="text">John Gruber (Daring Fireball).</summary>
-  </entry>
-  <entry>
-    <id>https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/</id>
-    <title>datasette-unsafe-root-for-all 0.1a0 — Simon Willison</title>
-    <link href="https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/" rel="alternate" type="text/html" />
-    <updated>2026-12-18T15:33:37Z</updated>
-    <published>2026-12-18T15:33:37Z</published>
-    <author>
-      <name>Simon Willison</name>
-      <uri>https://simonwillison.net/</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology researcher" />
-    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
-  </entry>
-  <entry>
-    <id>https://simonwillison.net/2026/Dec/18/datasette-open-data-search/</id>
-    <title>datasette-open-data-search 0.1a0 — Simon Willison</title>
-    <link href="https://simonwillison.net/2026/Dec/18/datasette-open-data-search/" rel="alternate" type="text/html" />
-    <updated>2026-12-18T19:54:46Z</updated>
-    <published>2026-12-18T19:54:46Z</published>
-    <author>
-      <name>Simon Willison</name>
-      <uri>https://simonwillison.net/</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology researcher" />
-    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
-  </entry>
-  <entry>
-    <id>https://simonwillison.net/2026/Dec/18/datasette-import-from-url/</id>
-    <title>datasette-import-from-url 0.1a1 — Simon Willison</title>
-    <link href="https://simonwillison.net/2026/Dec/18/datasette-import-from-url/" rel="alternate" type="text/html" />
-    <updated>2026-12-18T19:58:31Z</updated>
-    <published>2026-12-18T19:58:31Z</published>
-    <author>
-      <name>Simon Willison</name>
-      <uri>https://simonwillison.net/</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology researcher" />
-    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
   </entry>
   <entry>
     <id>https://www.lux.camera/iphone-duo-camera-review/</id>
@@ -561,6 +295,20 @@
     <summary type="text">John Gruber (Daring Fireball).</summary>
   </entry>
   <entry>
+    <id>https://patrickcollison.com/dispatches/chess-and-ai</id>
+    <title>Chess and AI — Patrick Collison</title>
+    <link href="https://patrickcollison.com/dispatches/chess-and-ai" rel="alternate" type="text/html" />
+    <updated>2026-12-18T00:00:00Z</updated>
+    <published>2026-12-18T00:00:00Z</published>
+    <author>
+      <name>Patrick Collison</name>
+      <uri>https://patrickcollison.com/dispatches</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology financier" />
+    <summary type="text">Patrick Collison (Patrick Collison).</summary>
+  </entry>
+  <entry>
     <id>https://daringfireball.net/2026/12/skydemo</id>
     <title>★ Skydemo — John Gruber</title>
     <link href="https://daringfireball.net/2026/12/skydemo" rel="alternate" type="text/html" />
@@ -588,20 +336,6 @@
     <summary type="text">Raymond Chen (The Old New Thing).</summary>
   </entry>
   <entry>
-    <id>https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/</id>
-    <title>UK mountains in the Grand Canyon — Simon Willison</title>
-    <link href="https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/" rel="alternate" type="text/html" />
-    <updated>2026-12-17T22:32:19Z</updated>
-    <published>2026-12-17T22:32:19Z</published>
-    <author>
-      <name>Simon Willison</name>
-      <uri>https://simonwillison.net/</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology researcher" />
-    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
-  </entry>
-  <entry>
     <id>https://eclecticlight.co/2026/12/14/apple-has-just-released-updates-to-macos-golden-gate-27-3-tahoe-26-7-4-sequoia-15-8-4/</id>
     <title>Reminder: Version Numbering Is Off-by-One in the OS 27 Cycle — John Gruber</title>
     <link href="https://eclecticlight.co/2026/12/14/apple-has-just-released-updates-to-macos-golden-gate-27-3-tahoe-26-7-4-sequoia-15-8-4/" rel="alternate" type="text/html" />
@@ -616,20 +350,6 @@
     <summary type="text">John Gruber (Daring Fireball).</summary>
   </entry>
   <entry>
-    <id>https://simonwillison.net/2026/Dec/17/re2-pyodide/</id>
-    <title>re2-pyodide v1.1.20261208 — Simon Willison</title>
-    <link href="https://simonwillison.net/2026/Dec/17/re2-pyodide/" rel="alternate" type="text/html" />
-    <updated>2026-12-17T00:42:42Z</updated>
-    <published>2026-12-17T00:42:42Z</published>
-    <author>
-      <name>Simon Willison</name>
-      <uri>https://simonwillison.net/</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology researcher" />
-    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
-  </entry>
-  <entry>
     <id>https://medium.com/signal-v-noise/in-store-good-vs-at-home-good-ffc9001824b9</id>
     <title>In-Store Good vs. At-Home Good — John Gruber</title>
     <link href="https://medium.com/signal-v-noise/in-store-good-vs-at-home-good-ffc9001824b9" rel="alternate" type="text/html" />
@@ -642,34 +362,6 @@
     <category term="Technology builder" />
     <category term="Technology researcher" />
     <summary type="text">John Gruber (Daring Fireball).</summary>
-  </entry>
-  <entry>
-    <id>https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/</id>
-    <title>datasette-enrichments-re2 0.2a0 — Simon Willison</title>
-    <link href="https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/" rel="alternate" type="text/html" />
-    <updated>2026-12-17T01:02:01Z</updated>
-    <published>2026-12-17T01:02:01Z</published>
-    <author>
-      <name>Simon Willison</name>
-      <uri>https://simonwillison.net/</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology researcher" />
-    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
-  </entry>
-  <entry>
-    <id>https://simonwillison.net/2026/Dec/17/datasette-paper/</id>
-    <title>Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) — Simon Willison</title>
-    <link href="https://simonwillison.net/2026/Dec/17/datasette-paper/" rel="alternate" type="text/html" />
-    <updated>2026-12-17T21:14:21Z</updated>
-    <published>2026-12-17T21:14:21Z</published>
-    <author>
-      <name>Simon Willison</name>
-      <uri>https://simonwillison.net/</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology researcher" />
-    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
   </entry>
   <entry>
     <id>https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/</id>
@@ -699,20 +391,6 @@
     <summary type="text">Elad Gil (Elad Blog).</summary>
   </entry>
   <entry>
-    <id>https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/</id>
-    <title>xkcd 3338: Internet Friends — Simon Willison</title>
-    <link href="https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/" rel="alternate" type="text/html" />
-    <updated>2026-12-16T22:17:40Z</updated>
-    <published>2026-12-16T22:17:40Z</published>
-    <author>
-      <name>Simon Willison</name>
-      <uri>https://simonwillison.net/</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology researcher" />
-    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
-  </entry>
-  <entry>
     <id>https://devblogs.microsoft.com/oldnewthing/20261216-00/?p=112957/</id>
     <title>How can my top-level window intercept all keyboard messages destinated for child windows? — Raymond Chen</title>
     <link href="https://devblogs.microsoft.com/oldnewthing/20261216-00/?p=112957/" rel="alternate" type="text/html" />
@@ -724,48 +402,6 @@
     </author>
     <category term="Technology builder" />
     <summary type="text">Raymond Chen (The Old New Thing).</summary>
-  </entry>
-  <entry>
-    <id>https://simonwillison.net/2026/Dec/16/datasette-enrichments/</id>
-    <title>Datasette Enrichments (Datasette Advent Day 16) — Simon Willison</title>
-    <link href="https://simonwillison.net/2026/Dec/16/datasette-enrichments/" rel="alternate" type="text/html" />
-    <updated>2026-12-16T23:54:15Z</updated>
-    <published>2026-12-16T23:54:15Z</published>
-    <author>
-      <name>Simon Willison</name>
-      <uri>https://simonwillison.net/</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology researcher" />
-    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
-  </entry>
-  <entry>
-    <id>https://simonwillison.net/2026/Dec/16/datasette/</id>
-    <title>datasette 1.0a49 — Simon Willison</title>
-    <link href="https://simonwillison.net/2026/Dec/16/datasette/" rel="alternate" type="text/html" />
-    <updated>2026-12-16T05:30:37Z</updated>
-    <published>2026-12-16T05:30:37Z</published>
-    <author>
-      <name>Simon Willison</name>
-      <uri>https://simonwillison.net/</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology researcher" />
-    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
-  </entry>
-  <entry>
-    <id>https://simonwillison.net/2026/Dec/16/sighting-420517649/</id>
-    <title>California Brown Pelican — Simon Willison</title>
-    <link href="https://simonwillison.net/2026/Dec/16/sighting-420517649/" rel="alternate" type="text/html" />
-    <updated>2026-12-16T16:35:00Z</updated>
-    <published>2026-12-16T16:35:00Z</published>
-    <author>
-      <name>Simon Willison</name>
-      <uri>https://simonwillison.net/</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology researcher" />
-    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
   </entry>
   <entry>
     <id>https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx</id>
@@ -796,20 +432,6 @@
     <summary type="text">John Gruber (Daring Fireball).</summary>
   </entry>
   <entry>
-    <id>https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/</id>
-    <title>Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) — Simon Willison</title>
-    <link href="https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/" rel="alternate" type="text/html" />
-    <updated>2026-12-15T23:54:07Z</updated>
-    <published>2026-12-15T23:54:07Z</published>
-    <author>
-      <name>Simon Willison</name>
-      <uri>https://simonwillison.net/</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology researcher" />
-    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
-  </entry>
-  <entry>
     <id>https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/</id>
     <title>The case of the bug that caused network cards to catch fire, literally — Raymond Chen</title>
     <link href="https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/" rel="alternate" type="text/html" />
@@ -835,20 +457,6 @@
     <category term="Technology builder" />
     <category term="Technology researcher" />
     <summary type="text">John Gruber (Daring Fireball).</summary>
-  </entry>
-  <entry>
-    <id>https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/</id>
-    <title>datasette-agent-sandbox-sprites 0.1a0 — Simon Willison</title>
-    <link href="https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/" rel="alternate" type="text/html" />
-    <updated>2026-12-15T22:58:14Z</updated>
-    <published>2026-12-15T22:58:14Z</published>
-    <author>
-      <name>Simon Willison</name>
-      <uri>https://simonwillison.net/</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology researcher" />
-    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
   </entry>
   <entry>
     <id>https://daringfireball.net/linked/2026/12/14/siri-ai-273-updates</id>

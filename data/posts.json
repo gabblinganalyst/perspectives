@@ -1,60 +1,12 @@
 {
   "schema_version": 1,
-  "run_id": "run_20261223T084742Z_d427fb8b",
-  "generated_at_utc": "2026-12-23 08:47:42 UTC",
-  "generated_at_sgt": "2026-12-23 16:47:42",
+  "run_id": "run_20261223T112354Z_70df95fe",
+  "generated_at_utc": "2026-12-23 11:23:54 UTC",
+  "generated_at_sgt": "2026-12-23 19:23:54",
   "window_start_sgt": "2026-12-09",
   "window_end_sgt": "2026-12-23",
-  "total_posts": 95,
+  "total_posts": 67,
   "posts": [
-    {
-      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
-      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
-      "writer_id": "simon_willison",
-      "writer_name": "Simon Willison",
-      "blog_name": "Simon Willison's Weblog",
-      "blog_url": "https://simonwillison.net/",
-      "technology_ecosystem_role_category": "Technology builder, Technology researcher",
-      "published_at": "2026-12-22T23:58:27Z",
-      "published_date": "2026-12-22",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
-    },
-    {
-      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
-      "title": "llm-anthropic 0.32",
-      "writer_id": "simon_willison",
-      "writer_name": "Simon Willison",
-      "blog_name": "Simon Willison's Weblog",
-      "blog_url": "https://simonwillison.net/",
-      "technology_ecosystem_role_category": "Technology builder, Technology researcher",
-      "published_at": "2026-12-22T23:53:09Z",
-      "published_date": "2026-12-22",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
-    },
-    {
-      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
-      "title": "datasette-export-database 0.3a3",
-      "writer_id": "simon_willison",
-      "writer_name": "Simon Willison",
-      "blog_name": "Simon Willison's Weblog",
-      "blog_url": "https://simonwillison.net/",
-      "technology_ecosystem_role_category": "Technology builder, Technology researcher",
-      "published_at": "2026-12-22T23:57:20Z",
-      "published_date": "2026-12-22",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
-    },
-    {
-      "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
-      "title": "asgi-gzip 0.4",
-      "writer_id": "simon_willison",
-      "writer_name": "Simon Willison",
-      "blog_name": "Simon Willison's Weblog",
-      "blog_url": "https://simonwillison.net/",
-      "technology_ecosystem_role_category": "Technology builder, Technology researcher",
-      "published_at": "2026-12-22T23:49:26Z",
-      "published_date": "2026-12-22",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
-    },
     {
       "url": "https://seangoedecke.com/2026-wrapup/",
       "title": "2026 was another great year for this blog",
@@ -80,18 +32,6 @@
       "first_seen_at_sgt": "2026-12-22 20:34:03"
     },
     {
-      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
-      "title": "Quoting Artificial Analysis",
-      "writer_id": "simon_willison",
-      "writer_name": "Simon Willison",
-      "blog_name": "Simon Willison's Weblog",
-      "blog_url": "https://simonwillison.net/",
-      "technology_ecosystem_role_category": "Technology builder, Technology researcher",
-      "published_at": "2026-12-21T23:59:32Z",
-      "published_date": "2026-12-21",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
-    },
-    {
       "url": "https://xeiaso.net/blog/2026/anubis-v2-hcl/",
       "title": "Proposal for Anubis v2's configuration parser via HCL",
       "writer_id": "xe_iaso",
@@ -100,42 +40,6 @@
       "blog_url": "https://xeiaso.net/",
       "technology_ecosystem_role_category": "Technology builder, Technology seller",
       "published_at": "2026-12-21T00:00:00Z",
-      "published_date": "2026-12-21",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
-    },
-    {
-      "url": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
-      "title": "Fetching and streaming user-provided URLs with safehttpx",
-      "writer_id": "simon_willison",
-      "writer_name": "Simon Willison",
-      "blog_name": "Simon Willison's Weblog",
-      "blog_url": "https://simonwillison.net/",
-      "technology_ecosystem_role_category": "Technology builder, Technology researcher",
-      "published_at": "2026-12-21T04:55:00Z",
-      "published_date": "2026-12-21",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
-    },
-    {
-      "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
-      "title": "Datasette Files (Datasette Advent Day 21)",
-      "writer_id": "simon_willison",
-      "writer_name": "Simon Willison",
-      "blog_name": "Simon Willison's Weblog",
-      "blog_url": "https://simonwillison.net/",
-      "technology_ecosystem_role_category": "Technology builder, Technology researcher",
-      "published_at": "2026-12-21T20:27:51Z",
-      "published_date": "2026-12-21",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
-    },
-    {
-      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "writer_id": "simon_willison",
-      "writer_name": "Simon Willison",
-      "blog_name": "Simon Willison's Weblog",
-      "blog_url": "https://simonwillison.net/",
-      "technology_ecosystem_role_category": "Technology builder, Technology researcher",
-      "published_at": "2026-12-21T23:47:39Z",
       "published_date": "2026-12-21",
       "first_seen_at_sgt": "2026-12-23 16:47:42"
     },
@@ -200,18 +104,6 @@
       "first_seen_at_sgt": "2026-12-23 16:47:42"
     },
     {
-      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
-      "title": "The Web Component (Datasette Advent Day 20)",
-      "writer_id": "simon_willison",
-      "writer_name": "Simon Willison",
-      "blog_name": "Simon Willison's Weblog",
-      "blog_url": "https://simonwillison.net/",
-      "technology_ecosystem_role_category": "Technology builder, Technology researcher",
-      "published_at": "2026-12-20T22:50:17Z",
-      "published_date": "2026-12-20",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
-    },
-    {
       "url": "https://snscratchpad.com/posts/the-asymmetry-of-fire/",
       "title": "The asymmetry of fire and new physics of cyber",
       "writer_id": "sn_scratchpad",
@@ -232,30 +124,6 @@
       "blog_url": "https://daringfireball.net/",
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-19T03:58:20Z",
-      "published_date": "2026-12-19",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
-    },
-    {
-      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
-      "title": "Quoting Maciej Cegłowski",
-      "writer_id": "simon_willison",
-      "writer_name": "Simon Willison",
-      "blog_name": "Simon Willison's Weblog",
-      "blog_url": "https://simonwillison.net/",
-      "technology_ecosystem_role_category": "Technology builder, Technology researcher",
-      "published_at": "2026-12-19T21:53:24Z",
-      "published_date": "2026-12-19",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
-    },
-    {
-      "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
-      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
-      "writer_id": "simon_willison",
-      "writer_name": "Simon Willison",
-      "blog_name": "Simon Willison's Weblog",
-      "blog_url": "https://simonwillison.net/",
-      "technology_ecosystem_role_category": "Technology builder, Technology researcher",
-      "published_at": "2026-12-19T23:56:01Z",
       "published_date": "2026-12-19",
       "first_seen_at_sgt": "2026-12-23 16:47:42"
     },
@@ -320,42 +188,6 @@
       "first_seen_at_sgt": "2026-12-23 16:47:42"
     },
     {
-      "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
-      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
-      "writer_id": "simon_willison",
-      "writer_name": "Simon Willison",
-      "blog_name": "Simon Willison's Weblog",
-      "blog_url": "https://simonwillison.net/",
-      "technology_ecosystem_role_category": "Technology builder, Technology researcher",
-      "published_at": "2026-12-18T21:31:00Z",
-      "published_date": "2026-12-18",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
-    },
-    {
-      "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
-      "title": "Quoting Hang Xu",
-      "writer_id": "simon_willison",
-      "writer_name": "Simon Willison",
-      "blog_name": "Simon Willison's Weblog",
-      "blog_url": "https://simonwillison.net/",
-      "technology_ecosystem_role_category": "Technology builder, Technology researcher",
-      "published_at": "2026-12-18T08:03:51Z",
-      "published_date": "2026-12-18",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
-    },
-    {
-      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
-      "title": "Quoting Gilad Edelman",
-      "writer_id": "simon_willison",
-      "writer_name": "Simon Willison",
-      "blog_name": "Simon Willison's Weblog",
-      "blog_url": "https://simonwillison.net/",
-      "technology_ecosystem_role_category": "Technology builder, Technology researcher",
-      "published_at": "2026-12-18T00:27:27Z",
-      "published_date": "2026-12-18",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
-    },
-    {
       "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
       "title": "One of These News Organizations Is Not Like the Others",
       "writer_id": "john_gruber",
@@ -368,18 +200,6 @@
       "first_seen_at_sgt": "2026-12-23 16:47:42"
     },
     {
-      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
-      "title": "llm-openai-via-codex 0.1a1",
-      "writer_id": "simon_willison",
-      "writer_name": "Simon Willison",
-      "blog_name": "Simon Willison's Weblog",
-      "blog_url": "https://simonwillison.net/",
-      "technology_ecosystem_role_category": "Technology builder, Technology researcher",
-      "published_at": "2026-12-18T07:10:13Z",
-      "published_date": "2026-12-18",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
-    },
-    {
       "url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html?unlocked_article_code=1.YVE.urxw.dCW9GoiJstEy&smid=nytcore-ios-share",
       "title": "Jensen Huang Admitted to Affairs With More Foreign Women",
       "writer_id": "john_gruber",
@@ -388,18 +208,6 @@
       "blog_url": "https://daringfireball.net/",
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-18T15:19:43Z",
-      "published_date": "2026-12-18",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
-    },
-    {
-      "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
-      "title": "ijson-pyodide 3.6.0.post1",
-      "writer_id": "simon_willison",
-      "writer_name": "Simon Willison",
-      "blog_name": "Simon Willison's Weblog",
-      "blog_url": "https://simonwillison.net/",
-      "technology_ecosystem_role_category": "Technology builder, Technology researcher",
-      "published_at": "2026-12-18T17:30:39Z",
       "published_date": "2026-12-18",
       "first_seen_at_sgt": "2026-12-23 16:47:42"
     },
@@ -428,42 +236,6 @@
       "first_seen_at_sgt": "2026-12-23 16:47:42"
     },
     {
-      "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
-      "title": "datasette-unsafe-root-for-all 0.1a0",
-      "writer_id": "simon_willison",
-      "writer_name": "Simon Willison",
-      "blog_name": "Simon Willison's Weblog",
-      "blog_url": "https://simonwillison.net/",
-      "technology_ecosystem_role_category": "Technology builder, Technology researcher",
-      "published_at": "2026-12-18T15:33:37Z",
-      "published_date": "2026-12-18",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
-    },
-    {
-      "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
-      "title": "datasette-open-data-search 0.1a0",
-      "writer_id": "simon_willison",
-      "writer_name": "Simon Willison",
-      "blog_name": "Simon Willison's Weblog",
-      "blog_url": "https://simonwillison.net/",
-      "technology_ecosystem_role_category": "Technology builder, Technology researcher",
-      "published_at": "2026-12-18T19:54:46Z",
-      "published_date": "2026-12-18",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
-    },
-    {
-      "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
-      "title": "datasette-import-from-url 0.1a1",
-      "writer_id": "simon_willison",
-      "writer_name": "Simon Willison",
-      "blog_name": "Simon Willison's Weblog",
-      "blog_url": "https://simonwillison.net/",
-      "technology_ecosystem_role_category": "Technology builder, Technology researcher",
-      "published_at": "2026-12-18T19:58:31Z",
-      "published_date": "2026-12-18",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
-    },
-    {
       "url": "https://www.lux.camera/iphone-duo-camera-review/",
       "title": "Ben Sandofsky’s iPhone Duo Camera Review",
       "writer_id": "john_gruber",
@@ -486,6 +258,18 @@
       "published_at": "2026-12-18T22:02:06Z",
       "published_date": "2026-12-18",
       "first_seen_at_sgt": "2026-12-23 16:47:42"
+    },
+    {
+      "url": "https://patrickcollison.com/dispatches/chess-and-ai",
+      "title": "Chess and AI",
+      "writer_id": "patrick_collison",
+      "writer_name": "Patrick Collison",
+      "blog_name": "Patrick Collison",
+      "blog_url": "https://patrickcollison.com/dispatches",
+      "technology_ecosystem_role_category": "Technology builder, Technology financier",
+      "published_at": "2026-12-18T00:00:00Z",
+      "published_date": "2026-12-18",
+      "first_seen_at_sgt": "2026-12-22 22:16:34"
     },
     {
       "url": "https://daringfireball.net/2026/12/skydemo",
@@ -512,18 +296,6 @@
       "first_seen_at_sgt": "2026-12-23 16:47:42"
     },
     {
-      "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
-      "title": "UK mountains in the Grand Canyon",
-      "writer_id": "simon_willison",
-      "writer_name": "Simon Willison",
-      "blog_name": "Simon Willison's Weblog",
-      "blog_url": "https://simonwillison.net/",
-      "technology_ecosystem_role_category": "Technology builder, Technology researcher",
-      "published_at": "2026-12-17T22:32:19Z",
-      "published_date": "2026-12-17",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
-    },
-    {
       "url": "https://eclecticlight.co/2026/12/14/apple-has-just-released-updates-to-macos-golden-gate-27-3-tahoe-26-7-4-sequoia-15-8-4/",
       "title": "Reminder: Version Numbering Is Off-by-One in the OS 27 Cycle",
       "writer_id": "john_gruber",
@@ -536,18 +308,6 @@
       "first_seen_at_sgt": "2026-12-23 16:47:42"
     },
     {
-      "url": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
-      "title": "re2-pyodide v1.1.20261208",
-      "writer_id": "simon_willison",
-      "writer_name": "Simon Willison",
-      "blog_name": "Simon Willison's Weblog",
-      "blog_url": "https://simonwillison.net/",
-      "technology_ecosystem_role_category": "Technology builder, Technology researcher",
-      "published_at": "2026-12-17T00:42:42Z",
-      "published_date": "2026-12-17",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
-    },
-    {
       "url": "https://medium.com/signal-v-noise/in-store-good-vs-at-home-good-ffc9001824b9",
       "title": "In-Store Good vs. At-Home Good",
       "writer_id": "john_gruber",
@@ -556,30 +316,6 @@
       "blog_url": "https://daringfireball.net/",
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-17T22:56:47Z",
-      "published_date": "2026-12-17",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
-    },
-    {
-      "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
-      "title": "datasette-enrichments-re2 0.2a0",
-      "writer_id": "simon_willison",
-      "writer_name": "Simon Willison",
-      "blog_name": "Simon Willison's Weblog",
-      "blog_url": "https://simonwillison.net/",
-      "technology_ecosystem_role_category": "Technology builder, Technology researcher",
-      "published_at": "2026-12-17T01:02:01Z",
-      "published_date": "2026-12-17",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
-    },
-    {
-      "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
-      "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
-      "writer_id": "simon_willison",
-      "writer_name": "Simon Willison",
-      "blog_name": "Simon Willison's Weblog",
-      "blog_url": "https://simonwillison.net/",
-      "technology_ecosystem_role_category": "Technology builder, Technology researcher",
-      "published_at": "2026-12-17T21:14:21Z",
       "published_date": "2026-12-17",
       "first_seen_at_sgt": "2026-12-23 16:47:42"
     },
@@ -608,18 +344,6 @@
       "first_seen_at_sgt": "2026-12-22 22:16:34"
     },
     {
-      "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
-      "title": "xkcd 3338: Internet Friends",
-      "writer_id": "simon_willison",
-      "writer_name": "Simon Willison",
-      "blog_name": "Simon Willison's Weblog",
-      "blog_url": "https://simonwillison.net/",
-      "technology_ecosystem_role_category": "Technology builder, Technology researcher",
-      "published_at": "2026-12-16T22:17:40Z",
-      "published_date": "2026-12-16",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
-    },
-    {
       "url": "https://devblogs.microsoft.com/oldnewthing/20261216-00/?p=112957/",
       "title": "How can my top-level window intercept all keyboard messages destinated for child windows?",
       "writer_id": "raymond_chen",
@@ -628,42 +352,6 @@
       "blog_url": "https://devblogs.microsoft.com/oldnewthing/",
       "technology_ecosystem_role_category": "Technology builder",
       "published_at": "2026-12-16T15:00:00Z",
-      "published_date": "2026-12-16",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
-    },
-    {
-      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
-      "title": "Datasette Enrichments (Datasette Advent Day 16)",
-      "writer_id": "simon_willison",
-      "writer_name": "Simon Willison",
-      "blog_name": "Simon Willison's Weblog",
-      "blog_url": "https://simonwillison.net/",
-      "technology_ecosystem_role_category": "Technology builder, Technology researcher",
-      "published_at": "2026-12-16T23:54:15Z",
-      "published_date": "2026-12-16",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
-    },
-    {
-      "url": "https://simonwillison.net/2026/Dec/16/datasette/",
-      "title": "datasette 1.0a49",
-      "writer_id": "simon_willison",
-      "writer_name": "Simon Willison",
-      "blog_name": "Simon Willison's Weblog",
-      "blog_url": "https://simonwillison.net/",
-      "technology_ecosystem_role_category": "Technology builder, Technology researcher",
-      "published_at": "2026-12-16T05:30:37Z",
-      "published_date": "2026-12-16",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
-    },
-    {
-      "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
-      "title": "California Brown Pelican",
-      "writer_id": "simon_willison",
-      "writer_name": "Simon Willison",
-      "blog_name": "Simon Willison's Weblog",
-      "blog_url": "https://simonwillison.net/",
-      "technology_ecosystem_role_category": "Technology builder, Technology researcher",
-      "published_at": "2026-12-16T16:35:00Z",
       "published_date": "2026-12-16",
       "first_seen_at_sgt": "2026-12-23 16:47:42"
     },
@@ -692,18 +380,6 @@
       "first_seen_at_sgt": "2026-12-23 16:47:42"
     },
     {
-      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
-      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
-      "writer_id": "simon_willison",
-      "writer_name": "Simon Willison",
-      "blog_name": "Simon Willison's Weblog",
-      "blog_url": "https://simonwillison.net/",
-      "technology_ecosystem_role_category": "Technology builder, Technology researcher",
-      "published_at": "2026-12-15T23:54:07Z",
-      "published_date": "2026-12-15",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
-    },
-    {
       "url": "https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/",
       "title": "The case of the bug that caused network cards to catch fire, literally",
       "writer_id": "raymond_chen",
@@ -724,18 +400,6 @@
       "blog_url": "https://daringfireball.net/",
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-15T18:26:01Z",
-      "published_date": "2026-12-15",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
-    },
-    {
-      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
-      "title": "datasette-agent-sandbox-sprites 0.1a0",
-      "writer_id": "simon_willison",
-      "writer_name": "Simon Willison",
-      "blog_name": "Simon Willison's Weblog",
-      "blog_url": "https://simonwillison.net/",
-      "technology_ecosystem_role_category": "Technology builder, Technology researcher",
-      "published_at": "2026-12-15T22:58:14Z",
       "published_date": "2026-12-15",
       "first_seen_at_sgt": "2026-12-23 16:47:42"
     },

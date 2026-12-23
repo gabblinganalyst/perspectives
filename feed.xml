@@ -3,9 +3,78 @@
   <title>Perspectives</title>
   <subtitle>A collection of metadata: perspectives shared by individuals through written works.</subtitle>
   <id>https://gabblinganalyst.github.io/perspectives/</id>
-  <updated>2026-12-23T07:21:28Z</updated>
+  <updated>2026-12-23T08:48:32Z</updated>
   <link href="https://gabblinganalyst.github.io/perspectives/" rel="alternate" type="text/html" />
   <link href="https://gabblinganalyst.github.io/perspectives/feed.xml" rel="self" type="application/atom+xml" />
+  <entry>
+    <id>https://simonwillison.net/2026/Dec/22/opentelemetry-traces/</id>
+    <title>Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) — Simon Willison</title>
+    <link href="https://simonwillison.net/2026/Dec/22/opentelemetry-traces/" rel="alternate" type="text/html" />
+    <updated>2026-12-22T23:58:27Z</updated>
+    <published>2026-12-22T23:58:27Z</published>
+    <author>
+      <name>Simon Willison</name>
+      <uri>https://simonwillison.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
+  </entry>
+  <entry>
+    <id>https://simonwillison.net/2026/Dec/22/llm-anthropic/</id>
+    <title>llm-anthropic 0.32 — Simon Willison</title>
+    <link href="https://simonwillison.net/2026/Dec/22/llm-anthropic/" rel="alternate" type="text/html" />
+    <updated>2026-12-22T23:53:09Z</updated>
+    <published>2026-12-22T23:53:09Z</published>
+    <author>
+      <name>Simon Willison</name>
+      <uri>https://simonwillison.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
+  </entry>
+  <entry>
+    <id>https://simonwillison.net/2026/Dec/22/datasette-export-database/</id>
+    <title>datasette-export-database 0.3a3 — Simon Willison</title>
+    <link href="https://simonwillison.net/2026/Dec/22/datasette-export-database/" rel="alternate" type="text/html" />
+    <updated>2026-12-22T23:57:20Z</updated>
+    <published>2026-12-22T23:57:20Z</published>
+    <author>
+      <name>Simon Willison</name>
+      <uri>https://simonwillison.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
+  </entry>
+  <entry>
+    <id>https://simonwillison.net/2026/Dec/22/asgi-gzip/</id>
+    <title>asgi-gzip 0.4 — Simon Willison</title>
+    <link href="https://simonwillison.net/2026/Dec/22/asgi-gzip/" rel="alternate" type="text/html" />
+    <updated>2026-12-22T23:49:26Z</updated>
+    <published>2026-12-22T23:49:26Z</published>
+    <author>
+      <name>Simon Willison</name>
+      <uri>https://simonwillison.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
+  </entry>
+  <entry>
+    <id>https://seangoedecke.com/2026-wrapup/</id>
+    <title>2026 was another great year for this blog — Sean Goedecke</title>
+    <link href="https://seangoedecke.com/2026-wrapup/" rel="alternate" type="text/html" />
+    <updated>2026-12-22T00:00:00Z</updated>
+    <published>2026-12-22T00:00:00Z</published>
+    <author>
+      <name>Sean Goedecke</name>
+      <uri>https://www.seangoedecke.com/</uri>
+    </author>
+    <category term="Technology builder" />
+    <summary type="text">Sean Goedecke (Sean Goedecke).</summary>
+  </entry>
   <entry>
     <id>https://ivanleo.com/blog/letter-to-my-sister</id>
     <title>Turning 30: A Letter to My Sister — Ivan Leo</title>
@@ -20,6 +89,117 @@
     <summary type="text">Ivan Leo (Ivan Leo's Blog).</summary>
   </entry>
   <entry>
+    <id>https://simonwillison.net/2026/Dec/21/artificial-analysis/</id>
+    <title>Quoting Artificial Analysis — Simon Willison</title>
+    <link href="https://simonwillison.net/2026/Dec/21/artificial-analysis/" rel="alternate" type="text/html" />
+    <updated>2026-12-21T23:59:32Z</updated>
+    <published>2026-12-21T23:59:32Z</published>
+    <author>
+      <name>Simon Willison</name>
+      <uri>https://simonwillison.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
+  </entry>
+  <entry>
+    <id>https://xeiaso.net/blog/2026/anubis-v2-hcl/</id>
+    <title>Proposal for Anubis v2's configuration parser via HCL — Xe Iaso</title>
+    <link href="https://xeiaso.net/blog/2026/anubis-v2-hcl/" rel="alternate" type="text/html" />
+    <updated>2026-12-21T00:00:00Z</updated>
+    <published>2026-12-21T00:00:00Z</published>
+    <author>
+      <name>Xe Iaso</name>
+      <uri>https://xeiaso.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology seller" />
+    <summary type="text">Xe Iaso (Xe Iaso).</summary>
+  </entry>
+  <entry>
+    <id>https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/</id>
+    <title>Fetching and streaming user-provided URLs with safehttpx — Simon Willison</title>
+    <link href="https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/" rel="alternate" type="text/html" />
+    <updated>2026-12-21T04:55:00Z</updated>
+    <published>2026-12-21T04:55:00Z</published>
+    <author>
+      <name>Simon Willison</name>
+      <uri>https://simonwillison.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
+  </entry>
+  <entry>
+    <id>https://simonwillison.net/2026/Dec/21/datasette-files/</id>
+    <title>Datasette Files (Datasette Advent Day 21) — Simon Willison</title>
+    <link href="https://simonwillison.net/2026/Dec/21/datasette-files/" rel="alternate" type="text/html" />
+    <updated>2026-12-21T20:27:51Z</updated>
+    <published>2026-12-21T20:27:51Z</published>
+    <author>
+      <name>Simon Willison</name>
+      <uri>https://simonwillison.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
+  </entry>
+  <entry>
+    <id>https://simonwillison.net/2026/Dec/21/claude-5-6/</id>
+    <title>Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you — Simon Willison</title>
+    <link href="https://simonwillison.net/2026/Dec/21/claude-5-6/" rel="alternate" type="text/html" />
+    <updated>2026-12-21T23:47:39Z</updated>
+    <published>2026-12-21T23:47:39Z</published>
+    <author>
+      <name>Simon Willison</name>
+      <uri>https://simonwillison.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
+  </entry>
+  <entry>
+    <id>https://devblogs.microsoft.com/oldnewthing/20261221-00/?p=112968/</id>
+    <title>Before coming up with a solution to a problem, make sure it’s the right problem: Point clustering — Raymond Chen</title>
+    <link href="https://devblogs.microsoft.com/oldnewthing/20261221-00/?p=112968/" rel="alternate" type="text/html" />
+    <updated>2026-12-21T15:00:00Z</updated>
+    <published>2026-12-21T15:00:00Z</published>
+    <author>
+      <name>Raymond Chen</name>
+      <uri>https://devblogs.microsoft.com/oldnewthing/</uri>
+    </author>
+    <category term="Technology builder" />
+    <summary type="text">Raymond Chen (The Old New Thing).</summary>
+  </entry>
+  <entry>
+    <id>https://bsky.app/profile/atrupar.com/post/3n576n77fgb2c</id>
+    <title>A Two-Minute Taste of Newsmax — John Gruber</title>
+    <link href="https://bsky.app/profile/atrupar.com/post/3n576n77fgb2c" rel="alternate" type="text/html" />
+    <updated>2026-12-21T19:03:40Z</updated>
+    <published>2026-12-21T19:03:40Z</published>
+    <author>
+      <name>John Gruber</name>
+      <uri>https://daringfireball.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">John Gruber (Daring Fireball).</summary>
+  </entry>
+  <entry>
+    <id>https://queue.community/?ref=df-post</id>
+    <title>[Sponsor] Queue: Your New Contacts App — John Gruber</title>
+    <link href="https://queue.community/?ref=df-post" rel="alternate" type="text/html" />
+    <updated>2026-12-21T23:48:28Z</updated>
+    <published>2026-12-21T23:48:28Z</published>
+    <author>
+      <name>John Gruber</name>
+      <uri>https://daringfireball.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">John Gruber (Daring Fireball).</summary>
+  </entry>
+  <entry>
     <id>https://borischerny.com/ai/2026/12/21/software-singularity.html</id>
     <title>We are entering the software singularity — Boris Cherny</title>
     <link href="https://borischerny.com/ai/2026/12/21/software-singularity.html" rel="alternate" type="text/html" />
@@ -31,6 +211,34 @@
     </author>
     <category term="Technology builder" />
     <summary type="text">Boris Cherny (Boris Cherny's Blog).</summary>
+  </entry>
+  <entry>
+    <id>https://www.agentauth.com/?utm_source=daringfireball&amp;utm_medium=newsletter&amp;utm_campaign=q42026</id>
+    <title>WorkOS: Give AI Agents Their Own Identity — John Gruber</title>
+    <link href="https://www.agentauth.com/?utm_source=daringfireball&amp;utm_medium=newsletter&amp;utm_campaign=q42026" rel="alternate" type="text/html" />
+    <updated>2026-12-20T16:30:06Z</updated>
+    <published>2026-12-20T16:30:06Z</published>
+    <author>
+      <name>John Gruber</name>
+      <uri>https://daringfireball.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">John Gruber (Daring Fireball).</summary>
+  </entry>
+  <entry>
+    <id>https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/</id>
+    <title>The Web Component (Datasette Advent Day 20) — Simon Willison</title>
+    <link href="https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/" rel="alternate" type="text/html" />
+    <updated>2026-12-20T22:50:17Z</updated>
+    <published>2026-12-20T22:50:17Z</published>
+    <author>
+      <name>Simon Willison</name>
+      <uri>https://simonwillison.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
   </entry>
   <entry>
     <id>https://snscratchpad.com/posts/the-asymmetry-of-fire/</id>
@@ -47,18 +255,434 @@
     <summary type="text">Satya Nadella (sn scratchpad).</summary>
   </entry>
   <entry>
-    <id>https://patrickcollison.com/dispatches/chess-and-ai</id>
-    <title>Chess and AI — Patrick Collison</title>
-    <link href="https://patrickcollison.com/dispatches/chess-and-ai" rel="alternate" type="text/html" />
+    <id>https://daringfireball.net/thetalkshow/2026/12/18/ep-460</id>
+    <title>The Talk Show: ‘Scheme Theorists’ — John Gruber</title>
+    <link href="https://daringfireball.net/thetalkshow/2026/12/18/ep-460" rel="alternate" type="text/html" />
+    <updated>2026-12-19T03:58:20Z</updated>
+    <published>2026-12-19T03:58:20Z</published>
+    <author>
+      <name>John Gruber</name>
+      <uri>https://daringfireball.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">John Gruber (Daring Fireball).</summary>
+  </entry>
+  <entry>
+    <id>https://simonwillison.net/2026/Dec/19/maciej-ceglowski/</id>
+    <title>Quoting Maciej Cegłowski — Simon Willison</title>
+    <link href="https://simonwillison.net/2026/Dec/19/maciej-ceglowski/" rel="alternate" type="text/html" />
+    <updated>2026-12-19T21:53:24Z</updated>
+    <published>2026-12-19T21:53:24Z</published>
+    <author>
+      <name>Simon Willison</name>
+      <uri>https://simonwillison.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
+  </entry>
+  <entry>
+    <id>https://simonwillison.net/2026/Dec/19/datasette-io/</id>
+    <title>How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) — Simon Willison</title>
+    <link href="https://simonwillison.net/2026/Dec/19/datasette-io/" rel="alternate" type="text/html" />
+    <updated>2026-12-19T23:56:01Z</updated>
+    <published>2026-12-19T23:56:01Z</published>
+    <author>
+      <name>Simon Willison</name>
+      <uri>https://simonwillison.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
+  </entry>
+  <entry>
+    <id>https://blog.coredump.cx/p/basic-beep-theory</id>
+    <title>Basic beep theory — Michal Zalewski (lcamtuf)</title>
+    <link href="https://blog.coredump.cx/p/basic-beep-theory" rel="alternate" type="text/html" />
+    <updated>2026-12-19T07:08:13Z</updated>
+    <published>2026-12-19T07:08:13Z</published>
+    <author>
+      <name>Michal Zalewski (lcamtuf)</name>
+      <uri>https://lcamtuf.substack.com/</uri>
+    </author>
+    <category term="Technology researcher" />
+    <category term="Technology builder" />
+    <summary type="text">Michal Zalewski (lcamtuf) (lcamtuf's thing).</summary>
+  </entry>
+  <entry>
+    <id>https://xkcd.com/3338/</id>
+    <title>XKCD: ‘Internet Friends’ — John Gruber</title>
+    <link href="https://xkcd.com/3338/" rel="alternate" type="text/html" />
+    <updated>2026-12-18T00:34:21Z</updated>
+    <published>2026-12-18T00:34:21Z</published>
+    <author>
+      <name>John Gruber</name>
+      <uri>https://daringfireball.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">John Gruber (Daring Fireball).</summary>
+  </entry>
+  <entry>
+    <id>https://www.youtube.com/watch?v=dxF1r2BMqjU</id>
+    <title>Tyler Stalman’s Photographer’s Review of the iPhone Duo — John Gruber</title>
+    <link href="https://www.youtube.com/watch?v=dxF1r2BMqjU" rel="alternate" type="text/html" />
+    <updated>2026-12-18T20:15:18Z</updated>
+    <published>2026-12-18T20:15:18Z</published>
+    <author>
+      <name>John Gruber</name>
+      <uri>https://daringfireball.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">John Gruber (Daring Fireball).</summary>
+  </entry>
+  <entry>
+    <id>https://www.youtube.com/watch?v=FKPw0JcmFrE</id>
+    <title>The iPhone Duo Is Marques Brownlee’s Phone of the Year — John Gruber</title>
+    <link href="https://www.youtube.com/watch?v=FKPw0JcmFrE" rel="alternate" type="text/html" />
+    <updated>2026-12-18T17:34:27Z</updated>
+    <published>2026-12-18T17:34:27Z</published>
+    <author>
+      <name>John Gruber</name>
+      <uri>https://daringfireball.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">John Gruber (Daring Fireball).</summary>
+  </entry>
+  <entry>
+    <id>https://seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/</id>
+    <title>The internet didn't get worse, you just got old — Sean Goedecke</title>
+    <link href="https://seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/" rel="alternate" type="text/html" />
     <updated>2026-12-18T00:00:00Z</updated>
     <published>2026-12-18T00:00:00Z</published>
     <author>
-      <name>Patrick Collison</name>
-      <uri>https://patrickcollison.com/dispatches</uri>
+      <name>Sean Goedecke</name>
+      <uri>https://www.seangoedecke.com/</uri>
     </author>
     <category term="Technology builder" />
-    <category term="Technology financier" />
-    <summary type="text">Patrick Collison (Patrick Collison).</summary>
+    <summary type="text">Sean Goedecke (Sean Goedecke).</summary>
+  </entry>
+  <entry>
+    <id>https://simonwillison.net/2026/Dec/18/search-open-data-portals/</id>
+    <title>Search open data portals and import data into Datasette (Datasette Advent Day 18) — Simon Willison</title>
+    <link href="https://simonwillison.net/2026/Dec/18/search-open-data-portals/" rel="alternate" type="text/html" />
+    <updated>2026-12-18T21:31:00Z</updated>
+    <published>2026-12-18T21:31:00Z</published>
+    <author>
+      <name>Simon Willison</name>
+      <uri>https://simonwillison.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
+  </entry>
+  <entry>
+    <id>https://simonwillison.net/2026/Dec/18/hang-xu/</id>
+    <title>Quoting Hang Xu — Simon Willison</title>
+    <link href="https://simonwillison.net/2026/Dec/18/hang-xu/" rel="alternate" type="text/html" />
+    <updated>2026-12-18T08:03:51Z</updated>
+    <published>2026-12-18T08:03:51Z</published>
+    <author>
+      <name>Simon Willison</name>
+      <uri>https://simonwillison.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
+  </entry>
+  <entry>
+    <id>https://simonwillison.net/2026/Dec/18/gilad-edelman/</id>
+    <title>Quoting Gilad Edelman — Simon Willison</title>
+    <link href="https://simonwillison.net/2026/Dec/18/gilad-edelman/" rel="alternate" type="text/html" />
+    <updated>2026-12-18T00:27:27Z</updated>
+    <published>2026-12-18T00:27:27Z</published>
+    <author>
+      <name>Simon Willison</name>
+      <uri>https://simonwillison.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
+  </entry>
+  <entry>
+    <id>https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/</id>
+    <title>One of These News Organizations Is Not Like the Others — John Gruber</title>
+    <link href="https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/" rel="alternate" type="text/html" />
+    <updated>2026-12-18T15:33:49Z</updated>
+    <published>2026-12-18T15:33:49Z</published>
+    <author>
+      <name>John Gruber</name>
+      <uri>https://daringfireball.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">John Gruber (Daring Fireball).</summary>
+  </entry>
+  <entry>
+    <id>https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/</id>
+    <title>llm-openai-via-codex 0.1a1 — Simon Willison</title>
+    <link href="https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/" rel="alternate" type="text/html" />
+    <updated>2026-12-18T07:10:13Z</updated>
+    <published>2026-12-18T07:10:13Z</published>
+    <author>
+      <name>Simon Willison</name>
+      <uri>https://simonwillison.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
+  </entry>
+  <entry>
+    <id>https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html?unlocked_article_code=1.YVE.urxw.dCW9GoiJstEy&amp;smid=nytcore-ios-share</id>
+    <title>Jensen Huang Admitted to Affairs With More Foreign Women — John Gruber</title>
+    <link href="https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html?unlocked_article_code=1.YVE.urxw.dCW9GoiJstEy&amp;smid=nytcore-ios-share" rel="alternate" type="text/html" />
+    <updated>2026-12-18T15:19:43Z</updated>
+    <published>2026-12-18T15:19:43Z</published>
+    <author>
+      <name>John Gruber</name>
+      <uri>https://daringfireball.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">John Gruber (Daring Fireball).</summary>
+  </entry>
+  <entry>
+    <id>https://simonwillison.net/2026/Dec/18/ijson-pyodide/</id>
+    <title>ijson-pyodide 3.6.0.post1 — Simon Willison</title>
+    <link href="https://simonwillison.net/2026/Dec/18/ijson-pyodide/" rel="alternate" type="text/html" />
+    <updated>2026-12-18T17:30:39Z</updated>
+    <published>2026-12-18T17:30:39Z</published>
+    <author>
+      <name>Simon Willison</name>
+      <uri>https://simonwillison.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
+  </entry>
+  <entry>
+    <id>https://devblogs.microsoft.com/oldnewthing/20261218-00/?p=112961/</id>
+    <title>How do I parse the XML from an MMC snap-in to get the icon? — Raymond Chen</title>
+    <link href="https://devblogs.microsoft.com/oldnewthing/20261218-00/?p=112961/" rel="alternate" type="text/html" />
+    <updated>2026-12-18T15:00:00Z</updated>
+    <published>2026-12-18T15:00:00Z</published>
+    <author>
+      <name>Raymond Chen</name>
+      <uri>https://devblogs.microsoft.com/oldnewthing/</uri>
+    </author>
+    <category term="Technology builder" />
+    <summary type="text">Raymond Chen (The Old New Thing).</summary>
+  </entry>
+  <entry>
+    <id>https://mastodon.social/@marcoarment/117804529493248057</id>
+    <title>FLAME — Marco Arment’s New MP3 Encoder — John Gruber</title>
+    <link href="https://mastodon.social/@marcoarment/117804529493248057" rel="alternate" type="text/html" />
+    <updated>2026-12-18T15:06:28Z</updated>
+    <published>2026-12-18T15:06:28Z</published>
+    <author>
+      <name>John Gruber</name>
+      <uri>https://daringfireball.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">John Gruber (Daring Fireball).</summary>
+  </entry>
+  <entry>
+    <id>https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/</id>
+    <title>datasette-unsafe-root-for-all 0.1a0 — Simon Willison</title>
+    <link href="https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/" rel="alternate" type="text/html" />
+    <updated>2026-12-18T15:33:37Z</updated>
+    <published>2026-12-18T15:33:37Z</published>
+    <author>
+      <name>Simon Willison</name>
+      <uri>https://simonwillison.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
+  </entry>
+  <entry>
+    <id>https://simonwillison.net/2026/Dec/18/datasette-open-data-search/</id>
+    <title>datasette-open-data-search 0.1a0 — Simon Willison</title>
+    <link href="https://simonwillison.net/2026/Dec/18/datasette-open-data-search/" rel="alternate" type="text/html" />
+    <updated>2026-12-18T19:54:46Z</updated>
+    <published>2026-12-18T19:54:46Z</published>
+    <author>
+      <name>Simon Willison</name>
+      <uri>https://simonwillison.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
+  </entry>
+  <entry>
+    <id>https://simonwillison.net/2026/Dec/18/datasette-import-from-url/</id>
+    <title>datasette-import-from-url 0.1a1 — Simon Willison</title>
+    <link href="https://simonwillison.net/2026/Dec/18/datasette-import-from-url/" rel="alternate" type="text/html" />
+    <updated>2026-12-18T19:58:31Z</updated>
+    <published>2026-12-18T19:58:31Z</published>
+    <author>
+      <name>Simon Willison</name>
+      <uri>https://simonwillison.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
+  </entry>
+  <entry>
+    <id>https://www.lux.camera/iphone-duo-camera-review/</id>
+    <title>Ben Sandofsky’s iPhone Duo Camera Review — John Gruber</title>
+    <link href="https://www.lux.camera/iphone-duo-camera-review/" rel="alternate" type="text/html" />
+    <updated>2026-12-18T20:22:53Z</updated>
+    <published>2026-12-18T20:22:53Z</published>
+    <author>
+      <name>John Gruber</name>
+      <uri>https://daringfireball.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">John Gruber (Daring Fireball).</summary>
+  </entry>
+  <entry>
+    <id>https://www.lux.camera/iphone-18-pro-review/</id>
+    <title>Ben Sandofsky’s iPhone 18 Pro Camera Review: The Everywhere Camera — John Gruber</title>
+    <link href="https://www.lux.camera/iphone-18-pro-review/" rel="alternate" type="text/html" />
+    <updated>2026-12-18T22:02:06Z</updated>
+    <published>2026-12-18T22:02:06Z</published>
+    <author>
+      <name>John Gruber</name>
+      <uri>https://daringfireball.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">John Gruber (Daring Fireball).</summary>
+  </entry>
+  <entry>
+    <id>https://daringfireball.net/2026/12/skydemo</id>
+    <title>★ Skydemo — John Gruber</title>
+    <link href="https://daringfireball.net/2026/12/skydemo" rel="alternate" type="text/html" />
+    <updated>2026-12-17T20:37:29Z</updated>
+    <published>2026-12-17T20:37:29Z</published>
+    <author>
+      <name>John Gruber</name>
+      <uri>https://daringfireball.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">John Gruber (Daring Fireball).</summary>
+  </entry>
+  <entry>
+    <id>https://devblogs.microsoft.com/oldnewthing/20261217-00/?p=112959/</id>
+    <title>What was the native font control in the common controls library? — Raymond Chen</title>
+    <link href="https://devblogs.microsoft.com/oldnewthing/20261217-00/?p=112959/" rel="alternate" type="text/html" />
+    <updated>2026-12-17T15:00:00Z</updated>
+    <published>2026-12-17T15:00:00Z</published>
+    <author>
+      <name>Raymond Chen</name>
+      <uri>https://devblogs.microsoft.com/oldnewthing/</uri>
+    </author>
+    <category term="Technology builder" />
+    <summary type="text">Raymond Chen (The Old New Thing).</summary>
+  </entry>
+  <entry>
+    <id>https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/</id>
+    <title>UK mountains in the Grand Canyon — Simon Willison</title>
+    <link href="https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/" rel="alternate" type="text/html" />
+    <updated>2026-12-17T22:32:19Z</updated>
+    <published>2026-12-17T22:32:19Z</published>
+    <author>
+      <name>Simon Willison</name>
+      <uri>https://simonwillison.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
+  </entry>
+  <entry>
+    <id>https://eclecticlight.co/2026/12/14/apple-has-just-released-updates-to-macos-golden-gate-27-3-tahoe-26-7-4-sequoia-15-8-4/</id>
+    <title>Reminder: Version Numbering Is Off-by-One in the OS 27 Cycle — John Gruber</title>
+    <link href="https://eclecticlight.co/2026/12/14/apple-has-just-released-updates-to-macos-golden-gate-27-3-tahoe-26-7-4-sequoia-15-8-4/" rel="alternate" type="text/html" />
+    <updated>2026-12-17T23:45:01Z</updated>
+    <published>2026-12-17T23:45:01Z</published>
+    <author>
+      <name>John Gruber</name>
+      <uri>https://daringfireball.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">John Gruber (Daring Fireball).</summary>
+  </entry>
+  <entry>
+    <id>https://simonwillison.net/2026/Dec/17/re2-pyodide/</id>
+    <title>re2-pyodide v1.1.20261208 — Simon Willison</title>
+    <link href="https://simonwillison.net/2026/Dec/17/re2-pyodide/" rel="alternate" type="text/html" />
+    <updated>2026-12-17T00:42:42Z</updated>
+    <published>2026-12-17T00:42:42Z</published>
+    <author>
+      <name>Simon Willison</name>
+      <uri>https://simonwillison.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
+  </entry>
+  <entry>
+    <id>https://medium.com/signal-v-noise/in-store-good-vs-at-home-good-ffc9001824b9</id>
+    <title>In-Store Good vs. At-Home Good — John Gruber</title>
+    <link href="https://medium.com/signal-v-noise/in-store-good-vs-at-home-good-ffc9001824b9" rel="alternate" type="text/html" />
+    <updated>2026-12-17T22:56:47Z</updated>
+    <published>2026-12-17T22:56:47Z</published>
+    <author>
+      <name>John Gruber</name>
+      <uri>https://daringfireball.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">John Gruber (Daring Fireball).</summary>
+  </entry>
+  <entry>
+    <id>https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/</id>
+    <title>datasette-enrichments-re2 0.2a0 — Simon Willison</title>
+    <link href="https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/" rel="alternate" type="text/html" />
+    <updated>2026-12-17T01:02:01Z</updated>
+    <published>2026-12-17T01:02:01Z</published>
+    <author>
+      <name>Simon Willison</name>
+      <uri>https://simonwillison.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
+  </entry>
+  <entry>
+    <id>https://simonwillison.net/2026/Dec/17/datasette-paper/</id>
+    <title>Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) — Simon Willison</title>
+    <link href="https://simonwillison.net/2026/Dec/17/datasette-paper/" rel="alternate" type="text/html" />
+    <updated>2026-12-17T21:14:21Z</updated>
+    <published>2026-12-17T21:14:21Z</published>
+    <author>
+      <name>Simon Willison</name>
+      <uri>https://simonwillison.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
+  </entry>
+  <entry>
+    <id>https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/</id>
+    <title>A Lean introduction to dependent types — Eli Bendersky</title>
+    <link href="https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/" rel="alternate" type="text/html" />
+    <updated>2026-12-17T01:56:00Z</updated>
+    <published>2026-12-17T01:56:00Z</published>
+    <author>
+      <name>Eli Bendersky</name>
+      <uri>https://eli.thegreenplace.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <summary type="text">Eli Bendersky (Eli Bendersky's website).</summary>
   </entry>
   <entry>
     <id>https://blog.eladgil.com/p/ai-10x-in-2027</id>
@@ -75,6 +699,363 @@
     <summary type="text">Elad Gil (Elad Blog).</summary>
   </entry>
   <entry>
+    <id>https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/</id>
+    <title>xkcd 3338: Internet Friends — Simon Willison</title>
+    <link href="https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/" rel="alternate" type="text/html" />
+    <updated>2026-12-16T22:17:40Z</updated>
+    <published>2026-12-16T22:17:40Z</published>
+    <author>
+      <name>Simon Willison</name>
+      <uri>https://simonwillison.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
+  </entry>
+  <entry>
+    <id>https://devblogs.microsoft.com/oldnewthing/20261216-00/?p=112957/</id>
+    <title>How can my top-level window intercept all keyboard messages destinated for child windows? — Raymond Chen</title>
+    <link href="https://devblogs.microsoft.com/oldnewthing/20261216-00/?p=112957/" rel="alternate" type="text/html" />
+    <updated>2026-12-16T15:00:00Z</updated>
+    <published>2026-12-16T15:00:00Z</published>
+    <author>
+      <name>Raymond Chen</name>
+      <uri>https://devblogs.microsoft.com/oldnewthing/</uri>
+    </author>
+    <category term="Technology builder" />
+    <summary type="text">Raymond Chen (The Old New Thing).</summary>
+  </entry>
+  <entry>
+    <id>https://simonwillison.net/2026/Dec/16/datasette-enrichments/</id>
+    <title>Datasette Enrichments (Datasette Advent Day 16) — Simon Willison</title>
+    <link href="https://simonwillison.net/2026/Dec/16/datasette-enrichments/" rel="alternate" type="text/html" />
+    <updated>2026-12-16T23:54:15Z</updated>
+    <published>2026-12-16T23:54:15Z</published>
+    <author>
+      <name>Simon Willison</name>
+      <uri>https://simonwillison.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
+  </entry>
+  <entry>
+    <id>https://simonwillison.net/2026/Dec/16/datasette/</id>
+    <title>datasette 1.0a49 — Simon Willison</title>
+    <link href="https://simonwillison.net/2026/Dec/16/datasette/" rel="alternate" type="text/html" />
+    <updated>2026-12-16T05:30:37Z</updated>
+    <published>2026-12-16T05:30:37Z</published>
+    <author>
+      <name>Simon Willison</name>
+      <uri>https://simonwillison.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
+  </entry>
+  <entry>
+    <id>https://simonwillison.net/2026/Dec/16/sighting-420517649/</id>
+    <title>California Brown Pelican — Simon Willison</title>
+    <link href="https://simonwillison.net/2026/Dec/16/sighting-420517649/" rel="alternate" type="text/html" />
+    <updated>2026-12-16T16:35:00Z</updated>
+    <published>2026-12-16T16:35:00Z</published>
+    <author>
+      <name>Simon Willison</name>
+      <uri>https://simonwillison.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
+  </entry>
+  <entry>
+    <id>https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx</id>
+    <title>Apple + Micron, Sitting in a Tree — John Gruber</title>
+    <link href="https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx" rel="alternate" type="text/html" />
+    <updated>2026-12-16T16:40:53Z</updated>
+    <published>2026-12-16T16:40:53Z</published>
+    <author>
+      <name>John Gruber</name>
+      <uri>https://daringfireball.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">John Gruber (Daring Fireball).</summary>
+  </entry>
+  <entry>
+    <id>https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on?view_token=eyJhbGciOiJIUzI1NiJ9.eyJpZCI6IjFFNUVwNmh0TnIiLCJwIjoiL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTY5MTkvY2hhdGdwdC1za3lkaXZlLXZvaWNlLWNvbnRyb2wtaGFuZHMtb24iLCJleHAiOjE3OTgwODQxMjgsImlhdCI6MTc5NzY1MjEyOH0.rsKovBBW-zo1zE7hBT9GXtgfi-1-bs-zPAsuRB_E-go</id>
+    <title>Allison Johnson on What It’s Like Using ChatGPT’s Skydive — John Gruber</title>
+    <link href="https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on?view_token=eyJhbGciOiJIUzI1NiJ9.eyJpZCI6IjFFNUVwNmh0TnIiLCJwIjoiL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTY5MTkvY2hhdGdwdC1za3lkaXZlLXZvaWNlLWNvbnRyb2wtaGFuZHMtb24iLCJleHAiOjE3OTgwODQxMjgsImlhdCI6MTc5NzY1MjEyOH0.rsKovBBW-zo1zE7hBT9GXtgfi-1-bs-zPAsuRB_E-go" rel="alternate" type="text/html" />
+    <updated>2026-12-16T23:46:41Z</updated>
+    <published>2026-12-16T23:46:41Z</published>
+    <author>
+      <name>John Gruber</name>
+      <uri>https://daringfireball.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">John Gruber (Daring Fireball).</summary>
+  </entry>
+  <entry>
+    <id>https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/</id>
+    <title>Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) — Simon Willison</title>
+    <link href="https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/" rel="alternate" type="text/html" />
+    <updated>2026-12-15T23:54:07Z</updated>
+    <published>2026-12-15T23:54:07Z</published>
+    <author>
+      <name>Simon Willison</name>
+      <uri>https://simonwillison.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
+  </entry>
+  <entry>
+    <id>https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/</id>
+    <title>The case of the bug that caused network cards to catch fire, literally — Raymond Chen</title>
+    <link href="https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/" rel="alternate" type="text/html" />
+    <updated>2026-12-15T15:00:00Z</updated>
+    <published>2026-12-15T15:00:00Z</published>
+    <author>
+      <name>Raymond Chen</name>
+      <uri>https://devblogs.microsoft.com/oldnewthing/</uri>
+    </author>
+    <category term="Technology builder" />
+    <summary type="text">Raymond Chen (The Old New Thing).</summary>
+  </entry>
+  <entry>
+    <id>https://www.youtube.com/watch?v=6DPaNzHxq-w</id>
+    <title>The Best Sign That Apple Has iPhone Duo Production Ramped Up: TV Commercials — John Gruber</title>
+    <link href="https://www.youtube.com/watch?v=6DPaNzHxq-w" rel="alternate" type="text/html" />
+    <updated>2026-12-15T18:26:01Z</updated>
+    <published>2026-12-15T18:26:01Z</published>
+    <author>
+      <name>John Gruber</name>
+      <uri>https://daringfireball.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">John Gruber (Daring Fireball).</summary>
+  </entry>
+  <entry>
+    <id>https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/</id>
+    <title>datasette-agent-sandbox-sprites 0.1a0 — Simon Willison</title>
+    <link href="https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/" rel="alternate" type="text/html" />
+    <updated>2026-12-15T22:58:14Z</updated>
+    <published>2026-12-15T22:58:14Z</published>
+    <author>
+      <name>Simon Willison</name>
+      <uri>https://simonwillison.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
+  </entry>
+  <entry>
+    <id>https://daringfireball.net/linked/2026/12/14/siri-ai-273-updates</id>
+    <title>By the Way, Those Siri AI By-the-Way’s Suck — John Gruber</title>
+    <link href="https://daringfireball.net/linked/2026/12/14/siri-ai-273-updates" rel="alternate" type="text/html" />
+    <updated>2026-12-15T01:05:24Z</updated>
+    <published>2026-12-15T01:05:24Z</published>
+    <author>
+      <name>John Gruber</name>
+      <uri>https://daringfireball.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">John Gruber (Daring Fireball).</summary>
+  </entry>
+  <entry>
+    <id>https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/</id>
+    <title>Apple Begins Mac Mini Final Assembly in Houston — John Gruber</title>
+    <link href="https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/" rel="alternate" type="text/html" />
+    <updated>2026-12-15T19:50:58Z</updated>
+    <published>2026-12-15T19:50:58Z</published>
+    <author>
+      <name>John Gruber</name>
+      <uri>https://daringfireball.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">John Gruber (Daring Fireball).</summary>
+  </entry>
+  <entry>
+    <id>https://devblogs.microsoft.com/oldnewthing/20261214-00/?p=112949/</id>
+    <title>Why didn’t Explorer automatically clean up broken notification icons? — Raymond Chen</title>
+    <link href="https://devblogs.microsoft.com/oldnewthing/20261214-00/?p=112949/" rel="alternate" type="text/html" />
+    <updated>2026-12-14T15:00:00Z</updated>
+    <published>2026-12-14T15:00:00Z</published>
+    <author>
+      <name>Raymond Chen</name>
+      <uri>https://devblogs.microsoft.com/oldnewthing/</uri>
+    </author>
+    <category term="Technology builder" />
+    <summary type="text">Raymond Chen (The Old New Thing).</summary>
+  </entry>
+  <entry>
+    <id>https://tinyhand.app/</id>
+    <title>TinyHand — John Gruber</title>
+    <link href="https://tinyhand.app/" rel="alternate" type="text/html" />
+    <updated>2026-12-14T18:08:34Z</updated>
+    <published>2026-12-14T18:08:34Z</published>
+    <author>
+      <name>John Gruber</name>
+      <uri>https://daringfireball.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">John Gruber (Daring Fireball).</summary>
+  </entry>
+  <entry>
+    <id>https://blog.archive.org/2026/11/12/preserving-30-years-of-salon-journalism/</id>
+    <title>The Internet Archive: ‘Preserving 30 Years of Salon Journalism’ — John Gruber</title>
+    <link href="https://blog.archive.org/2026/11/12/preserving-30-years-of-salon-journalism/" rel="alternate" type="text/html" />
+    <updated>2026-12-14T17:57:53Z</updated>
+    <published>2026-12-14T17:57:53Z</published>
+    <author>
+      <name>John Gruber</name>
+      <uri>https://daringfireball.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">John Gruber (Daring Fireball).</summary>
+  </entry>
+  <entry>
+    <id>https://sixcolors.com/post/2026/12/apple-releases-27-3-updates-with-a-new-health-app-and-more-but-no-siri-recap/</id>
+    <title>Apple’s 27.3 OS Releases Are Out, but They’re Punting to 27.4 (or Later) for Siri Recap and Live Rewind on Apple Watch — John Gruber</title>
+    <link href="https://sixcolors.com/post/2026/12/apple-releases-27-3-updates-with-a-new-health-app-and-more-but-no-siri-recap/" rel="alternate" type="text/html" />
+    <updated>2026-12-14T20:05:45Z</updated>
+    <published>2026-12-14T20:05:45Z</published>
+    <author>
+      <name>John Gruber</name>
+      <uri>https://daringfireball.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">John Gruber (Daring Fireball).</summary>
+  </entry>
+  <entry>
+    <id>https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/</id>
+    <title>Apple Newsroom: ‘Apple Expands Siri AI to Be Even More Helpful With 27.3 Software Updates’ — John Gruber</title>
+    <link href="https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/" rel="alternate" type="text/html" />
+    <updated>2026-12-14T21:22:58Z</updated>
+    <published>2026-12-14T21:22:58Z</published>
+    <author>
+      <name>John Gruber</name>
+      <uri>https://daringfireball.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">John Gruber (Daring Fireball).</summary>
+  </entry>
+  <entry>
+    <id>https://seangoedecke.com/software-bugs-are-socially-constructed/</id>
+    <title>Software bugs are socially constructed — Sean Goedecke</title>
+    <link href="https://seangoedecke.com/software-bugs-are-socially-constructed/" rel="alternate" type="text/html" />
+    <updated>2026-12-13T00:00:00Z</updated>
+    <published>2026-12-13T00:00:00Z</published>
+    <author>
+      <name>Sean Goedecke</name>
+      <uri>https://www.seangoedecke.com/</uri>
+    </author>
+    <category term="Technology builder" />
+    <summary type="text">Sean Goedecke (Sean Goedecke).</summary>
+  </entry>
+  <entry>
+    <id>https://xeiaso.net/blog/2026/bullying-works/</id>
+    <title>Bullying works — Xe Iaso</title>
+    <link href="https://xeiaso.net/blog/2026/bullying-works/" rel="alternate" type="text/html" />
+    <updated>2026-12-13T00:00:00Z</updated>
+    <published>2026-12-13T00:00:00Z</published>
+    <author>
+      <name>Xe Iaso</name>
+      <uri>https://xeiaso.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology seller" />
+    <summary type="text">Xe Iaso (Xe Iaso).</summary>
+  </entry>
+  <entry>
+    <id>https://seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/</id>
+    <title>AI cyberattacks will be good for software engineers — Sean Goedecke</title>
+    <link href="https://seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/" rel="alternate" type="text/html" />
+    <updated>2026-12-13T00:00:00Z</updated>
+    <published>2026-12-13T00:00:00Z</published>
+    <author>
+      <name>Sean Goedecke</name>
+      <uri>https://www.seangoedecke.com/</uri>
+    </author>
+    <category term="Technology builder" />
+    <summary type="text">Sean Goedecke (Sean Goedecke).</summary>
+  </entry>
+  <entry>
+    <id>https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/</id>
+    <title>A Language For Nobody — Armin Ronacher</title>
+    <link href="https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/" rel="alternate" type="text/html" />
+    <updated>2026-12-13T00:00:00Z</updated>
+    <published>2026-12-13T00:00:00Z</published>
+    <author>
+      <name>Armin Ronacher</name>
+      <uri>https://lucumr.pocoo.org/</uri>
+    </author>
+    <category term="Technology builder" />
+    <summary type="text">Armin Ronacher (Armin Ronacher's Thoughts and Writings).</summary>
+  </entry>
+  <entry>
+    <id>https://weblog.rogueamoeba.com/2026/12/09/soundsource-6-3-and-new-macos-permissions/</id>
+    <title>SoundSource 6.3 and the New MacOS 27.3 App Permission Warnings — John Gruber</title>
+    <link href="https://weblog.rogueamoeba.com/2026/12/09/soundsource-6-3-and-new-macos-permissions/" rel="alternate" type="text/html" />
+    <updated>2026-12-12T19:18:41Z</updated>
+    <published>2026-12-12T19:18:41Z</published>
+    <author>
+      <name>John Gruber</name>
+      <uri>https://daringfireball.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">John Gruber (Daring Fireball).</summary>
+  </entry>
+  <entry>
+    <id>https://2007.mobile/</id>
+    <title>Original 2007 iPhone OS 1.0, Emulated on the Web — John Gruber</title>
+    <link href="https://2007.mobile/" rel="alternate" type="text/html" />
+    <updated>2026-12-12T18:16:19Z</updated>
+    <published>2026-12-12T18:16:19Z</published>
+    <author>
+      <name>John Gruber</name>
+      <uri>https://daringfireball.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">John Gruber (Daring Fireball).</summary>
+  </entry>
+  <entry>
+    <id>https://lucumr.pocoo.org/2026/12/12/debugging-routers/</id>
+    <title>Debugging Routers — Armin Ronacher</title>
+    <link href="https://lucumr.pocoo.org/2026/12/12/debugging-routers/" rel="alternate" type="text/html" />
+    <updated>2026-12-12T00:00:00Z</updated>
+    <published>2026-12-12T00:00:00Z</published>
+    <author>
+      <name>Armin Ronacher</name>
+      <uri>https://lucumr.pocoo.org/</uri>
+    </author>
+    <category term="Technology builder" />
+    <summary type="text">Armin Ronacher (Armin Ronacher's Thoughts and Writings).</summary>
+  </entry>
+  <entry>
+    <id>https://www.copilot.money/download?utm_source=daringfireball&amp;utm_medium=editorial&amp;utm_campaign=daringfireball_120726&amp;promo=DARING</id>
+    <title>Copilot Money — John Gruber</title>
+    <link href="https://www.copilot.money/download?utm_source=daringfireball&amp;utm_medium=editorial&amp;utm_campaign=daringfireball_120726&amp;promo=DARING" rel="alternate" type="text/html" />
+    <updated>2026-12-12T23:39:16Z</updated>
+    <published>2026-12-12T23:39:16Z</published>
+    <author>
+      <name>John Gruber</name>
+      <uri>https://daringfireball.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">John Gruber (Daring Fireball).</summary>
+  </entry>
+  <entry>
     <id>https://eugeneyan.com/speaking/neurips-2026</id>
     <title>NeurIPS 2026 Keynote - Evals: The Rest of the Iceberg and Horizons to Explore — Eugene Yan</title>
     <link href="https://eugeneyan.com/speaking/neurips-2026" rel="alternate" type="text/html" />
@@ -89,6 +1070,46 @@
     <summary type="text">Eugene Yan (eugeneyan).</summary>
   </entry>
   <entry>
+    <id>https://samhenri.gold/blog/20261209-rebuild-what-exactly/</id>
+    <title>‘Rebuild What, Exactly?’ — John Gruber</title>
+    <link href="https://samhenri.gold/blog/20261209-rebuild-what-exactly/" rel="alternate" type="text/html" />
+    <updated>2026-12-11T20:29:45Z</updated>
+    <published>2026-12-11T20:29:45Z</published>
+    <author>
+      <name>John Gruber</name>
+      <uri>https://daringfireball.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">John Gruber (Daring Fireball).</summary>
+  </entry>
+  <entry>
+    <id>https://seangoedecke.com/software-factories-should-have-a-low-output-volume/</id>
+    <title>Software factories should have a low output volume — Sean Goedecke</title>
+    <link href="https://seangoedecke.com/software-factories-should-have-a-low-output-volume/" rel="alternate" type="text/html" />
+    <updated>2026-12-11T00:00:00Z</updated>
+    <published>2026-12-11T00:00:00Z</published>
+    <author>
+      <name>Sean Goedecke</name>
+      <uri>https://www.seangoedecke.com/</uri>
+    </author>
+    <category term="Technology builder" />
+    <summary type="text">Sean Goedecke (Sean Goedecke).</summary>
+  </entry>
+  <entry>
+    <id>https://devblogs.microsoft.com/oldnewthing/20261211-00/?p=112945/</id>
+    <title>How can I hook the Paste operation in Windows Explorer? — Raymond Chen</title>
+    <link href="https://devblogs.microsoft.com/oldnewthing/20261211-00/?p=112945/" rel="alternate" type="text/html" />
+    <updated>2026-12-11T15:00:00Z</updated>
+    <published>2026-12-11T15:00:00Z</published>
+    <author>
+      <name>Raymond Chen</name>
+      <uri>https://devblogs.microsoft.com/oldnewthing/</uri>
+    </author>
+    <category term="Technology builder" />
+    <summary type="text">Raymond Chen (The Old New Thing).</summary>
+  </entry>
+  <entry>
     <id>https://joshuasaxe181906.substack.com/p/if-misalignment-is-ai-safetys-main</id>
     <title>If misalignment is AI safety’s main problem, why are millions of superintelligent agents doing so little damage? — Joshua Saxe</title>
     <link href="https://joshuasaxe181906.substack.com/p/if-misalignment-is-ai-safetys-main" rel="alternate" type="text/html" />
@@ -101,6 +1122,186 @@
     <category term="Technology builder" />
     <category term="Technology researcher" />
     <summary type="text">Joshua Saxe (Joshua Saxe).</summary>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/</id>
+    <title>‘Once Worth Over $1B, Bankrupt Character.AI Is Poised to Sell User Data for $10M to an Anonymous Bidder’ — John Gruber</title>
+    <link href="https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/" rel="alternate" type="text/html" />
+    <updated>2026-12-10T23:01:42Z</updated>
+    <published>2026-12-10T23:01:42Z</published>
+    <author>
+      <name>John Gruber</name>
+      <uri>https://daringfireball.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">John Gruber (Daring Fireball).</summary>
+  </entry>
+  <entry>
+    <id>https://daringfireball.net/linked/2026/12/05/chatgpt-classic-looking-for-replacement</id>
+    <title>You Can ‘Swipe Up’ to Dismiss ChatGPT Classic’s Daily Dickover — John Gruber</title>
+    <link href="https://daringfireball.net/linked/2026/12/05/chatgpt-classic-looking-for-replacement" rel="alternate" type="text/html" />
+    <updated>2026-12-10T16:14:33Z</updated>
+    <published>2026-12-10T16:14:33Z</published>
+    <author>
+      <name>John Gruber</name>
+      <uri>https://daringfireball.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">John Gruber (Daring Fireball).</summary>
+  </entry>
+  <entry>
+    <id>https://devblogs.microsoft.com/oldnewthing/20261210-00/?p=112942/</id>
+    <title>What happens when you set a local value on a XAML property that has a binding? — Raymond Chen</title>
+    <link href="https://devblogs.microsoft.com/oldnewthing/20261210-00/?p=112942/" rel="alternate" type="text/html" />
+    <updated>2026-12-10T15:00:00Z</updated>
+    <published>2026-12-10T15:00:00Z</published>
+    <author>
+      <name>Raymond Chen</name>
+      <uri>https://devblogs.microsoft.com/oldnewthing/</uri>
+    </author>
+    <category term="Technology builder" />
+    <summary type="text">Raymond Chen (The Old New Thing).</summary>
+  </entry>
+  <entry>
+    <id>https://daringfireball.net/thetalkshow/2026/12/04/ep-459</id>
+    <title>The Talk Show: ‘Make Oscar Sing’ — John Gruber</title>
+    <link href="https://daringfireball.net/thetalkshow/2026/12/04/ep-459" rel="alternate" type="text/html" />
+    <updated>2026-12-10T19:18:22Z</updated>
+    <published>2026-12-10T19:18:22Z</published>
+    <author>
+      <name>John Gruber</name>
+      <uri>https://daringfireball.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">John Gruber (Daring Fireball).</summary>
+  </entry>
+  <entry>
+    <id>https://svs.gsfc.nasa.gov/5190/</id>
+    <title>NASA’s Climate Spiral Visualization — John Gruber</title>
+    <link href="https://svs.gsfc.nasa.gov/5190/" rel="alternate" type="text/html" />
+    <updated>2026-12-10T18:54:09Z</updated>
+    <published>2026-12-10T18:54:09Z</published>
+    <author>
+      <name>John Gruber</name>
+      <uri>https://daringfireball.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">John Gruber (Daring Fireball).</summary>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/</id>
+    <title>iPhone Duo Is Widely Available — John Gruber</title>
+    <link href="https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/" rel="alternate" type="text/html" />
+    <updated>2026-12-10T22:28:06Z</updated>
+    <published>2026-12-10T22:28:06Z</published>
+    <author>
+      <name>John Gruber</name>
+      <uri>https://daringfireball.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">John Gruber (Daring Fireball).</summary>
+  </entry>
+  <entry>
+    <id>https://simplebits.com/n/flyrail-pre-release/</id>
+    <title>Flyrail — New (Pre-Release) Font by Dan Cederholm — John Gruber</title>
+    <link href="https://simplebits.com/n/flyrail-pre-release/" rel="alternate" type="text/html" />
+    <updated>2026-12-10T22:07:51Z</updated>
+    <published>2026-12-10T22:07:51Z</published>
+    <author>
+      <name>John Gruber</name>
+      <uri>https://daringfireball.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">John Gruber (Daring Fireball).</summary>
+  </entry>
+  <entry>
+    <id>https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/</id>
+    <title>Backblaze Customer Found a ‘Tracking Pixel’ That Sent User File Names to LinkedIn — John Gruber</title>
+    <link href="https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/" rel="alternate" type="text/html" />
+    <updated>2026-12-10T15:54:47Z</updated>
+    <published>2026-12-10T15:54:47Z</published>
+    <author>
+      <name>John Gruber</name>
+      <uri>https://daringfireball.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">John Gruber (Daring Fireball).</summary>
+  </entry>
+  <entry>
+    <id>https://daringfireball.net/2026/12/britches_resizing</id>
+    <title>★ Britches Resizing — John Gruber</title>
+    <link href="https://daringfireball.net/2026/12/britches_resizing" rel="alternate" type="text/html" />
+    <updated>2026-12-09T02:31:09Z</updated>
+    <published>2026-12-09T02:31:09Z</published>
+    <author>
+      <name>John Gruber</name>
+      <uri>https://daringfireball.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">John Gruber (Daring Fireball).</summary>
+  </entry>
+  <entry>
+    <id>https://devblogs.microsoft.com/oldnewthing/20261209-00/?p=112940/</id>
+    <title>Why was the undefined opcode fault defined as a fault rather than a trap? — Raymond Chen</title>
+    <link href="https://devblogs.microsoft.com/oldnewthing/20261209-00/?p=112940/" rel="alternate" type="text/html" />
+    <updated>2026-12-09T15:00:00Z</updated>
+    <published>2026-12-09T15:00:00Z</published>
+    <author>
+      <name>Raymond Chen</name>
+      <uri>https://devblogs.microsoft.com/oldnewthing/</uri>
+    </author>
+    <category term="Technology builder" />
+    <summary type="text">Raymond Chen (The Old New Thing).</summary>
+  </entry>
+  <entry>
+    <id>https://science.nasa.gov/mission/roman-space-telescope/first-images/</id>
+    <title>NASA Releases First Photos From Nancy Grace Roman Space Telescope — John Gruber</title>
+    <link href="https://science.nasa.gov/mission/roman-space-telescope/first-images/" rel="alternate" type="text/html" />
+    <updated>2026-12-09T23:25:00Z</updated>
+    <published>2026-12-09T23:25:00Z</published>
+    <author>
+      <name>John Gruber</name>
+      <uri>https://daringfireball.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">John Gruber (Daring Fireball).</summary>
+  </entry>
+  <entry>
+    <id>https://sixcolors.com/link/2026/12/macos-27-3-warnings-two-steps-forward-and-an-awkward-shuffle-back/</id>
+    <title>More on the New MacOS 27.3 Warnings: ‘Two Steps Forward and an Awkward Shuffle Back?’ — John Gruber</title>
+    <link href="https://sixcolors.com/link/2026/12/macos-27-3-warnings-two-steps-forward-and-an-awkward-shuffle-back/" rel="alternate" type="text/html" />
+    <updated>2026-12-09T04:00:00Z</updated>
+    <published>2026-12-09T04:00:00Z</published>
+    <author>
+      <name>John Gruber</name>
+      <uri>https://daringfireball.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">John Gruber (Daring Fireball).</summary>
+  </entry>
+  <entry>
+    <id>https://6abc.com/post/market-street-bridge-pedestrian-closure-last-2028/20135293/</id>
+    <title>Local Note: This Is Why People Despise ‘Big Tech’ and AI Especially — John Gruber</title>
+    <link href="https://6abc.com/post/market-street-bridge-pedestrian-closure-last-2028/20135293/" rel="alternate" type="text/html" />
+    <updated>2026-12-09T21:50:19Z</updated>
+    <published>2026-12-09T21:50:19Z</published>
+    <author>
+      <name>John Gruber</name>
+      <uri>https://daringfireball.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">John Gruber (Daring Fireball).</summary>
   </entry>
   <entry>
     <id>https://fofr.ai/live-svg-editing-with-nano-banana-3</id>

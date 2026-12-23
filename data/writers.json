@@ -1,12 +1,36 @@
 {
   "schema_version": 1,
-  "generated_at_sgt": "2026-12-23 15:21:28",
-  "total_writers": 54,
+  "run_id": "run_20261223T084742Z_d427fb8b",
+  "generated_at_utc": "2026-12-23 08:47:42 UTC",
+  "generated_at_sgt": "2026-12-23 16:47:42",
+  "total_writers": 43,
   "allowed_role_categories": [
     "Technology financier",
     "Technology researcher",
     "Technology builder",
     "Technology seller"
+  ],
+  "fixed_vocabulary_governance": [
+    {
+      "dimension": "technology_ecosystem_role_category",
+      "allowable_values_count": 4,
+      "allowable_values": [
+        "Technology financier",
+        "Technology researcher",
+        "Technology builder",
+        "Technology seller"
+      ],
+      "action_required_prompt": "[Action required] Person-in-the-loop needs to LGTM to (1) keep the existing range of allowable values or (2) modify the range of allowable values."
+    },
+    {
+      "dimension": "tier",
+      "allowable_values_count": 2,
+      "allowable_values": [
+        "RSS_ATOM",
+        "STATIC_HTML"
+      ],
+      "action_required_prompt": "[Action required] Person-in-the-loop needs to LGTM to (1) keep the existing range of allowable values or (2) modify the range of allowable values."
+    }
   ],
   "writers": [
     {
@@ -129,19 +153,6 @@
       ]
     },
     {
-      "id": "brian_chew",
-      "name": "Brian Chew",
-      "blog_name": "Brian Chew — Writing",
-      "blog_url": "https://bchewy.com/blog/",
-      "technology_ecosystem_role_category": "Technology builder",
-      "tier": "RSS_ATOM",
-      "endpoint_url": "https://bchewy.com/blog/feed.xml",
-      "primary_role": "Technology builder",
-      "roles": [
-        "Technology builder"
-      ]
-    },
-    {
       "id": "carl_kolon",
       "name": "Carl Kolon",
       "blog_name": "Carl Kolon's Blog",
@@ -224,20 +235,6 @@
       ]
     },
     {
-      "id": "eric_migicovsky",
-      "name": "Eric Migicovsky",
-      "blog_name": "Eric Migicovsky's Blog",
-      "blog_url": "https://ericmigi.com/",
-      "technology_ecosystem_role_category": "Technology builder, Technology financier",
-      "tier": "RSS_ATOM",
-      "endpoint_url": "https://ericmigi.com/rss.xml",
-      "primary_role": "Technology builder",
-      "roles": [
-        "Technology builder",
-        "Technology financier"
-      ]
-    },
-    {
       "id": "eugene_yan",
       "name": "Eugene Yan",
       "blog_name": "eugeneyan",
@@ -316,20 +313,6 @@
       "roles": [
         "Technology builder",
         "Technology seller"
-      ]
-    },
-    {
-      "id": "ian_hsiao",
-      "name": "Ian Hsiao",
-      "blog_name": "Ian Hsiao's Blog",
-      "blog_url": "https://blog.ianhsiao.me/",
-      "technology_ecosystem_role_category": "Technology builder, Technology researcher",
-      "tier": "RSS_ATOM",
-      "endpoint_url": "https://blog.ianhsiao.me/feed.xml",
-      "primary_role": "Technology builder",
-      "roles": [
-        "Technology builder",
-        "Technology researcher"
       ]
     },
     {
@@ -470,33 +453,6 @@
       ]
     },
     {
-      "id": "mitchell_hashimoto",
-      "name": "Mitchell Hashimoto",
-      "blog_name": "Mitchell Hashimoto",
-      "blog_url": "https://mitchellh.com/",
-      "technology_ecosystem_role_category": "Technology builder",
-      "tier": "RSS_ATOM",
-      "endpoint_url": "https://mitchellh.com/feed.xml",
-      "primary_role": "Technology builder",
-      "roles": [
-        "Technology builder"
-      ]
-    },
-    {
-      "id": "olivia_tanuwidjaja",
-      "name": "Olivia Tanuwidjaja",
-      "blog_name": "Olivia Tanuwidjaja on Medium",
-      "blog_url": "https://tanuwidjajaolivia.medium.com/",
-      "technology_ecosystem_role_category": "Technology builder, Technology researcher",
-      "tier": "RSS_ATOM",
-      "endpoint_url": "https://tanuwidjajaolivia.medium.com/feed",
-      "primary_role": "Technology builder",
-      "roles": [
-        "Technology builder",
-        "Technology researcher"
-      ]
-    },
-    {
       "id": "palmer_luckey",
       "name": "Palmer Luckey",
       "blog_name": "The Blog of Palmer Luckey",
@@ -507,20 +463,6 @@
       "primary_role": "Technology builder",
       "roles": [
         "Technology builder"
-      ]
-    },
-    {
-      "id": "patrick_collison",
-      "name": "Patrick Collison",
-      "blog_name": "Patrick Collison",
-      "blog_url": "https://patrickcollison.com/dispatches",
-      "technology_ecosystem_role_category": "Technology builder, Technology financier",
-      "tier": "STATIC_HTML",
-      "endpoint_url": "https://patrickcollison.com/dispatches",
-      "primary_role": "Technology builder",
-      "roles": [
-        "Technology builder",
-        "Technology financier"
       ]
     },
     {
@@ -535,34 +477,6 @@
       "roles": [
         "Technology financier",
         "Technology builder"
-      ]
-    },
-    {
-      "id": "pauline_bakhtiari",
-      "name": "Pauline Bakhtiari (Pawlean)",
-      "blog_name": "The Internet of Pauline Bakhtiari",
-      "blog_url": "https://www.pawlean.com/",
-      "technology_ecosystem_role_category": "Technology builder, Technology seller",
-      "tier": "RSS_ATOM",
-      "endpoint_url": "https://www.pawlean.com/feed",
-      "primary_role": "Technology builder",
-      "roles": [
-        "Technology builder",
-        "Technology seller"
-      ]
-    },
-    {
-      "id": "phil_schmid",
-      "name": "Phil Schmid",
-      "blog_name": "Philschmid",
-      "blog_url": "https://www.philschmid.de/",
-      "technology_ecosystem_role_category": "Technology builder, Technology seller",
-      "tier": "RSS_ATOM",
-      "endpoint_url": "https://www.philschmid.de/rss",
-      "primary_role": "Technology builder",
-      "roles": [
-        "Technology builder",
-        "Technology seller"
       ]
     },
     {
@@ -645,20 +559,6 @@
       ]
     },
     {
-      "id": "sh_reya",
-      "name": "Shreya Shankar",
-      "blog_name": "Shreya Shankar's Blog",
-      "blog_url": "https://www.sh-reya.com/blog",
-      "technology_ecosystem_role_category": "Technology researcher, Technology builder",
-      "tier": "RSS_ATOM",
-      "endpoint_url": "https://www.sh-reya.com/rss.xml",
-      "primary_role": "Technology researcher",
-      "roles": [
-        "Technology researcher",
-        "Technology builder"
-      ]
-    },
-    {
       "id": "simon_willison",
       "name": "Simon Willison",
       "blog_name": "Simon Willison's Weblog",
@@ -684,32 +584,6 @@
       "roles": [
         "Technology builder",
         "Technology researcher"
-      ]
-    },
-    {
-      "id": "sunnie_kapar",
-      "name": "Sunnie Kapar",
-      "blog_name": "Sunnie Kapar",
-      "blog_url": "https://sunniekapar.com/",
-      "technology_ecosystem_role_category": "Technology builder",
-      "tier": "STATIC_HTML",
-      "endpoint_url": "https://sunniekapar.com/",
-      "primary_role": "Technology builder",
-      "roles": [
-        "Technology builder"
-      ]
-    },
-    {
-      "id": "sylvia_look",
-      "name": "Sylvia Look",
-      "blog_name": "Sylvia Look on Medium",
-      "blog_url": "https://sylvialook.medium.com/",
-      "technology_ecosystem_role_category": "Technology builder",
-      "tier": "RSS_ATOM",
-      "endpoint_url": "https://sylvialook.medium.com/feed",
-      "primary_role": "Technology builder",
-      "roles": [
-        "Technology builder"
       ]
     },
     {

@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at_sgt": "2026-12-23 00:16:55",
-  "window_start_sgt": "2026-10-28",
+  "generated_at_sgt": "2026-12-23 10:30:07",
+  "window_start_sgt": "2026-12-09",
   "window_end_sgt": "2026-12-23",
-  "total_posts": 18,
+  "total_posts": 10,
   "posts": [
     {
       "url": "https://ivanleo.com/blog/letter-to-my-sister",
@@ -16,6 +16,18 @@
       "published_at": "2026-12-22T00:00:00Z",
       "published_date": "2026-12-22",
       "first_seen_at_sgt": "2026-12-22 20:34:03"
+    },
+    {
+      "url": "https://anchorchange.substack.com/p/personal-branding-lessons-2026",
+      "title": "I outsourced my personal branding this year. It failed.",
+      "writer_id": "katie_harbath",
+      "writer_name": "Katie Harbath",
+      "blog_name": "Anchor Change",
+      "blog_url": "https://anchorchange.substack.com/",
+      "technology_ecosystem_role_category": "Technology seller, Technology builder",
+      "published_at": "2026-12-21T14:02:19Z",
+      "published_date": "2026-12-21",
+      "first_seen_at_sgt": "2026-12-23 10:30:07"
     },
     {
       "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
@@ -66,6 +78,18 @@
       "first_seen_at_sgt": "2026-12-22 22:16:34"
     },
     {
+      "url": "https://anchorchange.substack.com/p/my-favorite-books-and-podcasts-of",
+      "title": "My favorite books and podcasts of 2026",
+      "writer_id": "katie_harbath",
+      "writer_name": "Katie Harbath",
+      "blog_name": "Anchor Change",
+      "blog_url": "https://anchorchange.substack.com/",
+      "technology_ecosystem_role_category": "Technology seller, Technology builder",
+      "published_at": "2026-12-13T20:22:20Z",
+      "published_date": "2026-12-13",
+      "first_seen_at_sgt": "2026-12-23 10:30:07"
+    },
+    {
       "url": "https://eugeneyan.com/speaking/neurips-2026",
       "title": "NeurIPS 2026 Keynote - Evals: The Rest of the Iceberg and Horizons to Explore",
       "writer_id": "eugene_yan",
@@ -78,148 +102,28 @@
       "first_seen_at_sgt": "2026-12-22 20:34:03"
     },
     {
-      "url": "https://snscratchpad.com/posts/two-frontiers-of-intelligence/",
-      "title": "The Two Frontiers of Intelligence",
-      "writer_id": "sn_scratchpad",
-      "writer_name": "Satya Nadella",
-      "blog_name": "sn scratchpad",
-      "blog_url": "https://snscratchpad.com/",
-      "technology_ecosystem_role_category": "Technology researcher, Technology builder",
-      "published_at": "2026-12-06T00:00:00Z",
-      "published_date": "2026-12-06",
-      "first_seen_at_sgt": "2026-12-22 14:46:02"
-    },
-    {
-      "url": "https://blog.eladgil.com/p/ai-is-making-capital-and-labor-interchangeable",
-      "title": "AI is making capital & labor interchangeable",
-      "writer_id": "elad_gil",
-      "writer_name": "Elad Gil",
-      "blog_name": "Elad Blog",
-      "blog_url": "https://blog.eladgil.com/",
-      "technology_ecosystem_role_category": "Technology financier, Technology builder",
-      "published_at": "2026-12-04T19:42:46Z",
-      "published_date": "2026-12-04",
-      "first_seen_at_sgt": "2026-12-22 22:16:34"
-    },
-    {
-      "url": "https://felixrieseberg.com/the-slop-machine-is-a-great-editor/",
-      "title": "The slop machine is a great editor",
-      "writer_id": "felix_rieseberg",
-      "writer_name": "Felix Rieseberg",
-      "blog_name": "Felix Rieseberg",
-      "blog_url": "https://felixrieseberg.com/#posts",
-      "technology_ecosystem_role_category": "Technology builder",
-      "published_at": "2026-12-04T19:01:02Z",
-      "published_date": "2026-12-04",
-      "first_seen_at_sgt": "2026-12-22 20:34:03"
-    },
-    {
-      "url": "https://patrickcollison.com/dispatches/civic-humanism",
-      "title": "Civic humanism",
-      "writer_id": "patrick_collison",
-      "writer_name": "Patrick Collison",
-      "blog_name": "Patrick Collison",
-      "blog_url": "https://patrickcollison.com/dispatches",
-      "technology_ecosystem_role_category": "Technology builder, Technology financier",
-      "published_at": "2026-12-02T00:00:00Z",
-      "published_date": "2026-12-02",
-      "first_seen_at_sgt": "2026-12-22 22:16:34"
-    },
-    {
-      "url": "https://patrickcollison.com/dispatches/democracy-in-america",
-      "title": "Democracy in America",
-      "writer_id": "patrick_collison",
-      "writer_name": "Patrick Collison",
-      "blog_name": "Patrick Collison",
-      "blog_url": "https://patrickcollison.com/dispatches",
-      "technology_ecosystem_role_category": "Technology builder, Technology financier",
-      "published_at": "2026-11-25T00:00:00Z",
-      "published_date": "2026-11-25",
-      "first_seen_at_sgt": "2026-12-22 22:16:34"
-    },
-    {
-      "url": "https://eugeneyan.com/writing/public-evals",
-      "title": "Lessons from 12 Evals: Where They Break and What to Measure Instead",
-      "writer_id": "eugene_yan",
-      "writer_name": "Eugene Yan",
-      "blog_name": "eugeneyan",
-      "blog_url": "https://eugeneyan.com/writing",
+      "url": "https://joshuasaxe181906.substack.com/p/if-misalignment-is-ai-safetys-main",
+      "title": "If misalignment is AI safety’s main problem, why are millions of superintelligent agents doing so little damage?",
+      "writer_id": "joshua_saxe",
+      "writer_name": "Joshua Saxe",
+      "blog_name": "Joshua Saxe",
+      "blog_url": "https://joshuasaxe181906.substack.com/",
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
-      "published_at": "2026-11-22T00:00:00Z",
-      "published_date": "2026-11-22",
-      "first_seen_at_sgt": "2026-12-22 20:34:03"
+      "published_at": "2026-12-11T19:12:09Z",
+      "published_date": "2026-12-11",
+      "first_seen_at_sgt": "2026-12-23 10:30:07"
     },
     {
-      "url": "https://carlkolon.com/2026/11/21/careers-age-of-ai/",
-      "title": "Careers in the Age of AI",
-      "writer_id": "carl_kolon",
-      "writer_name": "Carl Kolon",
-      "blog_name": "Carl Kolon's Blog",
-      "blog_url": "https://carlkolon.com/blog/",
-      "technology_ecosystem_role_category": "Technology builder, Technology researcher",
-      "published_at": "2026-11-21T00:00:00Z",
-      "published_date": "2026-11-21",
-      "first_seen_at_sgt": "2026-12-22 14:46:02"
-    },
-    {
-      "url": "https://robleathern.substack.com/p/robs-notes-51-why-im-concerned",
-      "title": "Rob’s Notes 51: Why I’m Concerned*",
-      "writer_id": "rob_leathern",
-      "writer_name": "Rob Leathern",
-      "blog_name": "Rob's Notes",
-      "blog_url": "https://robleathern.substack.com/",
+      "url": "https://fofr.ai/live-svg-editing-with-nano-banana-3",
+      "title": "Live SVG editing with Nano Banana 3",
+      "writer_id": "fofr",
+      "writer_name": "fofr",
+      "blog_name": "fofr.ai",
+      "blog_url": "https://fofr.ai/",
       "technology_ecosystem_role_category": "Technology builder",
-      "published_at": "2026-11-20T15:11:28Z",
-      "published_date": "2026-11-20",
-      "first_seen_at_sgt": "2026-12-22 22:30:01"
-    },
-    {
-      "url": "https://patrickcollison.com/dispatches/post-scarcity-incentives",
-      "title": "Post-scarcity incentives",
-      "writer_id": "patrick_collison",
-      "writer_name": "Patrick Collison",
-      "blog_name": "Patrick Collison",
-      "blog_url": "https://patrickcollison.com/dispatches",
-      "technology_ecosystem_role_category": "Technology builder, Technology financier",
-      "published_at": "2026-11-15T00:00:00Z",
-      "published_date": "2026-11-15",
-      "first_seen_at_sgt": "2026-12-22 22:16:34"
-    },
-    {
-      "url": "https://patrickcollison.com/dispatches/two-ai-questions",
-      "title": "Two AI questions",
-      "writer_id": "patrick_collison",
-      "writer_name": "Patrick Collison",
-      "blog_name": "Patrick Collison",
-      "blog_url": "https://patrickcollison.com/dispatches",
-      "technology_ecosystem_role_category": "Technology builder, Technology financier",
-      "published_at": "2026-11-08T00:00:00Z",
-      "published_date": "2026-11-08",
-      "first_seen_at_sgt": "2026-12-22 22:16:34"
-    },
-    {
-      "url": "https://x.com/paw_lean/status/2117718865509863687",
-      "title": "DevDay Exchange London",
-      "writer_id": "pauline_bakhtiari",
-      "writer_name": "Pauline Bakhtiari (Pawlean)",
-      "blog_name": "The Internet of Pauline Bakhtiari",
-      "blog_url": "https://www.pawlean.com/",
-      "technology_ecosystem_role_category": "Technology builder, Technology seller",
-      "published_at": "2026-11-03T12:00:00Z",
-      "published_date": "2026-11-03",
-      "first_seen_at_sgt": "2026-12-22 14:46:02"
-    },
-    {
-      "url": "https://patrickcollison.com/dispatches/liquid-software",
-      "title": "Liquid software",
-      "writer_id": "patrick_collison",
-      "writer_name": "Patrick Collison",
-      "blog_name": "Patrick Collison",
-      "blog_url": "https://patrickcollison.com/dispatches",
-      "technology_ecosystem_role_category": "Technology builder, Technology financier",
-      "published_at": "2026-10-31T00:00:00Z",
-      "published_date": "2026-10-31",
-      "first_seen_at_sgt": "2026-12-22 22:16:34"
+      "published_at": "2026-12-09T00:00:00Z",
+      "published_date": "2026-12-09",
+      "first_seen_at_sgt": "2026-12-23 10:30:07"
     }
   ]
 }

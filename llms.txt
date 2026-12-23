@@ -2,9 +2,9 @@
 
 > A collection of metadata: perspectives shared by individuals through written works.
 
-Last updated: 2026-12-23 00:16:55 SGT
-Writers in scope: 28
-Indexed works: 18
+Last updated: 2026-12-23 10:30:07 SGT
+Writers in scope: 36
+Indexed works: 10
 
 ## Machine-Readable Endpoints
 
@@ -17,6 +17,7 @@ Indexed works: 18
 
 - Addy Osmani: https://addyosmani.com/blog/
 - Ado Kukic: https://adocomplete.com/#writings
+- Alex Stamos: https://alexstamos.substack.com/
 - Alexandr Wang: https://alexw.substack.com/
 - Andrew Bosworth: https://boz.com/
 - Anthony Morris: https://anthonymorris.dev/words
@@ -28,17 +29,24 @@ Indexed works: 18
 - Elad Gil: https://blog.eladgil.com/
 - Eugene Yan: https://eugeneyan.com/writing
 - Felix Rieseberg: https://felixrieseberg.com/#posts
+- fofr: https://fofr.ai/
 - Fuzhao Xue: https://xuefuzhao.notion.site/Fuzhao-Xue-s-Blog-Space-01103bd34d2f465ba90198d8ecd08cf0
+- Ian Goh: https://www.iangoh.com/blog/
 - Ivan Leo: https://ivanleo.com/blog
 - Jason Wei: https://www.jasonwei.net/blog
+- Joshua Saxe: https://joshuasaxe181906.substack.com/
+- Katie Harbath: https://anchorchange.substack.com/
 - Lauren Tan: https://www.no.lol/
 - Lucas Beyer: https://lucasb.eyer.be/#articles
 - Marc Andreessen: https://pmarca.substack.com/
+- Palmer Luckey: https://palmerluckey.com/
 - Patrick Collison: https://patrickcollison.com/dispatches
 - Paul Graham: https://paulgraham.com/
 - Pauline Bakhtiari (Pawlean): https://www.pawlean.com/
+- Phil Schmid: https://www.philschmid.de/
 - Rob Leathern: https://robleathern.substack.com/
 - Satya Nadella: https://snscratchpad.com/
+- Shengzhe: https://shengzhe.ai/posts/
 - Shreya Shankar: https://www.sh-reya.com/blog
 - Soumith Chintala: https://soumith.ch/blog
 - Sunnie Kapar: https://sunniekapar.com/

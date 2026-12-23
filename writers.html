@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <meta content="Complete index of writers tracked in Perspectives." name="description"/>
+  <meta property="og:title" content="Writers — Perspectives"/>
+  <meta property="og:url" content="https://gabblinganalyst.github.io/perspectives/writers.html"/>
+  <meta property="og:type" content="website"/>
+  <link rel="canonical" href="https://gabblinganalyst.github.io/perspectives/writers.html"/>
+  <title>Writers — Perspectives</title>
+  <link rel="preload" href="./fonts/outfit/Outfit-latin-variable.woff2" as="font" type="font/woff2" crossorigin/>
+  <link href="./gabblinganalyst.jpg" rel="icon" type="image/jpeg"/>
+  <link href="./styles.css" rel="stylesheet"/>
+  <style>
+:root { --muted-grey: #777; }
+.container { max-width: 860px; margin: 0 auto; padding: 1.5rem 1.25rem 2rem; }
+.card {
+  background-color: var(--pure-white);
+  padding: 2rem 2.25rem;
+  margin-bottom: 0;
+  border: 1px solid var(--hairline);
+  border-radius: 6px;
+  box-shadow: none;
+  box-sizing: border-box;
+}
+.card h1 {
+  font-size: 1.65rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  margin-bottom: 0.25rem;
+  line-height: 1.2;
+  color: var(--stark-black);
+}
+.metric-label.publication-date {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: #777;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.85rem;
+}
+.intro-copy {
+  font-size: 0.98rem;
+  color: #333;
+  margin-bottom: 1.35rem;
+}
+.section-block { margin-top: 1.25rem; }
+.section-header {
+  font-size: 1.15rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  margin-bottom: 0.65rem;
+  color: var(--stark-black);
+  border-bottom: 1.5px solid rgba(26, 26, 26, 0.15);
+  padding-bottom: 0.3rem;
+}
+.publication-list { display: flex; flex-direction: column; gap: 0.5rem; }
+.publication-item {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  padding: 0.85rem 1.05rem;
+  background-color: #ffffff;
+  border: 1px solid rgba(26, 26, 26, 0.13);
+  border-radius: 8px;
+  transition: background-color 0.18s ease, border-color 0.18s ease,
+    box-shadow 0.18s ease;
+}
+.publication-item:hover {
+  background-color: rgba(55, 98, 227, 0.025);
+  border-color: rgba(55, 98, 227, 0.35);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.04);
+}
+.item-num {
+  width: 26px;
+  height: 26px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  background: #F4F1EA;
+  border: 1px solid var(--hairline);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #555;
+}
+.publication-content { flex: 1; min-width: 0; }
+.post-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: 0.1rem;
+  line-height: 1.2;
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: #666;
+}
+.meta-text { font-size: 0.78rem; font-weight: 500; color: #666; }
+.meta-sep { color: #999; user-select: none; }
+.meta-blog a {
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: #666;
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+.meta-blog a:hover,
+.meta-blog a:active,
+.meta-blog a:focus-visible {
+  color: var(--vibrant-blue);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.publication-title {
+  font-size: 1.02rem;
+  font-weight: 500;
+  line-height: 1.35;
+  margin: 0;
+}
+.publication-title a {
+  color: var(--stark-black);
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+.publication-title a:hover,
+.publication-title a:active,
+.publication-title a:focus-visible {
+  color: var(--vibrant-blue);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.footnote {
+  padding: 0.55rem 0.8rem;
+  border: 1px solid #d8d4ca;
+  border-radius: 6px;
+  background-color: #faf9f6;
+  margin-top: 0.5rem;
+  font-size: 0.74rem;
+  line-height: 1.5;
+  color: #666;
+}
+.footnote-details summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: #555;
+  width: fit-content;
+}
+.footnote-details[open] summary { margin-bottom: 0.4rem; }
+.footnote-details ol {
+  margin: 0;
+  padding-left: 1.15rem;
+  list-style-position: outside;
+}
+.footnote-details li { margin-bottom: 0.25rem; }
+.appendix-box {
+  margin-top: 0.5rem;
+}
+.appendix-sub {
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: #555;
+  margin: 0.7rem 0 0.35rem;
+}
+.appendix-sub:first-of-type { margin-top: 0.2rem; }
+.writers-table-wrap { overflow-x: auto; }
+.writers-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.74rem;
+  color: #666;
+}
+.writers-table th,
+.writers-table td {
+  text-align: left;
+  padding: 0.35rem 0.55rem;
+  border-bottom: 1px solid #ece8df;
+  white-space: nowrap;
+}
+.writers-table th {
+  font-weight: 600;
+  color: #555;
+  background: #f4f1ea;
+}
+.agent-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  list-style: none;
+  margin: 0.35rem 0 0;
+  padding: 0;
+}
+.agent-links li { margin: 0; }
+.agent-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.24rem 0.62rem;
+  border: 1px solid var(--hairline);
+  border-radius: 999px;
+  background: #ffffff;
+  font-size: 0.76rem;
+  font-weight: 500;
+  color: var(--vibrant-blue);
+}
+.agent-pill:hover {
+  border-color: var(--vibrant-blue);
+  background: rgba(55, 98, 227, 0.05);
+}
+.empty-group {
+  color: var(--muted-grey);
+  font-size: 0.9rem;
+  font-style: italic;
+  margin: 0;
+  padding: 0.95rem 1.15rem;
+  border: 1px solid rgba(26, 26, 26, 0.13);
+  border-radius: 8px;
+  background: #ffffff;
+}
+.writers-index-note {
+  margin: 0.55rem 0 0;
+  font-size: 0.74rem;
+  color: #666;
+}
+.back-link {
+  display: inline-block;
+  margin-bottom: 0.75rem;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--vibrant-blue);
+  text-decoration: none;
+}
+.back-link:hover { text-decoration: underline; }
+@media (max-width: 860px) {
+  .container { padding: 1.25rem 1rem 1.75rem; }
+  .card { padding: 1.5rem 1.5rem; }
+}
+@media (max-width: 640px) {
+  .container { padding: 0.85rem 0.6rem 1.5rem; }
+  .card { padding: 1.15rem 0.9rem; }
+  .card h1 { font-size: 1.3rem; }
+  .publication-item { padding: 0.75rem 0.8rem; gap: 0.65rem; }
+  .publication-title { font-size: 0.94rem; }
+}
+  </style>
+</head>
+<body>
+  <main class="container">
+    <article class="card">
+      <header id="page-header">
+        <a class="back-link" href="./index.html">&larr; Back to Perspectives</a>
+        <h1>Writers</h1>
+        <div class="metric-label publication-date">Last updated: 2026-12-23 10:30:07 SGT</div>
+        <p class="intro-copy">Complete index of writers tracked in Perspectives.</p>
+      </header>
+
+      <section class="section-block" id="all-writers">
+        <div class="writers-table-wrap">
+          <table class="writers-table">
+            <thead>
+              <tr><th>#</th><th>Writer</th><th>Blog Name</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>1</td><td>Addy Osmani</td><td><a href="https://addyosmani.com/blog/">Addy Osmani&#x27;s Blog</a></td></tr>
+              <tr><td>2</td><td>Ado Kukic</td><td><a href="https://adocomplete.com/#writings">ado complete</a></td></tr>
+              <tr><td>3</td><td>Alex Stamos</td><td><a href="https://alexstamos.substack.com/">Alex on Security</a></td></tr>
+              <tr><td>4</td><td>Alexandr Wang</td><td><a href="https://alexw.substack.com/">Rational in the Fullness of Time</a></td></tr>
+              <tr><td>5</td><td>Andrew Bosworth</td><td><a href="https://boz.com/">boz.</a></td></tr>
+              <tr><td>6</td><td>Anthony Morris</td><td><a href="https://anthonymorris.dev/words">Anthony Morris — Words</a></td></tr>
+              <tr><td>7</td><td>Boris Cherny</td><td><a href="https://borischerny.com/">Boris Cherny&#x27;s Blog</a></td></tr>
+              <tr><td>8</td><td>Brian Chew</td><td><a href="https://bchewy.com/blog/">Brian Chew — Writing</a></td></tr>
+              <tr><td>9</td><td>Carl Kolon</td><td><a href="https://carlkolon.com/blog/">Carl Kolon&#x27;s Blog</a></td></tr>
+              <tr><td>10</td><td>Daniel Gross</td><td><a href="https://danielgross.substack.com/">Daniel&#x27;s Corner</a></td></tr>
+              <tr><td>11</td><td>Edward Z. Yang</td><td><a href="https://blog.ezyang.com/">ezyang&#x27;s blog</a></td></tr>
+              <tr><td>12</td><td>Elad Gil</td><td><a href="https://blog.eladgil.com/">Elad Blog</a></td></tr>
+              <tr><td>13</td><td>Eugene Yan</td><td><a href="https://eugeneyan.com/writing">eugeneyan</a></td></tr>
+              <tr><td>14</td><td>Felix Rieseberg</td><td><a href="https://felixrieseberg.com/#posts">Felix Rieseberg</a></td></tr>
+              <tr><td>15</td><td>fofr</td><td><a href="https://fofr.ai/">fofr.ai</a></td></tr>
+              <tr><td>16</td><td>Fuzhao Xue</td><td><a href="https://xuefuzhao.notion.site/Fuzhao-Xue-s-Blog-Space-01103bd34d2f465ba90198d8ecd08cf0">Fuzhao Xue&#x27;s Blog Space</a></td></tr>
+              <tr><td>17</td><td>Ian Goh</td><td><a href="https://www.iangoh.com/blog/">Ian Goh&#x27;s Blog</a></td></tr>
+              <tr><td>18</td><td>Ivan Leo</td><td><a href="https://ivanleo.com/blog">Ivan Leo&#x27;s Blog</a></td></tr>
+              <tr><td>19</td><td>Jason Wei</td><td><a href="https://www.jasonwei.net/blog">Blog — Jason Wei</a></td></tr>
+              <tr><td>20</td><td>Joshua Saxe</td><td><a href="https://joshuasaxe181906.substack.com/">Joshua Saxe</a></td></tr>
+              <tr><td>21</td><td>Katie Harbath</td><td><a href="https://anchorchange.substack.com/">Anchor Change</a></td></tr>
+              <tr><td>22</td><td>Lauren Tan</td><td><a href="https://www.no.lol/">no.lol</a></td></tr>
+              <tr><td>23</td><td>Lucas Beyer</td><td><a href="https://lucasb.eyer.be/#articles">Lucas Beyer&#x27;s home</a></td></tr>
+              <tr><td>24</td><td>Marc Andreessen</td><td><a href="https://pmarca.substack.com/">Marc Andreessen Substack</a></td></tr>
+              <tr><td>25</td><td>Palmer Luckey</td><td><a href="https://palmerluckey.com/">The Blog of Palmer Luckey</a></td></tr>
+              <tr><td>26</td><td>Patrick Collison</td><td><a href="https://patrickcollison.com/dispatches">Patrick Collison</a></td></tr>
+              <tr><td>27</td><td>Paul Graham</td><td><a href="https://paulgraham.com/">Paul Graham&#x27;s Essays</a></td></tr>
+              <tr><td>28</td><td>Pauline Bakhtiari (Pawlean)</td><td><a href="https://www.pawlean.com/">The Internet of Pauline Bakhtiari</a></td></tr>
+              <tr><td>29</td><td>Phil Schmid</td><td><a href="https://www.philschmid.de/">Philschmid</a></td></tr>
+              <tr><td>30</td><td>Rob Leathern</td><td><a href="https://robleathern.substack.com/">Rob&#x27;s Notes</a></td></tr>
+              <tr><td>31</td><td>Satya Nadella</td><td><a href="https://snscratchpad.com/">sn scratchpad</a></td></tr>
+              <tr><td>32</td><td>Shengzhe</td><td><a href="https://shengzhe.ai/posts/">Shengzhe</a></td></tr>
+              <tr><td>33</td><td>Shreya Shankar</td><td><a href="https://www.sh-reya.com/blog">Shreya Shankar&#x27;s Blog</a></td></tr>
+              <tr><td>34</td><td>Soumith Chintala</td><td><a href="https://soumith.ch/blog">Soumith Chintala</a></td></tr>
+              <tr><td>35</td><td>Sunnie Kapar</td><td><a href="https://sunniekapar.com/">Sunnie Kapar</a></td></tr>
+              <tr><td>36</td><td>Thor Schaeff</td><td><a href="https://thorweb.dev/blog/introduction">Thor&#x27;s Blog</a></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </article>
+  </main>
+</body>
+</html>

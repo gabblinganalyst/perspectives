@@ -3,7 +3,7 @@
   <title>Perspectives</title>
   <subtitle>A collection of metadata: perspectives shared by individuals through written works.</subtitle>
   <id>https://gabblinganalyst.github.io/perspectives/</id>
-  <updated>2026-12-22T16:25:36Z</updated>
+  <updated>2026-12-23T02:30:42Z</updated>
   <link href="https://gabblinganalyst.github.io/perspectives/" rel="alternate" type="text/html" />
   <link href="https://gabblinganalyst.github.io/perspectives/feed.xml" rel="self" type="application/atom+xml" />
   <entry>
@@ -18,6 +18,20 @@
     </author>
     <category term="Technology builder" />
     <summary type="text">Ivan Leo (Ivan Leo's Blog).</summary>
+  </entry>
+  <entry>
+    <id>https://anchorchange.substack.com/p/personal-branding-lessons-2026</id>
+    <title>I outsourced my personal branding this year. It failed. — Katie Harbath</title>
+    <link href="https://anchorchange.substack.com/p/personal-branding-lessons-2026" rel="alternate" type="text/html" />
+    <updated>2026-12-21T14:02:19Z</updated>
+    <published>2026-12-21T14:02:19Z</published>
+    <author>
+      <name>Katie Harbath</name>
+      <uri>https://anchorchange.substack.com/</uri>
+    </author>
+    <category term="Technology seller" />
+    <category term="Technology builder" />
+    <summary type="text">Katie Harbath (Anchor Change).</summary>
   </entry>
   <entry>
     <id>https://borischerny.com/ai/2026/12/21/software-singularity.html</id>
@@ -75,6 +89,20 @@
     <summary type="text">Elad Gil (Elad Blog).</summary>
   </entry>
   <entry>
+    <id>https://anchorchange.substack.com/p/my-favorite-books-and-podcasts-of</id>
+    <title>My favorite books and podcasts of 2026 — Katie Harbath</title>
+    <link href="https://anchorchange.substack.com/p/my-favorite-books-and-podcasts-of" rel="alternate" type="text/html" />
+    <updated>2026-12-13T20:22:20Z</updated>
+    <published>2026-12-13T20:22:20Z</published>
+    <author>
+      <name>Katie Harbath</name>
+      <uri>https://anchorchange.substack.com/</uri>
+    </author>
+    <category term="Technology seller" />
+    <category term="Technology builder" />
+    <summary type="text">Katie Harbath (Anchor Change).</summary>
+  </entry>
+  <entry>
     <id>https://eugeneyan.com/speaking/neurips-2026</id>
     <title>NeurIPS 2026 Keynote - Evals: The Rest of the Iceberg and Horizons to Explore — Eugene Yan</title>
     <link href="https://eugeneyan.com/speaking/neurips-2026" rel="alternate" type="text/html" />
@@ -89,169 +117,30 @@
     <summary type="text">Eugene Yan (eugeneyan).</summary>
   </entry>
   <entry>
-    <id>https://snscratchpad.com/posts/two-frontiers-of-intelligence/</id>
-    <title>The Two Frontiers of Intelligence — Satya Nadella</title>
-    <link href="https://snscratchpad.com/posts/two-frontiers-of-intelligence/" rel="alternate" type="text/html" />
-    <updated>2026-12-06T00:00:00Z</updated>
-    <published>2026-12-06T00:00:00Z</published>
+    <id>https://joshuasaxe181906.substack.com/p/if-misalignment-is-ai-safetys-main</id>
+    <title>If misalignment is AI safety’s main problem, why are millions of superintelligent agents doing so little damage? — Joshua Saxe</title>
+    <link href="https://joshuasaxe181906.substack.com/p/if-misalignment-is-ai-safetys-main" rel="alternate" type="text/html" />
+    <updated>2026-12-11T19:12:09Z</updated>
+    <published>2026-12-11T19:12:09Z</published>
     <author>
-      <name>Satya Nadella</name>
-      <uri>https://snscratchpad.com/</uri>
-    </author>
-    <category term="Technology researcher" />
-    <category term="Technology builder" />
-    <summary type="text">Satya Nadella (sn scratchpad).</summary>
-  </entry>
-  <entry>
-    <id>https://blog.eladgil.com/p/ai-is-making-capital-and-labor-interchangeable</id>
-    <title>AI is making capital &amp; labor interchangeable — Elad Gil</title>
-    <link href="https://blog.eladgil.com/p/ai-is-making-capital-and-labor-interchangeable" rel="alternate" type="text/html" />
-    <updated>2026-12-04T19:42:46Z</updated>
-    <published>2026-12-04T19:42:46Z</published>
-    <author>
-      <name>Elad Gil</name>
-      <uri>https://blog.eladgil.com/</uri>
-    </author>
-    <category term="Technology financier" />
-    <category term="Technology builder" />
-    <summary type="text">Elad Gil (Elad Blog).</summary>
-  </entry>
-  <entry>
-    <id>https://felixrieseberg.com/the-slop-machine-is-a-great-editor/</id>
-    <title>The slop machine is a great editor — Felix Rieseberg</title>
-    <link href="https://felixrieseberg.com/the-slop-machine-is-a-great-editor/" rel="alternate" type="text/html" />
-    <updated>2026-12-04T19:01:02Z</updated>
-    <published>2026-12-04T19:01:02Z</published>
-    <author>
-      <name>Felix Rieseberg</name>
-      <uri>https://felixrieseberg.com/#posts</uri>
-    </author>
-    <category term="Technology builder" />
-    <summary type="text">Felix Rieseberg (Felix Rieseberg).</summary>
-  </entry>
-  <entry>
-    <id>https://patrickcollison.com/dispatches/civic-humanism</id>
-    <title>Civic humanism — Patrick Collison</title>
-    <link href="https://patrickcollison.com/dispatches/civic-humanism" rel="alternate" type="text/html" />
-    <updated>2026-12-02T00:00:00Z</updated>
-    <published>2026-12-02T00:00:00Z</published>
-    <author>
-      <name>Patrick Collison</name>
-      <uri>https://patrickcollison.com/dispatches</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology financier" />
-    <summary type="text">Patrick Collison (Patrick Collison).</summary>
-  </entry>
-  <entry>
-    <id>https://patrickcollison.com/dispatches/democracy-in-america</id>
-    <title>Democracy in America — Patrick Collison</title>
-    <link href="https://patrickcollison.com/dispatches/democracy-in-america" rel="alternate" type="text/html" />
-    <updated>2026-11-25T00:00:00Z</updated>
-    <published>2026-11-25T00:00:00Z</published>
-    <author>
-      <name>Patrick Collison</name>
-      <uri>https://patrickcollison.com/dispatches</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology financier" />
-    <summary type="text">Patrick Collison (Patrick Collison).</summary>
-  </entry>
-  <entry>
-    <id>https://eugeneyan.com/writing/public-evals</id>
-    <title>Lessons from 12 Evals: Where They Break and What to Measure Instead — Eugene Yan</title>
-    <link href="https://eugeneyan.com/writing/public-evals" rel="alternate" type="text/html" />
-    <updated>2026-11-22T00:00:00Z</updated>
-    <published>2026-11-22T00:00:00Z</published>
-    <author>
-      <name>Eugene Yan</name>
-      <uri>https://eugeneyan.com/writing</uri>
+      <name>Joshua Saxe</name>
+      <uri>https://joshuasaxe181906.substack.com/</uri>
     </author>
     <category term="Technology builder" />
     <category term="Technology researcher" />
-    <summary type="text">Eugene Yan (eugeneyan).</summary>
+    <summary type="text">Joshua Saxe (Joshua Saxe).</summary>
   </entry>
   <entry>
-    <id>https://carlkolon.com/2026/11/21/careers-age-of-ai/</id>
-    <title>Careers in the Age of AI — Carl Kolon</title>
-    <link href="https://carlkolon.com/2026/11/21/careers-age-of-ai/" rel="alternate" type="text/html" />
-    <updated>2026-11-21T00:00:00Z</updated>
-    <published>2026-11-21T00:00:00Z</published>
+    <id>https://fofr.ai/live-svg-editing-with-nano-banana-3</id>
+    <title>Live SVG editing with Nano Banana 3 — fofr</title>
+    <link href="https://fofr.ai/live-svg-editing-with-nano-banana-3" rel="alternate" type="text/html" />
+    <updated>2026-12-09T00:00:00Z</updated>
+    <published>2026-12-09T00:00:00Z</published>
     <author>
-      <name>Carl Kolon</name>
-      <uri>https://carlkolon.com/blog/</uri>
+      <name>fofr</name>
+      <uri>https://fofr.ai/</uri>
     </author>
     <category term="Technology builder" />
-    <category term="Technology researcher" />
-    <summary type="text">Carl Kolon (Carl Kolon's Blog).</summary>
-  </entry>
-  <entry>
-    <id>https://robleathern.substack.com/p/robs-notes-51-why-im-concerned</id>
-    <title>Rob’s Notes 51: Why I’m Concerned* — Rob Leathern</title>
-    <link href="https://robleathern.substack.com/p/robs-notes-51-why-im-concerned" rel="alternate" type="text/html" />
-    <updated>2026-11-20T15:11:28Z</updated>
-    <published>2026-11-20T15:11:28Z</published>
-    <author>
-      <name>Rob Leathern</name>
-      <uri>https://robleathern.substack.com/</uri>
-    </author>
-    <category term="Technology builder" />
-    <summary type="text">Rob Leathern (Rob's Notes).</summary>
-  </entry>
-  <entry>
-    <id>https://patrickcollison.com/dispatches/post-scarcity-incentives</id>
-    <title>Post-scarcity incentives — Patrick Collison</title>
-    <link href="https://patrickcollison.com/dispatches/post-scarcity-incentives" rel="alternate" type="text/html" />
-    <updated>2026-11-15T00:00:00Z</updated>
-    <published>2026-11-15T00:00:00Z</published>
-    <author>
-      <name>Patrick Collison</name>
-      <uri>https://patrickcollison.com/dispatches</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology financier" />
-    <summary type="text">Patrick Collison (Patrick Collison).</summary>
-  </entry>
-  <entry>
-    <id>https://patrickcollison.com/dispatches/two-ai-questions</id>
-    <title>Two AI questions — Patrick Collison</title>
-    <link href="https://patrickcollison.com/dispatches/two-ai-questions" rel="alternate" type="text/html" />
-    <updated>2026-11-08T00:00:00Z</updated>
-    <published>2026-11-08T00:00:00Z</published>
-    <author>
-      <name>Patrick Collison</name>
-      <uri>https://patrickcollison.com/dispatches</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology financier" />
-    <summary type="text">Patrick Collison (Patrick Collison).</summary>
-  </entry>
-  <entry>
-    <id>https://x.com/paw_lean/status/2117718865509863687</id>
-    <title>DevDay Exchange London — Pauline Bakhtiari (Pawlean)</title>
-    <link href="https://x.com/paw_lean/status/2117718865509863687" rel="alternate" type="text/html" />
-    <updated>2026-11-03T12:00:00Z</updated>
-    <published>2026-11-03T12:00:00Z</published>
-    <author>
-      <name>Pauline Bakhtiari (Pawlean)</name>
-      <uri>https://www.pawlean.com/</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology seller" />
-    <summary type="text">Pauline Bakhtiari (Pawlean) (The Internet of Pauline Bakhtiari).</summary>
-  </entry>
-  <entry>
-    <id>https://patrickcollison.com/dispatches/liquid-software</id>
-    <title>Liquid software — Patrick Collison</title>
-    <link href="https://patrickcollison.com/dispatches/liquid-software" rel="alternate" type="text/html" />
-    <updated>2026-10-31T00:00:00Z</updated>
-    <published>2026-10-31T00:00:00Z</published>
-    <author>
-      <name>Patrick Collison</name>
-      <uri>https://patrickcollison.com/dispatches</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology financier" />
-    <summary type="text">Patrick Collison (Patrick Collison).</summary>
+    <summary type="text">fofr (fofr.ai).</summary>
   </entry>
 </feed>

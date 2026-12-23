@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_sgt": "2026-12-23 00:16:55",
-  "total_writers": 28,
+  "generated_at_sgt": "2026-12-23 10:30:07",
+  "total_writers": 36,
   "allowed_role_categories": [
     "Technology financier",
     "Technology researcher",
@@ -34,6 +34,19 @@
       "roles": [
         "Technology builder",
         "Technology seller"
+      ]
+    },
+    {
+      "id": "alex_stamos",
+      "name": "Alex Stamos",
+      "blog_name": "Alex on Security",
+      "blog_url": "https://alexstamos.substack.com/",
+      "technology_ecosystem_role_category": "Technology builder",
+      "tier": "RSS_ATOM",
+      "endpoint_url": "https://alexstamos.substack.com/feed",
+      "primary_role": "Technology builder",
+      "roles": [
+        "Technology builder"
       ]
     },
     {
@@ -186,6 +199,19 @@
       ]
     },
     {
+      "id": "fofr",
+      "name": "fofr",
+      "blog_name": "fofr.ai",
+      "blog_url": "https://fofr.ai/",
+      "technology_ecosystem_role_category": "Technology builder",
+      "tier": "RSS_ATOM",
+      "endpoint_url": "https://fofr.ai/rss.xml",
+      "primary_role": "Technology builder",
+      "roles": [
+        "Technology builder"
+      ]
+    },
+    {
       "id": "fuzhao_xue",
       "name": "Fuzhao Xue",
       "blog_name": "Fuzhao Xue's Blog Space",
@@ -197,6 +223,20 @@
       "roles": [
         "Technology researcher",
         "Technology builder"
+      ]
+    },
+    {
+      "id": "ian_goh",
+      "name": "Ian Goh",
+      "blog_name": "Ian Goh's Blog",
+      "blog_url": "https://www.iangoh.com/blog/",
+      "technology_ecosystem_role_category": "Technology builder, Technology seller",
+      "tier": "RSS_ATOM",
+      "endpoint_url": "https://www.iangoh.com/feed/",
+      "primary_role": "Technology builder",
+      "roles": [
+        "Technology builder",
+        "Technology seller"
       ]
     },
     {
@@ -223,6 +263,34 @@
       "primary_role": "Technology researcher",
       "roles": [
         "Technology researcher",
+        "Technology builder"
+      ]
+    },
+    {
+      "id": "joshua_saxe",
+      "name": "Joshua Saxe",
+      "blog_name": "Joshua Saxe",
+      "blog_url": "https://joshuasaxe181906.substack.com/",
+      "technology_ecosystem_role_category": "Technology builder, Technology researcher",
+      "tier": "RSS_ATOM",
+      "endpoint_url": "https://joshuasaxe181906.substack.com/feed",
+      "primary_role": "Technology builder",
+      "roles": [
+        "Technology builder",
+        "Technology researcher"
+      ]
+    },
+    {
+      "id": "katie_harbath",
+      "name": "Katie Harbath",
+      "blog_name": "Anchor Change",
+      "blog_url": "https://anchorchange.substack.com/",
+      "technology_ecosystem_role_category": "Technology seller, Technology builder",
+      "tier": "RSS_ATOM",
+      "endpoint_url": "https://anchorchange.substack.com/feed",
+      "primary_role": "Technology seller",
+      "roles": [
+        "Technology seller",
         "Technology builder"
       ]
     },
@@ -264,6 +332,19 @@
       "primary_role": "Technology financier",
       "roles": [
         "Technology financier",
+        "Technology builder"
+      ]
+    },
+    {
+      "id": "palmer_luckey",
+      "name": "Palmer Luckey",
+      "blog_name": "The Blog of Palmer Luckey",
+      "blog_url": "https://palmerluckey.com/",
+      "technology_ecosystem_role_category": "Technology builder",
+      "tier": "RSS_ATOM",
+      "endpoint_url": "https://palmerluckey.com/feed",
+      "primary_role": "Technology builder",
+      "roles": [
         "Technology builder"
       ]
     },
@@ -310,6 +391,20 @@
       ]
     },
     {
+      "id": "phil_schmid",
+      "name": "Phil Schmid",
+      "blog_name": "Philschmid",
+      "blog_url": "https://www.philschmid.de/",
+      "technology_ecosystem_role_category": "Technology builder, Technology seller",
+      "tier": "RSS_ATOM",
+      "endpoint_url": "https://www.philschmid.de/rss",
+      "primary_role": "Technology builder",
+      "roles": [
+        "Technology builder",
+        "Technology seller"
+      ]
+    },
+    {
       "id": "rob_leathern",
       "name": "Rob Leathern",
       "blog_name": "Rob's Notes",
@@ -333,6 +428,19 @@
       "primary_role": "Technology researcher",
       "roles": [
         "Technology researcher",
+        "Technology builder"
+      ]
+    },
+    {
+      "id": "shengzhe",
+      "name": "Shengzhe",
+      "blog_name": "Shengzhe",
+      "blog_url": "https://shengzhe.ai/posts/",
+      "technology_ecosystem_role_category": "Technology builder",
+      "tier": "RSS_ATOM",
+      "endpoint_url": "https://shengzhe.ai/posts/index.xml",
+      "primary_role": "Technology builder",
+      "roles": [
         "Technology builder"
       ]
     },

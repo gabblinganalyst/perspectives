@@ -47,6 +47,11 @@
 }
 .section-block { margin-top: 1.25rem; }
 .section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: nowrap;
+  gap: 0.6rem;
   font-size: 1.15rem;
   font-weight: 600;
   letter-spacing: -0.01em;
@@ -55,6 +60,84 @@
   border-bottom: 1.5px solid rgba(26, 26, 26, 0.15);
   padding-bottom: 0.3rem;
 }
+.section-header > span { min-width: 0; white-space: nowrap; }
+.freq-switch-wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+.freq-switch {
+  position: relative;
+  width: 32px;
+  height: 18px;
+  padding: 0;
+  border-radius: 999px;
+  border: 1px solid #C6C1B5;
+  background-color: #E6E2D8;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background-color 0.16s ease, border-color 0.16s ease;
+}
+.freq-switch:hover { border-color: #9E988B; }
+.freq-switch:focus-visible {
+  outline: 2px solid var(--vibrant-blue);
+  outline-offset: 2px;
+}
+.freq-switch-thumb {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: #FFFFFF;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+  transition: transform 0.16s ease;
+  pointer-events: none;
+}
+.freq-switch[aria-checked="true"] {
+  background-color: var(--vibrant-blue);
+  border-color: var(--vibrant-blue);
+}
+.freq-switch[aria-checked="true"] .freq-switch-thumb {
+  transform: translateX(14px);
+}
+.freq-tooltip {
+  position: absolute;
+  right: 0;
+  bottom: calc(100% + 7px);
+  width: max-content;
+  max-width: 240px;
+  padding: 0.36rem 0.56rem;
+  border-radius: 6px;
+  background-color: #1A1A1A;
+  color: #FFFFFF;
+  font-size: 0.72rem;
+  font-weight: 400;
+  line-height: 1.35;
+  letter-spacing: 0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.14);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(2px);
+  transition: opacity 0.14s ease, transform 0.14s ease, visibility 0.14s ease;
+  pointer-events: none;
+  z-index: 20;
+}
+.freq-tooltip strong {
+  display: block;
+  color: #FFFFFF;
+  font-weight: 600;
+  margin-bottom: 0.08rem;
+}
+.freq-switch-wrap:hover .freq-tooltip,
+.freq-switch-wrap:focus-within .freq-tooltip {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+.freq-panel[hidden] { display: none !important; }
 .publication-list { display: flex; flex-direction: column; gap: 0.5rem; }
 .publication-item {
   display: flex;
@@ -241,6 +324,8 @@
   .container { padding: 0.85rem 0.6rem 1.5rem; }
   .card { padding: 1.15rem 0.9rem; }
   .card h1 { font-size: 1.3rem; }
+  .section-header { font-size: 1.04rem; gap: 0.45rem; }
+  .freq-tooltip { max-width: 220px; font-size: 0.7rem; }
   .publication-item { padding: 0.75rem 0.8rem; gap: 0.65rem; }
   .publication-title { font-size: 0.94rem; }
 }
@@ -252,7 +337,7 @@
       <header id="page-header">
         <a class="back-link" href="./index.html">&larr; Back to Perspectives</a>
         <h1>Writers</h1>
-        <div class="metric-label publication-date">Last updated: 2026-12-23 20:39:53 SGT</div>
+        <div class="metric-label publication-date">Last updated: 2026-12-23 22:02:43 SGT</div>
         <p class="intro-copy">Complete index of writers tracked in Perspectives.</p>
       </header>
 

@@ -1,10 +1,16 @@
 {
   "schema_version": 1,
-  "run_id": "run_20261223T123953Z_f03f3b68",
-  "generated_at_utc": "2026-12-23 12:39:53 UTC",
-  "generated_at_sgt": "2026-12-23 20:39:53",
+  "run_id": "run_20261223T140243Z_f47b5c82",
+  "generated_at_utc": "2026-12-23 14:02:43 UTC",
+  "generated_at_sgt": "2026-12-23 22:02:43",
   "window_start_sgt": "2026-12-09",
   "window_end_sgt": "2026-12-23",
+  "frequent_publisher_rule": {
+    "period_calendar_days": 28,
+    "cadence_calendar_days": 7,
+    "min_posts_per_cadence": 2,
+    "min_posts_in_period": 8
+  },
   "total_posts": 96,
   "posts": [
     {
@@ -17,7 +23,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-23T10:29:47Z",
       "published_date": "2026-12-23",
-      "first_seen_at_sgt": "2026-12-23 20:39:53"
+      "first_seen_at_sgt": "2026-12-23 20:39:53",
+      "writer_posts_28d_count": 29,
+      "writer_posts_per_7d": 7.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
@@ -29,7 +39,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-22T23:58:27Z",
       "published_date": "2026-12-22",
-      "first_seen_at_sgt": "2026-12-23 20:39:53"
+      "first_seen_at_sgt": "2026-12-23 20:39:53",
+      "writer_posts_28d_count": 29,
+      "writer_posts_per_7d": 7.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
@@ -41,7 +55,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-22T23:53:09Z",
       "published_date": "2026-12-22",
-      "first_seen_at_sgt": "2026-12-23 20:39:53"
+      "first_seen_at_sgt": "2026-12-23 20:39:53",
+      "writer_posts_28d_count": 29,
+      "writer_posts_per_7d": 7.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
@@ -53,7 +71,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-22T23:57:20Z",
       "published_date": "2026-12-22",
-      "first_seen_at_sgt": "2026-12-23 20:39:53"
+      "first_seen_at_sgt": "2026-12-23 20:39:53",
+      "writer_posts_28d_count": 29,
+      "writer_posts_per_7d": 7.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
@@ -65,7 +87,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-22T23:49:26Z",
       "published_date": "2026-12-22",
-      "first_seen_at_sgt": "2026-12-23 20:39:53"
+      "first_seen_at_sgt": "2026-12-23 20:39:53",
+      "writer_posts_28d_count": 29,
+      "writer_posts_per_7d": 7.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://seangoedecke.com/2026-wrapup/",
@@ -77,7 +103,11 @@
       "technology_ecosystem_role_category": "Technology builder",
       "published_at": "2026-12-22T00:00:00Z",
       "published_date": "2026-12-22",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
+      "first_seen_at_sgt": "2026-12-23 16:47:42",
+      "writer_posts_28d_count": 10,
+      "writer_posts_per_7d": 2.5,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://ivanleo.com/blog/letter-to-my-sister",
@@ -89,7 +119,11 @@
       "technology_ecosystem_role_category": "Technology builder",
       "published_at": "2026-12-22T00:00:00Z",
       "published_date": "2026-12-22",
-      "first_seen_at_sgt": "2026-12-22 20:34:03"
+      "first_seen_at_sgt": "2026-12-22 20:34:03",
+      "writer_posts_28d_count": 1,
+      "writer_posts_per_7d": 0.25,
+      "writer_is_frequent_publisher": false,
+      "writer_publisher_frequency": "Infrequent publisher"
     },
     {
       "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
@@ -101,7 +135,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-21T23:59:32Z",
       "published_date": "2026-12-21",
-      "first_seen_at_sgt": "2026-12-23 20:39:53"
+      "first_seen_at_sgt": "2026-12-23 20:39:53",
+      "writer_posts_28d_count": 29,
+      "writer_posts_per_7d": 7.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
@@ -113,7 +151,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-21T04:55:00Z",
       "published_date": "2026-12-21",
-      "first_seen_at_sgt": "2026-12-23 20:39:53"
+      "first_seen_at_sgt": "2026-12-23 20:39:53",
+      "writer_posts_28d_count": 29,
+      "writer_posts_per_7d": 7.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
@@ -125,7 +167,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-21T20:27:51Z",
       "published_date": "2026-12-21",
-      "first_seen_at_sgt": "2026-12-23 20:39:53"
+      "first_seen_at_sgt": "2026-12-23 20:39:53",
+      "writer_posts_28d_count": 29,
+      "writer_posts_per_7d": 7.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
@@ -137,7 +183,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-21T23:47:39Z",
       "published_date": "2026-12-21",
-      "first_seen_at_sgt": "2026-12-23 20:39:53"
+      "first_seen_at_sgt": "2026-12-23 20:39:53",
+      "writer_posts_28d_count": 29,
+      "writer_posts_per_7d": 7.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://xeiaso.net/blog/2026/anubis-v2-hcl/",
@@ -149,7 +199,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology seller",
       "published_at": "2026-12-21T00:00:00Z",
       "published_date": "2026-12-21",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
+      "first_seen_at_sgt": "2026-12-23 16:47:42",
+      "writer_posts_28d_count": 3,
+      "writer_posts_per_7d": 0.75,
+      "writer_is_frequent_publisher": false,
+      "writer_publisher_frequency": "Infrequent publisher"
     },
     {
       "url": "https://devblogs.microsoft.com/oldnewthing/20261221-00/?p=112968/",
@@ -161,7 +215,11 @@
       "technology_ecosystem_role_category": "Technology builder",
       "published_at": "2026-12-21T15:00:00Z",
       "published_date": "2026-12-21",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
+      "first_seen_at_sgt": "2026-12-23 16:47:42",
+      "writer_posts_28d_count": 10,
+      "writer_posts_per_7d": 2.5,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://bsky.app/profile/atrupar.com/post/3n576n77fgb2c",
@@ -173,7 +231,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-21T19:03:40Z",
       "published_date": "2026-12-21",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
+      "first_seen_at_sgt": "2026-12-23 16:47:42",
+      "writer_posts_28d_count": 45,
+      "writer_posts_per_7d": 11.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://queue.community/?ref=df-post",
@@ -185,7 +247,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-21T23:48:28Z",
       "published_date": "2026-12-21",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
+      "first_seen_at_sgt": "2026-12-23 16:47:42",
+      "writer_posts_28d_count": 45,
+      "writer_posts_per_7d": 11.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
@@ -197,7 +263,11 @@
       "technology_ecosystem_role_category": "Technology builder",
       "published_at": "2026-12-21T00:00:00Z",
       "published_date": "2026-12-21",
-      "first_seen_at_sgt": "2026-12-22 14:46:02"
+      "first_seen_at_sgt": "2026-12-22 14:46:02",
+      "writer_posts_28d_count": 1,
+      "writer_posts_per_7d": 0.25,
+      "writer_is_frequent_publisher": false,
+      "writer_publisher_frequency": "Infrequent publisher"
     },
     {
       "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
@@ -209,7 +279,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-20T22:50:17Z",
       "published_date": "2026-12-20",
-      "first_seen_at_sgt": "2026-12-23 20:39:53"
+      "first_seen_at_sgt": "2026-12-23 20:39:53",
+      "writer_posts_28d_count": 29,
+      "writer_posts_per_7d": 7.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://www.agentauth.com/?utm_source=daringfireball&utm_medium=newsletter&utm_campaign=q42026",
@@ -221,7 +295,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-20T16:30:06Z",
       "published_date": "2026-12-20",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
+      "first_seen_at_sgt": "2026-12-23 16:47:42",
+      "writer_posts_28d_count": 45,
+      "writer_posts_per_7d": 11.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://snscratchpad.com/posts/the-asymmetry-of-fire/",
@@ -233,7 +311,11 @@
       "technology_ecosystem_role_category": "Technology researcher, Technology builder",
       "published_at": "2026-12-20T00:00:00Z",
       "published_date": "2026-12-20",
-      "first_seen_at_sgt": "2026-12-22 14:46:02"
+      "first_seen_at_sgt": "2026-12-22 14:46:02",
+      "writer_posts_28d_count": 2,
+      "writer_posts_per_7d": 0.5,
+      "writer_is_frequent_publisher": false,
+      "writer_publisher_frequency": "Infrequent publisher"
     },
     {
       "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
@@ -245,7 +327,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-19T21:53:24Z",
       "published_date": "2026-12-19",
-      "first_seen_at_sgt": "2026-12-23 20:39:53"
+      "first_seen_at_sgt": "2026-12-23 20:39:53",
+      "writer_posts_28d_count": 29,
+      "writer_posts_per_7d": 7.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
@@ -257,7 +343,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-19T23:56:01Z",
       "published_date": "2026-12-19",
-      "first_seen_at_sgt": "2026-12-23 20:39:53"
+      "first_seen_at_sgt": "2026-12-23 20:39:53",
+      "writer_posts_28d_count": 29,
+      "writer_posts_per_7d": 7.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://daringfireball.net/thetalkshow/2026/12/18/ep-460",
@@ -269,7 +359,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-19T03:58:20Z",
       "published_date": "2026-12-19",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
+      "first_seen_at_sgt": "2026-12-23 16:47:42",
+      "writer_posts_28d_count": 45,
+      "writer_posts_per_7d": 11.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://blog.coredump.cx/p/basic-beep-theory",
@@ -281,7 +375,11 @@
       "technology_ecosystem_role_category": "Technology researcher, Technology builder",
       "published_at": "2026-12-19T07:08:13Z",
       "published_date": "2026-12-19",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
+      "first_seen_at_sgt": "2026-12-23 16:47:42",
+      "writer_posts_28d_count": 5,
+      "writer_posts_per_7d": 1.25,
+      "writer_is_frequent_publisher": false,
+      "writer_publisher_frequency": "Infrequent publisher"
     },
     {
       "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
@@ -293,7 +391,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-18T21:31:00Z",
       "published_date": "2026-12-18",
-      "first_seen_at_sgt": "2026-12-23 20:39:53"
+      "first_seen_at_sgt": "2026-12-23 20:39:53",
+      "writer_posts_28d_count": 29,
+      "writer_posts_per_7d": 7.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
@@ -305,7 +407,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-18T08:03:51Z",
       "published_date": "2026-12-18",
-      "first_seen_at_sgt": "2026-12-23 20:39:53"
+      "first_seen_at_sgt": "2026-12-23 20:39:53",
+      "writer_posts_28d_count": 29,
+      "writer_posts_per_7d": 7.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
@@ -317,7 +423,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-18T00:27:27Z",
       "published_date": "2026-12-18",
-      "first_seen_at_sgt": "2026-12-23 20:39:53"
+      "first_seen_at_sgt": "2026-12-23 20:39:53",
+      "writer_posts_28d_count": 29,
+      "writer_posts_per_7d": 7.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
@@ -329,7 +439,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-18T07:10:13Z",
       "published_date": "2026-12-18",
-      "first_seen_at_sgt": "2026-12-23 20:39:53"
+      "first_seen_at_sgt": "2026-12-23 20:39:53",
+      "writer_posts_28d_count": 29,
+      "writer_posts_per_7d": 7.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
@@ -341,7 +455,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-18T17:30:39Z",
       "published_date": "2026-12-18",
-      "first_seen_at_sgt": "2026-12-23 20:39:53"
+      "first_seen_at_sgt": "2026-12-23 20:39:53",
+      "writer_posts_28d_count": 29,
+      "writer_posts_per_7d": 7.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
@@ -353,7 +471,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-18T15:33:37Z",
       "published_date": "2026-12-18",
-      "first_seen_at_sgt": "2026-12-23 20:39:53"
+      "first_seen_at_sgt": "2026-12-23 20:39:53",
+      "writer_posts_28d_count": 29,
+      "writer_posts_per_7d": 7.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
@@ -365,7 +487,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-18T19:54:46Z",
       "published_date": "2026-12-18",
-      "first_seen_at_sgt": "2026-12-23 20:39:53"
+      "first_seen_at_sgt": "2026-12-23 20:39:53",
+      "writer_posts_28d_count": 29,
+      "writer_posts_per_7d": 7.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
@@ -377,7 +503,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-18T19:58:31Z",
       "published_date": "2026-12-18",
-      "first_seen_at_sgt": "2026-12-23 20:39:53"
+      "first_seen_at_sgt": "2026-12-23 20:39:53",
+      "writer_posts_28d_count": 29,
+      "writer_posts_per_7d": 7.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://xkcd.com/3338/",
@@ -389,7 +519,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-18T00:34:21Z",
       "published_date": "2026-12-18",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
+      "first_seen_at_sgt": "2026-12-23 16:47:42",
+      "writer_posts_28d_count": 45,
+      "writer_posts_per_7d": 11.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://www.youtube.com/watch?v=dxF1r2BMqjU",
@@ -401,7 +535,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-18T20:15:18Z",
       "published_date": "2026-12-18",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
+      "first_seen_at_sgt": "2026-12-23 16:47:42",
+      "writer_posts_28d_count": 45,
+      "writer_posts_per_7d": 11.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://www.youtube.com/watch?v=FKPw0JcmFrE",
@@ -413,7 +551,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-18T17:34:27Z",
       "published_date": "2026-12-18",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
+      "first_seen_at_sgt": "2026-12-23 16:47:42",
+      "writer_posts_28d_count": 45,
+      "writer_posts_per_7d": 11.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/",
@@ -425,7 +567,11 @@
       "technology_ecosystem_role_category": "Technology builder",
       "published_at": "2026-12-18T00:00:00Z",
       "published_date": "2026-12-18",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
+      "first_seen_at_sgt": "2026-12-23 16:47:42",
+      "writer_posts_28d_count": 10,
+      "writer_posts_per_7d": 2.5,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
@@ -437,7 +583,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-18T15:33:49Z",
       "published_date": "2026-12-18",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
+      "first_seen_at_sgt": "2026-12-23 16:47:42",
+      "writer_posts_28d_count": 45,
+      "writer_posts_per_7d": 11.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html?unlocked_article_code=1.YVE.urxw.dCW9GoiJstEy&smid=nytcore-ios-share",
@@ -449,7 +599,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-18T15:19:43Z",
       "published_date": "2026-12-18",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
+      "first_seen_at_sgt": "2026-12-23 16:47:42",
+      "writer_posts_28d_count": 45,
+      "writer_posts_per_7d": 11.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://devblogs.microsoft.com/oldnewthing/20261218-00/?p=112961/",
@@ -461,7 +615,11 @@
       "technology_ecosystem_role_category": "Technology builder",
       "published_at": "2026-12-18T15:00:00Z",
       "published_date": "2026-12-18",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
+      "first_seen_at_sgt": "2026-12-23 16:47:42",
+      "writer_posts_28d_count": 10,
+      "writer_posts_per_7d": 2.5,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://mastodon.social/@marcoarment/117804529493248057",
@@ -473,7 +631,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-18T15:06:28Z",
       "published_date": "2026-12-18",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
+      "first_seen_at_sgt": "2026-12-23 16:47:42",
+      "writer_posts_28d_count": 45,
+      "writer_posts_per_7d": 11.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://www.lux.camera/iphone-duo-camera-review/",
@@ -485,7 +647,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-18T20:22:53Z",
       "published_date": "2026-12-18",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
+      "first_seen_at_sgt": "2026-12-23 16:47:42",
+      "writer_posts_28d_count": 45,
+      "writer_posts_per_7d": 11.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://www.lux.camera/iphone-18-pro-review/",
@@ -497,7 +663,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-18T22:02:06Z",
       "published_date": "2026-12-18",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
+      "first_seen_at_sgt": "2026-12-23 16:47:42",
+      "writer_posts_28d_count": 45,
+      "writer_posts_per_7d": 11.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://patrickcollison.com/dispatches/chess-and-ai",
@@ -509,7 +679,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology financier",
       "published_at": "2026-12-18T00:00:00Z",
       "published_date": "2026-12-18",
-      "first_seen_at_sgt": "2026-12-22 22:16:34"
+      "first_seen_at_sgt": "2026-12-22 22:16:34",
+      "writer_posts_28d_count": 2,
+      "writer_posts_per_7d": 0.5,
+      "writer_is_frequent_publisher": false,
+      "writer_publisher_frequency": "Infrequent publisher"
     },
     {
       "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
@@ -521,7 +695,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-17T22:32:19Z",
       "published_date": "2026-12-17",
-      "first_seen_at_sgt": "2026-12-23 20:39:53"
+      "first_seen_at_sgt": "2026-12-23 20:39:53",
+      "writer_posts_28d_count": 29,
+      "writer_posts_per_7d": 7.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
@@ -533,7 +711,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-17T00:42:42Z",
       "published_date": "2026-12-17",
-      "first_seen_at_sgt": "2026-12-23 20:39:53"
+      "first_seen_at_sgt": "2026-12-23 20:39:53",
+      "writer_posts_28d_count": 29,
+      "writer_posts_per_7d": 7.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
@@ -545,7 +727,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-17T01:02:01Z",
       "published_date": "2026-12-17",
-      "first_seen_at_sgt": "2026-12-23 20:39:53"
+      "first_seen_at_sgt": "2026-12-23 20:39:53",
+      "writer_posts_28d_count": 29,
+      "writer_posts_per_7d": 7.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
@@ -557,7 +743,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-17T21:14:21Z",
       "published_date": "2026-12-17",
-      "first_seen_at_sgt": "2026-12-23 20:39:53"
+      "first_seen_at_sgt": "2026-12-23 20:39:53",
+      "writer_posts_28d_count": 29,
+      "writer_posts_per_7d": 7.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://daringfireball.net/2026/12/skydemo",
@@ -569,7 +759,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-17T20:37:29Z",
       "published_date": "2026-12-17",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
+      "first_seen_at_sgt": "2026-12-23 16:47:42",
+      "writer_posts_28d_count": 45,
+      "writer_posts_per_7d": 11.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://devblogs.microsoft.com/oldnewthing/20261217-00/?p=112959/",
@@ -581,7 +775,11 @@
       "technology_ecosystem_role_category": "Technology builder",
       "published_at": "2026-12-17T15:00:00Z",
       "published_date": "2026-12-17",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
+      "first_seen_at_sgt": "2026-12-23 16:47:42",
+      "writer_posts_28d_count": 10,
+      "writer_posts_per_7d": 2.5,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://eclecticlight.co/2026/12/14/apple-has-just-released-updates-to-macos-golden-gate-27-3-tahoe-26-7-4-sequoia-15-8-4/",
@@ -593,7 +791,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-17T23:45:01Z",
       "published_date": "2026-12-17",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
+      "first_seen_at_sgt": "2026-12-23 16:47:42",
+      "writer_posts_28d_count": 45,
+      "writer_posts_per_7d": 11.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://medium.com/signal-v-noise/in-store-good-vs-at-home-good-ffc9001824b9",
@@ -605,7 +807,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-17T22:56:47Z",
       "published_date": "2026-12-17",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
+      "first_seen_at_sgt": "2026-12-23 16:47:42",
+      "writer_posts_28d_count": 45,
+      "writer_posts_per_7d": 11.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/",
@@ -617,7 +823,11 @@
       "technology_ecosystem_role_category": "Technology builder",
       "published_at": "2026-12-17T01:56:00Z",
       "published_date": "2026-12-17",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
+      "first_seen_at_sgt": "2026-12-23 16:47:42",
+      "writer_posts_28d_count": 1,
+      "writer_posts_per_7d": 0.25,
+      "writer_is_frequent_publisher": false,
+      "writer_publisher_frequency": "Infrequent publisher"
     },
     {
       "url": "https://blog.eladgil.com/p/ai-10x-in-2027",
@@ -629,7 +839,11 @@
       "technology_ecosystem_role_category": "Technology financier, Technology builder",
       "published_at": "2026-12-17T20:26:28Z",
       "published_date": "2026-12-17",
-      "first_seen_at_sgt": "2026-12-22 22:16:34"
+      "first_seen_at_sgt": "2026-12-22 22:16:34",
+      "writer_posts_28d_count": 2,
+      "writer_posts_per_7d": 0.5,
+      "writer_is_frequent_publisher": false,
+      "writer_publisher_frequency": "Infrequent publisher"
     },
     {
       "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
@@ -641,7 +855,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-16T22:17:40Z",
       "published_date": "2026-12-16",
-      "first_seen_at_sgt": "2026-12-23 20:39:53"
+      "first_seen_at_sgt": "2026-12-23 20:39:53",
+      "writer_posts_28d_count": 29,
+      "writer_posts_per_7d": 7.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
@@ -653,7 +871,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-16T23:54:15Z",
       "published_date": "2026-12-16",
-      "first_seen_at_sgt": "2026-12-23 20:39:53"
+      "first_seen_at_sgt": "2026-12-23 20:39:53",
+      "writer_posts_28d_count": 29,
+      "writer_posts_per_7d": 7.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://simonwillison.net/2026/Dec/16/datasette/",
@@ -665,7 +887,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-16T05:30:37Z",
       "published_date": "2026-12-16",
-      "first_seen_at_sgt": "2026-12-23 20:39:53"
+      "first_seen_at_sgt": "2026-12-23 20:39:53",
+      "writer_posts_28d_count": 29,
+      "writer_posts_per_7d": 7.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
@@ -677,7 +903,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-16T16:35:00Z",
       "published_date": "2026-12-16",
-      "first_seen_at_sgt": "2026-12-23 20:39:53"
+      "first_seen_at_sgt": "2026-12-23 20:39:53",
+      "writer_posts_28d_count": 29,
+      "writer_posts_per_7d": 7.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://devblogs.microsoft.com/oldnewthing/20261216-00/?p=112957/",
@@ -689,7 +919,11 @@
       "technology_ecosystem_role_category": "Technology builder",
       "published_at": "2026-12-16T15:00:00Z",
       "published_date": "2026-12-16",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
+      "first_seen_at_sgt": "2026-12-23 16:47:42",
+      "writer_posts_28d_count": 10,
+      "writer_posts_per_7d": 2.5,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx",
@@ -701,7 +935,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-16T16:40:53Z",
       "published_date": "2026-12-16",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
+      "first_seen_at_sgt": "2026-12-23 16:47:42",
+      "writer_posts_28d_count": 45,
+      "writer_posts_per_7d": 11.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on?view_token=eyJhbGciOiJIUzI1NiJ9.eyJpZCI6IjFFNUVwNmh0TnIiLCJwIjoiL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTY5MTkvY2hhdGdwdC1za3lkaXZlLXZvaWNlLWNvbnRyb2wtaGFuZHMtb24iLCJleHAiOjE3OTgwODQxMjgsImlhdCI6MTc5NzY1MjEyOH0.rsKovBBW-zo1zE7hBT9GXtgfi-1-bs-zPAsuRB_E-go",
@@ -713,7 +951,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-16T23:46:41Z",
       "published_date": "2026-12-16",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
+      "first_seen_at_sgt": "2026-12-23 16:47:42",
+      "writer_posts_28d_count": 45,
+      "writer_posts_per_7d": 11.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
@@ -725,7 +967,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-15T23:54:07Z",
       "published_date": "2026-12-15",
-      "first_seen_at_sgt": "2026-12-23 20:39:53"
+      "first_seen_at_sgt": "2026-12-23 20:39:53",
+      "writer_posts_28d_count": 29,
+      "writer_posts_per_7d": 7.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/",
@@ -737,7 +983,11 @@
       "technology_ecosystem_role_category": "Technology builder",
       "published_at": "2026-12-15T15:00:00Z",
       "published_date": "2026-12-15",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
+      "first_seen_at_sgt": "2026-12-23 16:47:42",
+      "writer_posts_28d_count": 10,
+      "writer_posts_per_7d": 2.5,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://www.youtube.com/watch?v=6DPaNzHxq-w",
@@ -749,7 +999,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-15T18:26:01Z",
       "published_date": "2026-12-15",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
+      "first_seen_at_sgt": "2026-12-23 16:47:42",
+      "writer_posts_28d_count": 45,
+      "writer_posts_per_7d": 11.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://daringfireball.net/linked/2026/12/14/siri-ai-273-updates",
@@ -761,7 +1015,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-15T01:05:24Z",
       "published_date": "2026-12-15",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
+      "first_seen_at_sgt": "2026-12-23 16:47:42",
+      "writer_posts_28d_count": 45,
+      "writer_posts_per_7d": 11.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
@@ -773,7 +1031,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-15T19:50:58Z",
       "published_date": "2026-12-15",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
+      "first_seen_at_sgt": "2026-12-23 16:47:42",
+      "writer_posts_28d_count": 45,
+      "writer_posts_per_7d": 11.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://devblogs.microsoft.com/oldnewthing/20261214-00/?p=112949/",
@@ -785,7 +1047,11 @@
       "technology_ecosystem_role_category": "Technology builder",
       "published_at": "2026-12-14T15:00:00Z",
       "published_date": "2026-12-14",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
+      "first_seen_at_sgt": "2026-12-23 16:47:42",
+      "writer_posts_28d_count": 10,
+      "writer_posts_per_7d": 2.5,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://tinyhand.app/",
@@ -797,7 +1063,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-14T18:08:34Z",
       "published_date": "2026-12-14",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
+      "first_seen_at_sgt": "2026-12-23 16:47:42",
+      "writer_posts_28d_count": 45,
+      "writer_posts_per_7d": 11.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://blog.archive.org/2026/11/12/preserving-30-years-of-salon-journalism/",
@@ -809,7 +1079,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-14T17:57:53Z",
       "published_date": "2026-12-14",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
+      "first_seen_at_sgt": "2026-12-23 16:47:42",
+      "writer_posts_28d_count": 45,
+      "writer_posts_per_7d": 11.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://sixcolors.com/post/2026/12/apple-releases-27-3-updates-with-a-new-health-app-and-more-but-no-siri-recap/",
@@ -821,7 +1095,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-14T20:05:45Z",
       "published_date": "2026-12-14",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
+      "first_seen_at_sgt": "2026-12-23 16:47:42",
+      "writer_posts_28d_count": 45,
+      "writer_posts_per_7d": 11.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
@@ -833,7 +1111,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-14T21:22:58Z",
       "published_date": "2026-12-14",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
+      "first_seen_at_sgt": "2026-12-23 16:47:42",
+      "writer_posts_28d_count": 45,
+      "writer_posts_per_7d": 11.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://seangoedecke.com/software-bugs-are-socially-constructed/",
@@ -845,7 +1127,11 @@
       "technology_ecosystem_role_category": "Technology builder",
       "published_at": "2026-12-13T00:00:00Z",
       "published_date": "2026-12-13",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
+      "first_seen_at_sgt": "2026-12-23 16:47:42",
+      "writer_posts_28d_count": 10,
+      "writer_posts_per_7d": 2.5,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://xeiaso.net/blog/2026/bullying-works/",
@@ -857,7 +1143,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology seller",
       "published_at": "2026-12-13T00:00:00Z",
       "published_date": "2026-12-13",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
+      "first_seen_at_sgt": "2026-12-23 16:47:42",
+      "writer_posts_28d_count": 3,
+      "writer_posts_per_7d": 0.75,
+      "writer_is_frequent_publisher": false,
+      "writer_publisher_frequency": "Infrequent publisher"
     },
     {
       "url": "https://seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/",
@@ -869,7 +1159,11 @@
       "technology_ecosystem_role_category": "Technology builder",
       "published_at": "2026-12-13T00:00:00Z",
       "published_date": "2026-12-13",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
+      "first_seen_at_sgt": "2026-12-23 16:47:42",
+      "writer_posts_28d_count": 10,
+      "writer_posts_per_7d": 2.5,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
@@ -881,7 +1175,11 @@
       "technology_ecosystem_role_category": "Technology builder",
       "published_at": "2026-12-13T00:00:00Z",
       "published_date": "2026-12-13",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
+      "first_seen_at_sgt": "2026-12-23 16:47:42",
+      "writer_posts_28d_count": 3,
+      "writer_posts_per_7d": 0.75,
+      "writer_is_frequent_publisher": false,
+      "writer_publisher_frequency": "Infrequent publisher"
     },
     {
       "url": "https://weblog.rogueamoeba.com/2026/12/09/soundsource-6-3-and-new-macos-permissions/",
@@ -893,7 +1191,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-12T19:18:41Z",
       "published_date": "2026-12-12",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
+      "first_seen_at_sgt": "2026-12-23 16:47:42",
+      "writer_posts_28d_count": 45,
+      "writer_posts_per_7d": 11.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://2007.mobile/",
@@ -905,7 +1207,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-12T18:16:19Z",
       "published_date": "2026-12-12",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
+      "first_seen_at_sgt": "2026-12-23 16:47:42",
+      "writer_posts_28d_count": 45,
+      "writer_posts_per_7d": 11.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://lucumr.pocoo.org/2026/12/12/debugging-routers/",
@@ -917,7 +1223,11 @@
       "technology_ecosystem_role_category": "Technology builder",
       "published_at": "2026-12-12T00:00:00Z",
       "published_date": "2026-12-12",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
+      "first_seen_at_sgt": "2026-12-23 16:47:42",
+      "writer_posts_28d_count": 3,
+      "writer_posts_per_7d": 0.75,
+      "writer_is_frequent_publisher": false,
+      "writer_publisher_frequency": "Infrequent publisher"
     },
     {
       "url": "https://www.copilot.money/download?utm_source=daringfireball&utm_medium=editorial&utm_campaign=daringfireball_120726&promo=DARING",
@@ -929,7 +1239,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-12T23:39:16Z",
       "published_date": "2026-12-12",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
+      "first_seen_at_sgt": "2026-12-23 16:47:42",
+      "writer_posts_28d_count": 45,
+      "writer_posts_per_7d": 11.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://eugeneyan.com/speaking/neurips-2026",
@@ -941,7 +1255,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-12T00:00:00Z",
       "published_date": "2026-12-12",
-      "first_seen_at_sgt": "2026-12-22 20:34:03"
+      "first_seen_at_sgt": "2026-12-22 20:34:03",
+      "writer_posts_28d_count": 1,
+      "writer_posts_per_7d": 0.25,
+      "writer_is_frequent_publisher": false,
+      "writer_publisher_frequency": "Infrequent publisher"
     },
     {
       "url": "https://samhenri.gold/blog/20261209-rebuild-what-exactly/",
@@ -953,7 +1271,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-11T20:29:45Z",
       "published_date": "2026-12-11",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
+      "first_seen_at_sgt": "2026-12-23 16:47:42",
+      "writer_posts_28d_count": 45,
+      "writer_posts_per_7d": 11.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://seangoedecke.com/software-factories-should-have-a-low-output-volume/",
@@ -965,7 +1287,11 @@
       "technology_ecosystem_role_category": "Technology builder",
       "published_at": "2026-12-11T00:00:00Z",
       "published_date": "2026-12-11",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
+      "first_seen_at_sgt": "2026-12-23 16:47:42",
+      "writer_posts_28d_count": 10,
+      "writer_posts_per_7d": 2.5,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://devblogs.microsoft.com/oldnewthing/20261211-00/?p=112945/",
@@ -977,7 +1303,11 @@
       "technology_ecosystem_role_category": "Technology builder",
       "published_at": "2026-12-11T15:00:00Z",
       "published_date": "2026-12-11",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
+      "first_seen_at_sgt": "2026-12-23 16:47:42",
+      "writer_posts_28d_count": 10,
+      "writer_posts_per_7d": 2.5,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://joshuasaxe181906.substack.com/p/if-misalignment-is-ai-safetys-main",
@@ -989,7 +1319,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-11T19:12:09Z",
       "published_date": "2026-12-11",
-      "first_seen_at_sgt": "2026-12-23 10:30:07"
+      "first_seen_at_sgt": "2026-12-23 10:30:07",
+      "writer_posts_28d_count": 1,
+      "writer_posts_per_7d": 0.25,
+      "writer_is_frequent_publisher": false,
+      "writer_publisher_frequency": "Infrequent publisher"
     },
     {
       "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
@@ -1001,7 +1335,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-10T23:01:42Z",
       "published_date": "2026-12-10",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
+      "first_seen_at_sgt": "2026-12-23 16:47:42",
+      "writer_posts_28d_count": 45,
+      "writer_posts_per_7d": 11.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://daringfireball.net/linked/2026/12/05/chatgpt-classic-looking-for-replacement",
@@ -1013,7 +1351,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-10T16:14:33Z",
       "published_date": "2026-12-10",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
+      "first_seen_at_sgt": "2026-12-23 16:47:42",
+      "writer_posts_28d_count": 45,
+      "writer_posts_per_7d": 11.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://devblogs.microsoft.com/oldnewthing/20261210-00/?p=112942/",
@@ -1025,7 +1367,11 @@
       "technology_ecosystem_role_category": "Technology builder",
       "published_at": "2026-12-10T15:00:00Z",
       "published_date": "2026-12-10",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
+      "first_seen_at_sgt": "2026-12-23 16:47:42",
+      "writer_posts_28d_count": 10,
+      "writer_posts_per_7d": 2.5,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://daringfireball.net/thetalkshow/2026/12/04/ep-459",
@@ -1037,7 +1383,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-10T19:18:22Z",
       "published_date": "2026-12-10",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
+      "first_seen_at_sgt": "2026-12-23 16:47:42",
+      "writer_posts_28d_count": 45,
+      "writer_posts_per_7d": 11.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://svs.gsfc.nasa.gov/5190/",
@@ -1049,7 +1399,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-10T18:54:09Z",
       "published_date": "2026-12-10",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
+      "first_seen_at_sgt": "2026-12-23 16:47:42",
+      "writer_posts_28d_count": 45,
+      "writer_posts_per_7d": 11.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/",
@@ -1061,7 +1415,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-10T22:28:06Z",
       "published_date": "2026-12-10",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
+      "first_seen_at_sgt": "2026-12-23 16:47:42",
+      "writer_posts_28d_count": 45,
+      "writer_posts_per_7d": 11.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://simplebits.com/n/flyrail-pre-release/",
@@ -1073,7 +1431,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-10T22:07:51Z",
       "published_date": "2026-12-10",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
+      "first_seen_at_sgt": "2026-12-23 16:47:42",
+      "writer_posts_28d_count": 45,
+      "writer_posts_per_7d": 11.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
@@ -1085,7 +1447,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-10T15:54:47Z",
       "published_date": "2026-12-10",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
+      "first_seen_at_sgt": "2026-12-23 16:47:42",
+      "writer_posts_28d_count": 45,
+      "writer_posts_per_7d": 11.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://daringfireball.net/2026/12/britches_resizing",
@@ -1097,7 +1463,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-09T02:31:09Z",
       "published_date": "2026-12-09",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
+      "first_seen_at_sgt": "2026-12-23 16:47:42",
+      "writer_posts_28d_count": 45,
+      "writer_posts_per_7d": 11.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://devblogs.microsoft.com/oldnewthing/20261209-00/?p=112940/",
@@ -1109,7 +1479,11 @@
       "technology_ecosystem_role_category": "Technology builder",
       "published_at": "2026-12-09T15:00:00Z",
       "published_date": "2026-12-09",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
+      "first_seen_at_sgt": "2026-12-23 16:47:42",
+      "writer_posts_28d_count": 10,
+      "writer_posts_per_7d": 2.5,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://science.nasa.gov/mission/roman-space-telescope/first-images/",
@@ -1121,7 +1495,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-09T23:25:00Z",
       "published_date": "2026-12-09",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
+      "first_seen_at_sgt": "2026-12-23 16:47:42",
+      "writer_posts_28d_count": 45,
+      "writer_posts_per_7d": 11.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://sixcolors.com/link/2026/12/macos-27-3-warnings-two-steps-forward-and-an-awkward-shuffle-back/",
@@ -1133,7 +1511,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-09T04:00:00Z",
       "published_date": "2026-12-09",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
+      "first_seen_at_sgt": "2026-12-23 16:47:42",
+      "writer_posts_28d_count": 45,
+      "writer_posts_per_7d": 11.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://6abc.com/post/market-street-bridge-pedestrian-closure-last-2028/20135293/",
@@ -1145,7 +1527,11 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-09T21:50:19Z",
       "published_date": "2026-12-09",
-      "first_seen_at_sgt": "2026-12-23 16:47:42"
+      "first_seen_at_sgt": "2026-12-23 16:47:42",
+      "writer_posts_28d_count": 45,
+      "writer_posts_per_7d": 11.25,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://fofr.ai/live-svg-editing-with-nano-banana-3",
@@ -1157,7 +1543,11 @@
       "technology_ecosystem_role_category": "Technology builder",
       "published_at": "2026-12-09T00:00:00Z",
       "published_date": "2026-12-09",
-      "first_seen_at_sgt": "2026-12-23 10:30:07"
+      "first_seen_at_sgt": "2026-12-23 10:30:07",
+      "writer_posts_28d_count": 4,
+      "writer_posts_per_7d": 1.0,
+      "writer_is_frequent_publisher": false,
+      "writer_publisher_frequency": "Infrequent publisher"
     }
   ]
 }

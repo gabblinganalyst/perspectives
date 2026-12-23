@@ -1,14 +1,24 @@
 {
   "schema_version": 1,
-  "run_id": "run_20261223T123953Z_f03f3b68",
-  "generated_at_utc": "2026-12-23 12:39:53 UTC",
-  "generated_at_sgt": "2026-12-23 20:39:53",
+  "run_id": "run_20261223T140243Z_f47b5c82",
+  "generated_at_utc": "2026-12-23 14:02:43 UTC",
+  "generated_at_sgt": "2026-12-23 22:02:43",
   "total_writers": 53,
+  "frequent_publisher_rule": {
+    "period_calendar_days": 28,
+    "cadence_calendar_days": 7,
+    "min_posts_per_cadence": 2,
+    "min_posts_in_period": 8
+  },
   "allowed_role_categories": [
     "Technology financier",
     "Technology researcher",
     "Technology builder",
     "Technology seller"
+  ],
+  "allowed_publisher_frequencies": [
+    "Infrequent publisher",
+    "Frequent publisher"
   ],
   "fixed_vocabulary_governance": [
     {
@@ -30,6 +40,15 @@
         "STATIC_HTML"
       ],
       "action_required_prompt": "[Action required] Person-in-the-loop needs to LGTM to (1) keep the existing range of allowable values or (2) modify the range of allowable values."
+    },
+    {
+      "dimension": "publisher_frequency",
+      "allowable_values_count": 2,
+      "allowable_values": [
+        "Infrequent publisher",
+        "Frequent publisher"
+      ],
+      "action_required_prompt": "[Action required] Person-in-the-loop needs to LGTM to (1) keep the existing range of allowable values or (2) modify the range of allowable values."
     }
   ],
   "writers": [
@@ -45,7 +64,11 @@
       "primary_role": "Technology builder",
       "roles": [
         "Technology builder"
-      ]
+      ],
+      "posts_28d_count": 0,
+      "posts_per_7d": 0.0,
+      "is_frequent_publisher": false,
+      "publisher_frequency": "Infrequent publisher"
     },
     {
       "id": "ado_kukic",
@@ -60,7 +83,11 @@
       "roles": [
         "Technology builder",
         "Technology seller"
-      ]
+      ],
+      "posts_28d_count": 0,
+      "posts_per_7d": 0.0,
+      "is_frequent_publisher": false,
+      "publisher_frequency": "Infrequent publisher"
     },
     {
       "id": "alex_kladov",
@@ -74,7 +101,11 @@
       "primary_role": "Technology builder",
       "roles": [
         "Technology builder"
-      ]
+      ],
+      "posts_28d_count": 0,
+      "posts_per_7d": 0.0,
+      "is_frequent_publisher": false,
+      "publisher_frequency": "Infrequent publisher"
     },
     {
       "id": "alex_stamos",
@@ -88,7 +119,11 @@
       "primary_role": "Technology builder",
       "roles": [
         "Technology builder"
-      ]
+      ],
+      "posts_28d_count": 0,
+      "posts_per_7d": 0.0,
+      "is_frequent_publisher": false,
+      "publisher_frequency": "Infrequent publisher"
     },
     {
       "id": "alexandr_wang",
@@ -103,7 +138,11 @@
       "roles": [
         "Technology builder",
         "Technology researcher"
-      ]
+      ],
+      "posts_28d_count": 0,
+      "posts_per_7d": 0.0,
+      "is_frequent_publisher": false,
+      "publisher_frequency": "Infrequent publisher"
     },
     {
       "id": "andrew_bosworth",
@@ -117,7 +156,11 @@
       "primary_role": "Technology builder",
       "roles": [
         "Technology builder"
-      ]
+      ],
+      "posts_28d_count": 0,
+      "posts_per_7d": 0.0,
+      "is_frequent_publisher": false,
+      "publisher_frequency": "Infrequent publisher"
     },
     {
       "id": "anthony_morris",
@@ -131,7 +174,11 @@
       "primary_role": "Technology builder",
       "roles": [
         "Technology builder"
-      ]
+      ],
+      "posts_28d_count": 0,
+      "posts_per_7d": 0.0,
+      "is_frequent_publisher": false,
+      "publisher_frequency": "Infrequent publisher"
     },
     {
       "id": "armin_ronacher",
@@ -145,7 +192,11 @@
       "primary_role": "Technology builder",
       "roles": [
         "Technology builder"
-      ]
+      ],
+      "posts_28d_count": 3,
+      "posts_per_7d": 0.75,
+      "is_frequent_publisher": false,
+      "publisher_frequency": "Infrequent publisher"
     },
     {
       "id": "boris_cherny",
@@ -159,7 +210,11 @@
       "primary_role": "Technology builder",
       "roles": [
         "Technology builder"
-      ]
+      ],
+      "posts_28d_count": 1,
+      "posts_per_7d": 0.25,
+      "is_frequent_publisher": false,
+      "publisher_frequency": "Infrequent publisher"
     },
     {
       "id": "carl_kolon",
@@ -174,7 +229,11 @@
       "roles": [
         "Technology builder",
         "Technology researcher"
-      ]
+      ],
+      "posts_28d_count": 0,
+      "posts_per_7d": 0.0,
+      "is_frequent_publisher": false,
+      "publisher_frequency": "Infrequent publisher"
     },
     {
       "id": "dan_abramov",
@@ -188,7 +247,11 @@
       "primary_role": "Technology builder",
       "roles": [
         "Technology builder"
-      ]
+      ],
+      "posts_28d_count": 0,
+      "posts_per_7d": 0.0,
+      "is_frequent_publisher": false,
+      "publisher_frequency": "Infrequent publisher"
     },
     {
       "id": "daniel_gross",
@@ -203,7 +266,11 @@
       "roles": [
         "Technology financier",
         "Technology builder"
-      ]
+      ],
+      "posts_28d_count": 0,
+      "posts_per_7d": 0.0,
+      "is_frequent_publisher": false,
+      "publisher_frequency": "Infrequent publisher"
     },
     {
       "id": "edward_z_yang",
@@ -218,7 +285,11 @@
       "roles": [
         "Technology builder",
         "Technology researcher"
-      ]
+      ],
+      "posts_28d_count": 0,
+      "posts_per_7d": 0.0,
+      "is_frequent_publisher": false,
+      "publisher_frequency": "Infrequent publisher"
     },
     {
       "id": "elad_gil",
@@ -233,7 +304,11 @@
       "roles": [
         "Technology financier",
         "Technology builder"
-      ]
+      ],
+      "posts_28d_count": 2,
+      "posts_per_7d": 0.5,
+      "is_frequent_publisher": false,
+      "publisher_frequency": "Infrequent publisher"
     },
     {
       "id": "eli_bendersky",
@@ -247,7 +322,11 @@
       "primary_role": "Technology builder",
       "roles": [
         "Technology builder"
-      ]
+      ],
+      "posts_28d_count": 1,
+      "posts_per_7d": 0.25,
+      "is_frequent_publisher": false,
+      "publisher_frequency": "Infrequent publisher"
     },
     {
       "id": "eric_migicovsky",
@@ -262,7 +341,11 @@
       "roles": [
         "Technology builder",
         "Technology financier"
-      ]
+      ],
+      "posts_28d_count": 0,
+      "posts_per_7d": 0.0,
+      "is_frequent_publisher": false,
+      "publisher_frequency": "Infrequent publisher"
     },
     {
       "id": "eugene_yan",
@@ -277,7 +360,11 @@
       "roles": [
         "Technology builder",
         "Technology researcher"
-      ]
+      ],
+      "posts_28d_count": 1,
+      "posts_per_7d": 0.25,
+      "is_frequent_publisher": false,
+      "publisher_frequency": "Infrequent publisher"
     },
     {
       "id": "evan_hahn",
@@ -291,7 +378,11 @@
       "primary_role": "Technology builder",
       "roles": [
         "Technology builder"
-      ]
+      ],
+      "posts_28d_count": 3,
+      "posts_per_7d": 0.75,
+      "is_frequent_publisher": false,
+      "publisher_frequency": "Infrequent publisher"
     },
     {
       "id": "felix_rieseberg",
@@ -305,7 +396,11 @@
       "primary_role": "Technology builder",
       "roles": [
         "Technology builder"
-      ]
+      ],
+      "posts_28d_count": 1,
+      "posts_per_7d": 0.25,
+      "is_frequent_publisher": false,
+      "publisher_frequency": "Infrequent publisher"
     },
     {
       "id": "fofr",
@@ -319,7 +414,11 @@
       "primary_role": "Technology builder",
       "roles": [
         "Technology builder"
-      ]
+      ],
+      "posts_28d_count": 4,
+      "posts_per_7d": 1.0,
+      "is_frequent_publisher": false,
+      "publisher_frequency": "Infrequent publisher"
     },
     {
       "id": "fuzhao_xue",
@@ -334,7 +433,11 @@
       "roles": [
         "Technology researcher",
         "Technology builder"
-      ]
+      ],
+      "posts_28d_count": 0,
+      "posts_per_7d": 0.0,
+      "is_frequent_publisher": false,
+      "publisher_frequency": "Infrequent publisher"
     },
     {
       "id": "ian_goh",
@@ -349,7 +452,11 @@
       "roles": [
         "Technology builder",
         "Technology seller"
-      ]
+      ],
+      "posts_28d_count": 0,
+      "posts_per_7d": 0.0,
+      "is_frequent_publisher": false,
+      "publisher_frequency": "Infrequent publisher"
     },
     {
       "id": "ian_hsiao",
@@ -364,7 +471,11 @@
       "roles": [
         "Technology builder",
         "Technology researcher"
-      ]
+      ],
+      "posts_28d_count": 1,
+      "posts_per_7d": 0.25,
+      "is_frequent_publisher": false,
+      "publisher_frequency": "Infrequent publisher"
     },
     {
       "id": "ivan_leo",
@@ -378,7 +489,11 @@
       "primary_role": "Technology builder",
       "roles": [
         "Technology builder"
-      ]
+      ],
+      "posts_28d_count": 1,
+      "posts_per_7d": 0.25,
+      "is_frequent_publisher": false,
+      "publisher_frequency": "Infrequent publisher"
     },
     {
       "id": "jason_wei",
@@ -393,7 +508,11 @@
       "roles": [
         "Technology researcher",
         "Technology builder"
-      ]
+      ],
+      "posts_28d_count": 0,
+      "posts_per_7d": 0.0,
+      "is_frequent_publisher": false,
+      "publisher_frequency": "Infrequent publisher"
     },
     {
       "id": "john_gruber",
@@ -408,7 +527,11 @@
       "roles": [
         "Technology builder",
         "Technology researcher"
-      ]
+      ],
+      "posts_28d_count": 45,
+      "posts_per_7d": 11.25,
+      "is_frequent_publisher": true,
+      "publisher_frequency": "Frequent publisher"
     },
     {
       "id": "joshua_saxe",
@@ -423,7 +546,11 @@
       "roles": [
         "Technology builder",
         "Technology researcher"
-      ]
+      ],
+      "posts_28d_count": 1,
+      "posts_per_7d": 0.25,
+      "is_frequent_publisher": false,
+      "publisher_frequency": "Infrequent publisher"
     },
     {
       "id": "lauren_tan",
@@ -437,7 +564,11 @@
       "primary_role": "Technology builder",
       "roles": [
         "Technology builder"
-      ]
+      ],
+      "posts_28d_count": 0,
+      "posts_per_7d": 0.0,
+      "is_frequent_publisher": false,
+      "publisher_frequency": "Infrequent publisher"
     },
     {
       "id": "lucas_beyer",
@@ -452,7 +583,11 @@
       "roles": [
         "Technology researcher",
         "Technology builder"
-      ]
+      ],
+      "posts_28d_count": 0,
+      "posts_per_7d": 0.0,
+      "is_frequent_publisher": false,
+      "publisher_frequency": "Infrequent publisher"
     },
     {
       "id": "marc_andreessen",
@@ -467,7 +602,11 @@
       "roles": [
         "Technology financier",
         "Technology builder"
-      ]
+      ],
+      "posts_28d_count": 0,
+      "posts_per_7d": 0.0,
+      "is_frequent_publisher": false,
+      "publisher_frequency": "Infrequent publisher"
     },
     {
       "id": "matt_cutts",
@@ -482,7 +621,11 @@
       "roles": [
         "Technology builder",
         "Technology researcher"
-      ]
+      ],
+      "posts_28d_count": 0,
+      "posts_per_7d": 0.0,
+      "is_frequent_publisher": false,
+      "publisher_frequency": "Infrequent publisher"
     },
     {
       "id": "matt_godbolt",
@@ -496,7 +639,11 @@
       "primary_role": "Technology builder",
       "roles": [
         "Technology builder"
-      ]
+      ],
+      "posts_28d_count": 0,
+      "posts_per_7d": 0.0,
+      "is_frequent_publisher": false,
+      "publisher_frequency": "Infrequent publisher"
     },
     {
       "id": "michal_zalewski",
@@ -511,7 +658,11 @@
       "roles": [
         "Technology researcher",
         "Technology builder"
-      ]
+      ],
+      "posts_28d_count": 5,
+      "posts_per_7d": 1.25,
+      "is_frequent_publisher": false,
+      "publisher_frequency": "Infrequent publisher"
     },
     {
       "id": "mitchell_hashimoto",
@@ -525,7 +676,11 @@
       "primary_role": "Technology builder",
       "roles": [
         "Technology builder"
-      ]
+      ],
+      "posts_28d_count": 0,
+      "posts_per_7d": 0.0,
+      "is_frequent_publisher": false,
+      "publisher_frequency": "Infrequent publisher"
     },
     {
       "id": "olivia_tanuwidjaja",
@@ -540,7 +695,11 @@
       "roles": [
         "Technology builder",
         "Technology researcher"
-      ]
+      ],
+      "posts_28d_count": 0,
+      "posts_per_7d": 0.0,
+      "is_frequent_publisher": false,
+      "publisher_frequency": "Infrequent publisher"
     },
     {
       "id": "palmer_luckey",
@@ -554,7 +713,11 @@
       "primary_role": "Technology builder",
       "roles": [
         "Technology builder"
-      ]
+      ],
+      "posts_28d_count": 0,
+      "posts_per_7d": 0.0,
+      "is_frequent_publisher": false,
+      "publisher_frequency": "Infrequent publisher"
     },
     {
       "id": "patrick_collison",
@@ -569,7 +732,11 @@
       "roles": [
         "Technology builder",
         "Technology financier"
-      ]
+      ],
+      "posts_28d_count": 2,
+      "posts_per_7d": 0.5,
+      "is_frequent_publisher": false,
+      "publisher_frequency": "Infrequent publisher"
     },
     {
       "id": "paul_graham",
@@ -584,7 +751,11 @@
       "roles": [
         "Technology financier",
         "Technology builder"
-      ]
+      ],
+      "posts_28d_count": 0,
+      "posts_per_7d": 0.0,
+      "is_frequent_publisher": false,
+      "publisher_frequency": "Infrequent publisher"
     },
     {
       "id": "pauline_bakhtiari",
@@ -599,7 +770,11 @@
       "roles": [
         "Technology builder",
         "Technology seller"
-      ]
+      ],
+      "posts_28d_count": 0,
+      "posts_per_7d": 0.0,
+      "is_frequent_publisher": false,
+      "publisher_frequency": "Infrequent publisher"
     },
     {
       "id": "phil_schmid",
@@ -614,7 +789,11 @@
       "roles": [
         "Technology builder",
         "Technology seller"
-      ]
+      ],
+      "posts_28d_count": 2,
+      "posts_per_7d": 0.5,
+      "is_frequent_publisher": false,
+      "publisher_frequency": "Infrequent publisher"
     },
     {
       "id": "raymond_chen",
@@ -628,7 +807,11 @@
       "primary_role": "Technology builder",
       "roles": [
         "Technology builder"
-      ]
+      ],
+      "posts_28d_count": 10,
+      "posts_per_7d": 2.5,
+      "is_frequent_publisher": true,
+      "publisher_frequency": "Frequent publisher"
     },
     {
       "id": "rob_leathern",
@@ -642,7 +825,11 @@
       "primary_role": "Technology builder",
       "roles": [
         "Technology builder"
-      ]
+      ],
+      "posts_28d_count": 0,
+      "posts_per_7d": 0.0,
+      "is_frequent_publisher": false,
+      "publisher_frequency": "Infrequent publisher"
     },
     {
       "id": "salvatore_sanfilippo",
@@ -656,7 +843,11 @@
       "primary_role": "Technology builder",
       "roles": [
         "Technology builder"
-      ]
+      ],
+      "posts_28d_count": 0,
+      "posts_per_7d": 0.0,
+      "is_frequent_publisher": false,
+      "publisher_frequency": "Infrequent publisher"
     },
     {
       "id": "sn_scratchpad",
@@ -671,7 +862,11 @@
       "roles": [
         "Technology researcher",
         "Technology builder"
-      ]
+      ],
+      "posts_28d_count": 2,
+      "posts_per_7d": 0.5,
+      "is_frequent_publisher": false,
+      "publisher_frequency": "Infrequent publisher"
     },
     {
       "id": "sean_goedecke",
@@ -685,7 +880,11 @@
       "primary_role": "Technology builder",
       "roles": [
         "Technology builder"
-      ]
+      ],
+      "posts_28d_count": 10,
+      "posts_per_7d": 2.5,
+      "is_frequent_publisher": true,
+      "publisher_frequency": "Frequent publisher"
     },
     {
       "id": "shengzhe",
@@ -699,7 +898,11 @@
       "primary_role": "Technology builder",
       "roles": [
         "Technology builder"
-      ]
+      ],
+      "posts_28d_count": 0,
+      "posts_per_7d": 0.0,
+      "is_frequent_publisher": false,
+      "publisher_frequency": "Infrequent publisher"
     },
     {
       "id": "sh_reya",
@@ -714,7 +917,11 @@
       "roles": [
         "Technology researcher",
         "Technology builder"
-      ]
+      ],
+      "posts_28d_count": 0,
+      "posts_per_7d": 0.0,
+      "is_frequent_publisher": false,
+      "publisher_frequency": "Infrequent publisher"
     },
     {
       "id": "simon_willison",
@@ -729,7 +936,11 @@
       "roles": [
         "Technology builder",
         "Technology researcher"
-      ]
+      ],
+      "posts_28d_count": 29,
+      "posts_per_7d": 7.25,
+      "is_frequent_publisher": true,
+      "publisher_frequency": "Frequent publisher"
     },
     {
       "id": "soumith_chintala",
@@ -744,7 +955,11 @@
       "roles": [
         "Technology builder",
         "Technology researcher"
-      ]
+      ],
+      "posts_28d_count": 0,
+      "posts_per_7d": 0.0,
+      "is_frequent_publisher": false,
+      "publisher_frequency": "Infrequent publisher"
     },
     {
       "id": "sunnie_kapar",
@@ -758,7 +973,11 @@
       "primary_role": "Technology builder",
       "roles": [
         "Technology builder"
-      ]
+      ],
+      "posts_28d_count": 0,
+      "posts_per_7d": 0.0,
+      "is_frequent_publisher": false,
+      "publisher_frequency": "Infrequent publisher"
     },
     {
       "id": "sylvia_look",
@@ -772,7 +991,11 @@
       "primary_role": "Technology builder",
       "roles": [
         "Technology builder"
-      ]
+      ],
+      "posts_28d_count": 0,
+      "posts_per_7d": 0.0,
+      "is_frequent_publisher": false,
+      "publisher_frequency": "Infrequent publisher"
     },
     {
       "id": "thor_schaeff",
@@ -787,7 +1010,11 @@
       "roles": [
         "Technology builder",
         "Technology seller"
-      ]
+      ],
+      "posts_28d_count": 0,
+      "posts_per_7d": 0.0,
+      "is_frequent_publisher": false,
+      "publisher_frequency": "Infrequent publisher"
     },
     {
       "id": "xe_iaso",
@@ -802,7 +1029,11 @@
       "roles": [
         "Technology builder",
         "Technology seller"
-      ]
+      ],
+      "posts_28d_count": 3,
+      "posts_per_7d": 0.75,
+      "is_frequent_publisher": false,
+      "publisher_frequency": "Infrequent publisher"
     }
   ]
 }

@@ -2,8 +2,8 @@
 
 > A collection of metadata: perspectives shared by individuals through written works.
 
-Last updated: 2026-12-23 12:16:56 SGT
-Writers in scope: 35
+Last updated: 2026-12-23 14:57:00 SGT
+Writers in scope: 42
 Indexed works: 8
 
 ## Machine-Readable Endpoints
@@ -27,26 +27,33 @@ Indexed works: 8
 - Daniel Gross: https://danielgross.substack.com/
 - Edward Z. Yang: https://blog.ezyang.com/
 - Elad Gil: https://blog.eladgil.com/
+- Eric Migicovsky: https://ericmigi.com/
 - Eugene Yan: https://eugeneyan.com/writing
 - Felix Rieseberg: https://felixrieseberg.com/#posts
 - fofr: https://fofr.ai/
 - Fuzhao Xue: https://xuefuzhao.notion.site/Fuzhao-Xue-s-Blog-Space-01103bd34d2f465ba90198d8ecd08cf0
 - Ian Goh: https://www.iangoh.com/blog/
+- Ian Hsiao: https://blog.ianhsiao.me/
 - Ivan Leo: https://ivanleo.com/blog
 - Jason Wei: https://www.jasonwei.net/blog
+- John Gruber: https://daringfireball.net/
 - Joshua Saxe: https://joshuasaxe181906.substack.com/
 - Lauren Tan: https://www.no.lol/
 - Lucas Beyer: https://lucasb.eyer.be/#articles
 - Marc Andreessen: https://pmarca.substack.com/
+- Olivia Tanuwidjaja: https://tanuwidjajaolivia.medium.com/
 - Palmer Luckey: https://palmerluckey.com/
 - Patrick Collison: https://patrickcollison.com/dispatches
 - Paul Graham: https://paulgraham.com/
 - Pauline Bakhtiari (Pawlean): https://www.pawlean.com/
 - Phil Schmid: https://www.philschmid.de/
 - Rob Leathern: https://robleathern.substack.com/
+- Salvatore Sanfilippo (antirez): https://antirez.com/
 - Satya Nadella: https://snscratchpad.com/
+- Sean Goedecke: https://www.seangoedecke.com/
 - Shengzhe: https://shengzhe.ai/posts/
 - Shreya Shankar: https://www.sh-reya.com/blog
 - Soumith Chintala: https://soumith.ch/blog
 - Sunnie Kapar: https://sunniekapar.com/
+- Sylvia Look: https://sylvialook.medium.com/
 - Thor Schaeff: https://thorweb.dev/blog/introduction

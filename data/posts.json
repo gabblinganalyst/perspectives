@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_sgt": "2026-12-23 12:16:56",
+  "generated_at_sgt": "2026-12-23 14:57:00",
   "window_start_sgt": "2026-12-09",
   "window_end_sgt": "2026-12-23",
   "total_posts": 8,
@@ -15,7 +15,7 @@
       "technology_ecosystem_role_category": "Technology builder",
       "published_at": "2026-12-22T00:00:00Z",
       "published_date": "2026-12-22",
-      "first_seen_at_sgt": "2026-12-22 20:34:03"
+      "first_seen_at_sgt": "2026-12-22 20:30:25"
     },
     {
       "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
@@ -27,7 +27,7 @@
       "technology_ecosystem_role_category": "Technology builder",
       "published_at": "2026-12-21T00:00:00Z",
       "published_date": "2026-12-21",
-      "first_seen_at_sgt": "2026-12-22 14:46:02"
+      "first_seen_at_sgt": "2026-12-22 14:23:51"
     },
     {
       "url": "https://snscratchpad.com/posts/the-asymmetry-of-fire/",
@@ -39,7 +39,7 @@
       "technology_ecosystem_role_category": "Technology researcher, Technology builder",
       "published_at": "2026-12-20T00:00:00Z",
       "published_date": "2026-12-20",
-      "first_seen_at_sgt": "2026-12-22 14:46:02"
+      "first_seen_at_sgt": "2026-12-22 14:23:51"
     },
     {
       "url": "https://patrickcollison.com/dispatches/chess-and-ai",
@@ -51,7 +51,7 @@
       "technology_ecosystem_role_category": "Technology builder, Technology financier",
       "published_at": "2026-12-18T00:00:00Z",
       "published_date": "2026-12-18",
-      "first_seen_at_sgt": "2026-12-22 22:16:34"
+      "first_seen_at_sgt": "2026-12-22 22:13:09"
     },
     {
       "url": "https://blog.eladgil.com/p/ai-10x-in-2027",
@@ -63,7 +63,7 @@
       "technology_ecosystem_role_category": "Technology financier, Technology builder",
       "published_at": "2026-12-17T20:26:28Z",
       "published_date": "2026-12-17",
-      "first_seen_at_sgt": "2026-12-22 22:16:34"
+      "first_seen_at_sgt": "2026-12-22 22:13:09"
     },
     {
       "url": "https://eugeneyan.com/speaking/neurips-2026",
@@ -75,7 +75,7 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-12T00:00:00Z",
       "published_date": "2026-12-12",
-      "first_seen_at_sgt": "2026-12-22 20:34:03"
+      "first_seen_at_sgt": "2026-12-22 20:30:25"
     },
     {
       "url": "https://joshuasaxe181906.substack.com/p/if-misalignment-is-ai-safetys-main",
@@ -87,7 +87,7 @@
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-11T19:12:09Z",
       "published_date": "2026-12-11",
-      "first_seen_at_sgt": "2026-12-23 10:30:07"
+      "first_seen_at_sgt": "2026-12-23 10:26:37"
     },
     {
       "url": "https://fofr.ai/live-svg-editing-with-nano-banana-3",
@@ -99,7 +99,7 @@
       "technology_ecosystem_role_category": "Technology builder",
       "published_at": "2026-12-09T00:00:00Z",
       "published_date": "2026-12-09",
-      "first_seen_at_sgt": "2026-12-23 10:30:07"
+      "first_seen_at_sgt": "2026-12-23 10:26:37"
     }
   ]
 }

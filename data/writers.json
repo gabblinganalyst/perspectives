@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_sgt": "2026-12-23 12:16:56",
-  "total_writers": 35,
+  "generated_at_sgt": "2026-12-23 14:57:00",
+  "total_writers": 42,
   "allowed_role_categories": [
     "Technology financier",
     "Technology researcher",
@@ -172,6 +172,20 @@
       ]
     },
     {
+      "id": "eric_migicovsky",
+      "name": "Eric Migicovsky",
+      "blog_name": "Eric Migicovsky's Blog",
+      "blog_url": "https://ericmigi.com/",
+      "technology_ecosystem_role_category": "Technology builder, Technology financier",
+      "tier": "RSS_ATOM",
+      "endpoint_url": "https://ericmigi.com/rss.xml",
+      "primary_role": "Technology builder",
+      "roles": [
+        "Technology builder",
+        "Technology financier"
+      ]
+    },
+    {
       "id": "eugene_yan",
       "name": "Eugene Yan",
       "blog_name": "eugeneyan",
@@ -240,6 +254,20 @@
       ]
     },
     {
+      "id": "ian_hsiao",
+      "name": "Ian Hsiao",
+      "blog_name": "Ian Hsiao's Blog",
+      "blog_url": "https://blog.ianhsiao.me/",
+      "technology_ecosystem_role_category": "Technology builder, Technology researcher",
+      "tier": "RSS_ATOM",
+      "endpoint_url": "https://blog.ianhsiao.me/feed.xml",
+      "primary_role": "Technology builder",
+      "roles": [
+        "Technology builder",
+        "Technology researcher"
+      ]
+    },
+    {
       "id": "ivan_leo",
       "name": "Ivan Leo",
       "blog_name": "Ivan Leo's Blog",
@@ -264,6 +292,20 @@
       "roles": [
         "Technology researcher",
         "Technology builder"
+      ]
+    },
+    {
+      "id": "john_gruber",
+      "name": "John Gruber",
+      "blog_name": "Daring Fireball",
+      "blog_url": "https://daringfireball.net/",
+      "technology_ecosystem_role_category": "Technology builder, Technology researcher",
+      "tier": "RSS_ATOM",
+      "endpoint_url": "https://daringfireball.net/feeds/main",
+      "primary_role": "Technology builder",
+      "roles": [
+        "Technology builder",
+        "Technology researcher"
       ]
     },
     {
@@ -319,6 +361,20 @@
       "roles": [
         "Technology financier",
         "Technology builder"
+      ]
+    },
+    {
+      "id": "olivia_tanuwidjaja",
+      "name": "Olivia Tanuwidjaja",
+      "blog_name": "Olivia Tanuwidjaja on Medium",
+      "blog_url": "https://tanuwidjajaolivia.medium.com/",
+      "technology_ecosystem_role_category": "Technology builder, Technology researcher",
+      "tier": "RSS_ATOM",
+      "endpoint_url": "https://tanuwidjajaolivia.medium.com/feed",
+      "primary_role": "Technology builder",
+      "roles": [
+        "Technology builder",
+        "Technology researcher"
       ]
     },
     {
@@ -404,6 +460,19 @@
       ]
     },
     {
+      "id": "salvatore_sanfilippo",
+      "name": "Salvatore Sanfilippo (antirez)",
+      "blog_name": "antirez",
+      "blog_url": "https://antirez.com/",
+      "technology_ecosystem_role_category": "Technology builder",
+      "tier": "RSS_ATOM",
+      "endpoint_url": "https://antirez.com/rss",
+      "primary_role": "Technology builder",
+      "roles": [
+        "Technology builder"
+      ]
+    },
+    {
       "id": "sn_scratchpad",
       "name": "Satya Nadella",
       "blog_name": "sn scratchpad",
@@ -414,6 +483,19 @@
       "primary_role": "Technology researcher",
       "roles": [
         "Technology researcher",
+        "Technology builder"
+      ]
+    },
+    {
+      "id": "sean_goedecke",
+      "name": "Sean Goedecke",
+      "blog_name": "Sean Goedecke",
+      "blog_url": "https://www.seangoedecke.com/",
+      "technology_ecosystem_role_category": "Technology builder",
+      "tier": "RSS_ATOM",
+      "endpoint_url": "https://www.seangoedecke.com/rss.xml",
+      "primary_role": "Technology builder",
+      "roles": [
         "Technology builder"
       ]
     },
@@ -466,6 +548,19 @@
       "technology_ecosystem_role_category": "Technology builder",
       "tier": "STATIC_HTML",
       "endpoint_url": "https://sunniekapar.com/",
+      "primary_role": "Technology builder",
+      "roles": [
+        "Technology builder"
+      ]
+    },
+    {
+      "id": "sylvia_look",
+      "name": "Sylvia Look",
+      "blog_name": "Sylvia Look on Medium",
+      "blog_url": "https://sylvialook.medium.com/",
+      "technology_ecosystem_role_category": "Technology builder",
+      "tier": "RSS_ATOM",
+      "endpoint_url": "https://sylvialook.medium.com/feed",
       "primary_role": "Technology builder",
       "roles": [
         "Technology builder"

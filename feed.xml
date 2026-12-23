@@ -3,7 +3,7 @@
   <title>Perspectives</title>
   <subtitle>A collection of metadata: perspectives shared by individuals through written works.</subtitle>
   <id>https://gabblinganalyst.github.io/perspectives/</id>
-  <updated>2026-12-23T14:02:43Z</updated>
+  <updated>2026-12-23T16:26:20Z</updated>
   <link href="https://gabblinganalyst.github.io/perspectives/" rel="alternate" type="text/html" />
   <link href="https://gabblinganalyst.github.io/perspectives/feed.xml" rel="self" type="application/atom+xml" />
   <entry>
@@ -1247,87 +1247,5 @@
     <category term="Technology builder" />
     <category term="Technology researcher" />
     <summary type="text">John Gruber (Daring Fireball).</summary>
-  </entry>
-  <entry>
-    <id>https://daringfireball.net/2026/12/britches_resizing</id>
-    <title>★ Britches Resizing — John Gruber</title>
-    <link href="https://daringfireball.net/2026/12/britches_resizing" rel="alternate" type="text/html" />
-    <updated>2026-12-09T02:31:09Z</updated>
-    <published>2026-12-09T02:31:09Z</published>
-    <author>
-      <name>John Gruber</name>
-      <uri>https://daringfireball.net/</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology researcher" />
-    <summary type="text">John Gruber (Daring Fireball).</summary>
-  </entry>
-  <entry>
-    <id>https://devblogs.microsoft.com/oldnewthing/20261209-00/?p=112940/</id>
-    <title>Why was the undefined opcode fault defined as a fault rather than a trap? — Raymond Chen</title>
-    <link href="https://devblogs.microsoft.com/oldnewthing/20261209-00/?p=112940/" rel="alternate" type="text/html" />
-    <updated>2026-12-09T15:00:00Z</updated>
-    <published>2026-12-09T15:00:00Z</published>
-    <author>
-      <name>Raymond Chen</name>
-      <uri>https://devblogs.microsoft.com/oldnewthing/</uri>
-    </author>
-    <category term="Technology builder" />
-    <summary type="text">Raymond Chen (The Old New Thing).</summary>
-  </entry>
-  <entry>
-    <id>https://science.nasa.gov/mission/roman-space-telescope/first-images/</id>
-    <title>NASA Releases First Photos From Nancy Grace Roman Space Telescope — John Gruber</title>
-    <link href="https://science.nasa.gov/mission/roman-space-telescope/first-images/" rel="alternate" type="text/html" />
-    <updated>2026-12-09T23:25:00Z</updated>
-    <published>2026-12-09T23:25:00Z</published>
-    <author>
-      <name>John Gruber</name>
-      <uri>https://daringfireball.net/</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology researcher" />
-    <summary type="text">John Gruber (Daring Fireball).</summary>
-  </entry>
-  <entry>
-    <id>https://sixcolors.com/link/2026/12/macos-27-3-warnings-two-steps-forward-and-an-awkward-shuffle-back/</id>
-    <title>More on the New MacOS 27.3 Warnings: ‘Two Steps Forward and an Awkward Shuffle Back?’ — John Gruber</title>
-    <link href="https://sixcolors.com/link/2026/12/macos-27-3-warnings-two-steps-forward-and-an-awkward-shuffle-back/" rel="alternate" type="text/html" />
-    <updated>2026-12-09T04:00:00Z</updated>
-    <published>2026-12-09T04:00:00Z</published>
-    <author>
-      <name>John Gruber</name>
-      <uri>https://daringfireball.net/</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology researcher" />
-    <summary type="text">John Gruber (Daring Fireball).</summary>
-  </entry>
-  <entry>
-    <id>https://6abc.com/post/market-street-bridge-pedestrian-closure-last-2028/20135293/</id>
-    <title>Local Note: This Is Why People Despise ‘Big Tech’ and AI Especially — John Gruber</title>
-    <link href="https://6abc.com/post/market-street-bridge-pedestrian-closure-last-2028/20135293/" rel="alternate" type="text/html" />
-    <updated>2026-12-09T21:50:19Z</updated>
-    <published>2026-12-09T21:50:19Z</published>
-    <author>
-      <name>John Gruber</name>
-      <uri>https://daringfireball.net/</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology researcher" />
-    <summary type="text">John Gruber (Daring Fireball).</summary>
-  </entry>
-  <entry>
-    <id>https://fofr.ai/live-svg-editing-with-nano-banana-3</id>
-    <title>Live SVG editing with Nano Banana 3 — fofr</title>
-    <link href="https://fofr.ai/live-svg-editing-with-nano-banana-3" rel="alternate" type="text/html" />
-    <updated>2026-12-09T00:00:00Z</updated>
-    <published>2026-12-09T00:00:00Z</published>
-    <author>
-      <name>fofr</name>
-      <uri>https://fofr.ai/</uri>
-    </author>
-    <category term="Technology builder" />
-    <summary type="text">fofr (fofr.ai).</summary>
   </entry>
 </feed>

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "run_id": "run_20261223T161714Z_d88f5cbd",
-  "generated_at_utc": "2026-12-23 16:17:14 UTC",
-  "generated_at_sgt": "2026-12-24 00:17:14",
+  "run_id": "run_20261224T041636Z_a751a1c5",
+  "generated_at_utc": "2026-12-24 04:16:36 UTC",
+  "generated_at_sgt": "2026-12-24 12:16:36",
   "total_writers": 53,
   "frequent_publisher_rule": {
     "period_calendar_days": 28,
@@ -342,8 +342,8 @@
         "Technology builder",
         "Technology financier"
       ],
-      "posts_28d_count": 0,
-      "posts_per_7d": 0.0,
+      "posts_28d_count": 1,
+      "posts_per_7d": 0.25,
       "is_frequent_publisher": false,
       "publisher_frequency": "Infrequent publisher"
     },
@@ -528,8 +528,8 @@
         "Technology builder",
         "Technology researcher"
       ],
-      "posts_28d_count": 44,
-      "posts_per_7d": 11.0,
+      "posts_28d_count": 45,
+      "posts_per_7d": 11.25,
       "is_frequent_publisher": true,
       "publisher_frequency": "Frequent publisher"
     },
@@ -937,8 +937,8 @@
         "Technology builder",
         "Technology researcher"
       ],
-      "posts_28d_count": 29,
-      "posts_per_7d": 7.25,
+      "posts_28d_count": 30,
+      "posts_per_7d": 7.5,
       "is_frequent_publisher": true,
       "publisher_frequency": "Frequent publisher"
     },

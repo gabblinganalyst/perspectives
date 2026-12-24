@@ -3,7 +3,7 @@
   <title>Perspectives</title>
   <subtitle>A collection of metadata: perspectives shared by individuals through written works.</subtitle>
   <id>https://gabblinganalyst.github.io/perspectives/</id>
-  <updated>2026-12-24T04:17:28Z</updated>
+  <updated>2026-12-24T16:18:17Z</updated>
   <link href="https://gabblinganalyst.github.io/perspectives/" rel="alternate" type="text/html" />
   <link href="https://gabblinganalyst.github.io/perspectives/feed.xml" rel="self" type="application/atom+xml" />
   <entry>
@@ -1178,116 +1178,5 @@
     <category term="Technology builder" />
     <category term="Technology researcher" />
     <summary type="text">Joshua Saxe (Joshua Saxe).</summary>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/</id>
-    <title>‘Once Worth Over $1B, Bankrupt Character.AI Is Poised to Sell User Data for $10M to an Anonymous Bidder’ — John Gruber</title>
-    <link href="https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/" rel="alternate" type="text/html" />
-    <updated>2026-12-10T23:01:42Z</updated>
-    <published>2026-12-10T23:01:42Z</published>
-    <author>
-      <name>John Gruber</name>
-      <uri>https://daringfireball.net/</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology researcher" />
-    <summary type="text">John Gruber (Daring Fireball).</summary>
-  </entry>
-  <entry>
-    <id>https://daringfireball.net/linked/2026/12/05/chatgpt-classic-looking-for-replacement</id>
-    <title>You Can ‘Swipe Up’ to Dismiss ChatGPT Classic’s Daily Dickover — John Gruber</title>
-    <link href="https://daringfireball.net/linked/2026/12/05/chatgpt-classic-looking-for-replacement" rel="alternate" type="text/html" />
-    <updated>2026-12-10T16:14:33Z</updated>
-    <published>2026-12-10T16:14:33Z</published>
-    <author>
-      <name>John Gruber</name>
-      <uri>https://daringfireball.net/</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology researcher" />
-    <summary type="text">John Gruber (Daring Fireball).</summary>
-  </entry>
-  <entry>
-    <id>https://devblogs.microsoft.com/oldnewthing/20261210-00/?p=112942/</id>
-    <title>What happens when you set a local value on a XAML property that has a binding? — Raymond Chen</title>
-    <link href="https://devblogs.microsoft.com/oldnewthing/20261210-00/?p=112942/" rel="alternate" type="text/html" />
-    <updated>2026-12-10T15:00:00Z</updated>
-    <published>2026-12-10T15:00:00Z</published>
-    <author>
-      <name>Raymond Chen</name>
-      <uri>https://devblogs.microsoft.com/oldnewthing/</uri>
-    </author>
-    <category term="Technology builder" />
-    <summary type="text">Raymond Chen (The Old New Thing).</summary>
-  </entry>
-  <entry>
-    <id>https://daringfireball.net/thetalkshow/2026/12/04/ep-459</id>
-    <title>The Talk Show: ‘Make Oscar Sing’ — John Gruber</title>
-    <link href="https://daringfireball.net/thetalkshow/2026/12/04/ep-459" rel="alternate" type="text/html" />
-    <updated>2026-12-10T19:18:22Z</updated>
-    <published>2026-12-10T19:18:22Z</published>
-    <author>
-      <name>John Gruber</name>
-      <uri>https://daringfireball.net/</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology researcher" />
-    <summary type="text">John Gruber (Daring Fireball).</summary>
-  </entry>
-  <entry>
-    <id>https://svs.gsfc.nasa.gov/5190/</id>
-    <title>NASA’s Climate Spiral Visualization — John Gruber</title>
-    <link href="https://svs.gsfc.nasa.gov/5190/" rel="alternate" type="text/html" />
-    <updated>2026-12-10T18:54:09Z</updated>
-    <published>2026-12-10T18:54:09Z</published>
-    <author>
-      <name>John Gruber</name>
-      <uri>https://daringfireball.net/</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology researcher" />
-    <summary type="text">John Gruber (Daring Fireball).</summary>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/</id>
-    <title>iPhone Duo Is Widely Available — John Gruber</title>
-    <link href="https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/" rel="alternate" type="text/html" />
-    <updated>2026-12-10T22:28:06Z</updated>
-    <published>2026-12-10T22:28:06Z</published>
-    <author>
-      <name>John Gruber</name>
-      <uri>https://daringfireball.net/</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology researcher" />
-    <summary type="text">John Gruber (Daring Fireball).</summary>
-  </entry>
-  <entry>
-    <id>https://simplebits.com/n/flyrail-pre-release/</id>
-    <title>Flyrail — New (Pre-Release) Font by Dan Cederholm — John Gruber</title>
-    <link href="https://simplebits.com/n/flyrail-pre-release/" rel="alternate" type="text/html" />
-    <updated>2026-12-10T22:07:51Z</updated>
-    <published>2026-12-10T22:07:51Z</published>
-    <author>
-      <name>John Gruber</name>
-      <uri>https://daringfireball.net/</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology researcher" />
-    <summary type="text">John Gruber (Daring Fireball).</summary>
-  </entry>
-  <entry>
-    <id>https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/</id>
-    <title>Backblaze Customer Found a ‘Tracking Pixel’ That Sent User File Names to LinkedIn — John Gruber</title>
-    <link href="https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/" rel="alternate" type="text/html" />
-    <updated>2026-12-10T15:54:47Z</updated>
-    <published>2026-12-10T15:54:47Z</published>
-    <author>
-      <name>John Gruber</name>
-      <uri>https://daringfireball.net/</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology researcher" />
-    <summary type="text">John Gruber (Daring Fireball).</summary>
   </entry>
 </feed>

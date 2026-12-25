@@ -3,9 +3,23 @@
   <title>Perspectives</title>
   <subtitle>A collection of metadata: perspectives shared by individuals through written works.</subtitle>
   <id>https://gabblinganalyst.github.io/perspectives/</id>
-  <updated>2026-12-24T16:18:17Z</updated>
+  <updated>2026-12-25T04:17:51Z</updated>
   <link href="https://gabblinganalyst.github.io/perspectives/" rel="alternate" type="text/html" />
   <link href="https://gabblinganalyst.github.io/perspectives/feed.xml" rel="self" type="application/atom+xml" />
+  <entry>
+    <id>https://simonwillison.net/2026/Dec/24/dbshare-town/</id>
+    <title>Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) — Simon Willison</title>
+    <link href="https://simonwillison.net/2026/Dec/24/dbshare-town/" rel="alternate" type="text/html" />
+    <updated>2026-12-24T22:58:15Z</updated>
+    <published>2026-12-24T22:58:15Z</published>
+    <author>
+      <name>Simon Willison</name>
+      <uri>https://simonwillison.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
+  </entry>
   <entry>
     <id>https://repebble.com/blog/mega-pebble-software-update</id>
     <title>Mega Pebble software update! — Eric Migicovsky</title>

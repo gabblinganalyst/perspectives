@@ -2,9 +2,9 @@
 
 > A collection of metadata: perspectives shared by individuals through written works.
 
-Last updated: 2026-12-26 12:17:05 SGT
+Last updated: 2026-12-27 00:17:16 SGT
 Writers in scope: 53
-Indexed works: 85
+Indexed works: 83
 
 ## Machine-Readable Endpoints
 

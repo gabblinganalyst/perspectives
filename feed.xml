@@ -3,9 +3,51 @@
   <title>Perspectives</title>
   <subtitle>A collection of metadata: perspectives shared by individuals through written works.</subtitle>
   <id>https://gabblinganalyst.github.io/perspectives/</id>
-  <updated>2026-12-26T04:26:05Z</updated>
+  <updated>2026-12-26T16:26:18Z</updated>
   <link href="https://gabblinganalyst.github.io/perspectives/" rel="alternate" type="text/html" />
   <link href="https://gabblinganalyst.github.io/perspectives/feed.xml" rel="self" type="application/atom+xml" />
+  <entry>
+    <id>https://simonwillison.net/2026/Dec/26/sholto-douglas/</id>
+    <title>Quoting Sholto Douglas, Anthropic — Simon Willison</title>
+    <link href="https://simonwillison.net/2026/Dec/26/sholto-douglas/" rel="alternate" type="text/html" />
+    <updated>2026-12-26T05:10:47Z</updated>
+    <published>2026-12-26T05:10:47Z</published>
+    <author>
+      <name>Simon Willison</name>
+      <uri>https://simonwillison.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
+  </entry>
+  <entry>
+    <id>https://eugeneyan.com/writing/2026-review</id>
+    <title>2026 Year in Review — Eugene Yan</title>
+    <link href="https://eugeneyan.com/writing/2026-review" rel="alternate" type="text/html" />
+    <updated>2026-12-26T00:00:00Z</updated>
+    <published>2026-12-26T00:00:00Z</published>
+    <author>
+      <name>Eugene Yan</name>
+      <uri>https://eugeneyan.com/writing</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">Eugene Yan (eugeneyan).</summary>
+  </entry>
+  <entry>
+    <id>https://simonwillison.net/2026/Dec/25/datasette-sparklines/</id>
+    <title>datasette-sparklines 0.1 — Simon Willison</title>
+    <link href="https://simonwillison.net/2026/Dec/25/datasette-sparklines/" rel="alternate" type="text/html" />
+    <updated>2026-12-25T08:57:27Z</updated>
+    <published>2026-12-25T08:57:27Z</published>
+    <author>
+      <name>Simon Willison</name>
+      <uri>https://simonwillison.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
+  </entry>
   <entry>
     <id>https://simonwillison.net/2026/Dec/25/pelican-brass-band/</id>
     <title>Pelican brass band Christmas carols — Simon Willison</title>
@@ -1111,74 +1153,5 @@
     </author>
     <category term="Technology builder" />
     <summary type="text">Armin Ronacher (Armin Ronacher's Thoughts and Writings).</summary>
-  </entry>
-  <entry>
-    <id>https://weblog.rogueamoeba.com/2026/12/09/soundsource-6-3-and-new-macos-permissions/</id>
-    <title>SoundSource 6.3 and the New MacOS 27.3 App Permission Warnings — John Gruber</title>
-    <link href="https://weblog.rogueamoeba.com/2026/12/09/soundsource-6-3-and-new-macos-permissions/" rel="alternate" type="text/html" />
-    <updated>2026-12-12T19:18:41Z</updated>
-    <published>2026-12-12T19:18:41Z</published>
-    <author>
-      <name>John Gruber</name>
-      <uri>https://daringfireball.net/</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology researcher" />
-    <summary type="text">John Gruber (Daring Fireball).</summary>
-  </entry>
-  <entry>
-    <id>https://2007.mobile/</id>
-    <title>Original 2007 iPhone OS 1.0, Emulated on the Web — John Gruber</title>
-    <link href="https://2007.mobile/" rel="alternate" type="text/html" />
-    <updated>2026-12-12T18:16:19Z</updated>
-    <published>2026-12-12T18:16:19Z</published>
-    <author>
-      <name>John Gruber</name>
-      <uri>https://daringfireball.net/</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology researcher" />
-    <summary type="text">John Gruber (Daring Fireball).</summary>
-  </entry>
-  <entry>
-    <id>https://lucumr.pocoo.org/2026/12/12/debugging-routers/</id>
-    <title>Debugging Routers — Armin Ronacher</title>
-    <link href="https://lucumr.pocoo.org/2026/12/12/debugging-routers/" rel="alternate" type="text/html" />
-    <updated>2026-12-12T00:00:00Z</updated>
-    <published>2026-12-12T00:00:00Z</published>
-    <author>
-      <name>Armin Ronacher</name>
-      <uri>https://lucumr.pocoo.org/</uri>
-    </author>
-    <category term="Technology builder" />
-    <summary type="text">Armin Ronacher (Armin Ronacher's Thoughts and Writings).</summary>
-  </entry>
-  <entry>
-    <id>https://www.copilot.money/download?utm_source=daringfireball&amp;utm_medium=editorial&amp;utm_campaign=daringfireball_120726&amp;promo=DARING</id>
-    <title>Copilot Money — John Gruber</title>
-    <link href="https://www.copilot.money/download?utm_source=daringfireball&amp;utm_medium=editorial&amp;utm_campaign=daringfireball_120726&amp;promo=DARING" rel="alternate" type="text/html" />
-    <updated>2026-12-12T23:39:16Z</updated>
-    <published>2026-12-12T23:39:16Z</published>
-    <author>
-      <name>John Gruber</name>
-      <uri>https://daringfireball.net/</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology researcher" />
-    <summary type="text">John Gruber (Daring Fireball).</summary>
-  </entry>
-  <entry>
-    <id>https://eugeneyan.com/speaking/neurips-2026</id>
-    <title>NeurIPS 2026 Keynote - Evals: The Rest of the Iceberg and Horizons to Explore — Eugene Yan</title>
-    <link href="https://eugeneyan.com/speaking/neurips-2026" rel="alternate" type="text/html" />
-    <updated>2026-12-12T00:00:00Z</updated>
-    <published>2026-12-12T00:00:00Z</published>
-    <author>
-      <name>Eugene Yan</name>
-      <uri>https://eugeneyan.com/writing</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology researcher" />
-    <summary type="text">Eugene Yan (eugeneyan).</summary>
   </entry>
 </feed>

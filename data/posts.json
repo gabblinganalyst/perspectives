@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "run_id": "run_20261225T161659Z_5e9aa2f4",
-  "generated_at_utc": "2026-12-25 16:16:59 UTC",
-  "generated_at_sgt": "2026-12-26 00:16:59",
+  "run_id": "run_20261226T041705Z_8f9503a4",
+  "generated_at_utc": "2026-12-26 04:17:05 UTC",
+  "generated_at_sgt": "2026-12-26 12:17:05",
   "window_start_sgt": "2026-12-12",
   "window_end_sgt": "2026-12-26",
   "frequent_publisher_rule": {

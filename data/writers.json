@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "run_id": "run_20261226T161716Z_bc1cac65",
-  "generated_at_utc": "2026-12-26 16:17:16 UTC",
-  "generated_at_sgt": "2026-12-27 00:17:16",
+  "run_id": "run_20261227T041719Z_7a6dd9ca",
+  "generated_at_utc": "2026-12-27 04:17:19 UTC",
+  "generated_at_sgt": "2026-12-27 12:17:19",
   "total_writers": 53,
   "frequent_publisher_rule": {
     "period_calendar_days": 28,
@@ -528,8 +528,8 @@
         "Technology builder",
         "Technology researcher"
       ],
-      "posts_28d_count": 45,
-      "posts_per_7d": 11.25,
+      "posts_28d_count": 46,
+      "posts_per_7d": 11.5,
       "is_frequent_publisher": true,
       "publisher_frequency": "Frequent publisher"
     },

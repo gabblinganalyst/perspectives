@@ -2,9 +2,10 @@
 
 > A collection of metadata: perspectives shared by individuals through written works.
 
-Last updated: 2026-12-27 12:17:19 SGT
-Writers in scope: 53
-Indexed works: 84
+Last updated: 2026-12-28 00:17:36 SGT
+Writers in scope: 56
+Writers not yet tracked (0 blog posts): 9
+Indexed works: 87
 
 ## Machine-Readable Endpoints
 
@@ -23,6 +24,7 @@ Indexed works: 84
 - Andrew Bosworth: https://boz.com/
 - Anthony Morris: https://anthonymorris.dev/words
 - Armin Ronacher: https://lucumr.pocoo.org/
+- Benedict Chan: https://benedictchannn.com/blog
 - Boris Cherny: https://borischerny.com/
 - Carl Kolon: https://carlkolon.com/blog/
 - Dan Abramov: https://overreacted.io/
@@ -42,6 +44,7 @@ Indexed works: 84
 - Jason Wei: https://www.jasonwei.net/blog
 - John Gruber: https://daringfireball.net/
 - Joshua Saxe: https://joshuasaxe181906.substack.com/
+- Kingston Kuan: https://kingstonkuan.com/blog
 - Lauren Tan: https://www.no.lol/
 - Lucas Beyer: https://lucasb.eyer.be/#articles
 - Marc Andreessen: https://pmarca.substack.com/
@@ -68,3 +71,16 @@ Indexed works: 84
 - Sylvia Look: https://sylvialook.medium.com/
 - Thor Schaeff: https://thorweb.dev/blog/introduction
 - Xe Iaso: https://xeiaso.net/
+- Yi Tay: https://www.yitay.net/blog
+
+## Writers Not Yet Tracked (0 Blog Posts)
+
+- Anne Ouyang: https://anneouyang.com/
+- Azalia Mirhoseini: https://www.azaliamirhoseini.com/
+- Jon Saad-Falcon: https://jonsaadfalcon.com/
+- Jordan Juravsky: https://www.jordanjuravsky.com/
+- Mark Chen: https://mychern.github.io/#about
+- Miria Feng: https://miria00.github.io/miria/
+- Seil Kang: https://seilk.github.io/
+- Shayan Talaei: https://shayantalaei.com/
+- Tarun Suresh: https://tarsur909.github.io/

@@ -3,9 +3,91 @@
   <title>Perspectives</title>
   <subtitle>A collection of metadata: perspectives shared by individuals through written works.</subtitle>
   <id>https://gabblinganalyst.github.io/perspectives/</id>
-  <updated>2026-12-27T04:18:10Z</updated>
+  <updated>2026-12-27T16:18:32Z</updated>
   <link href="https://gabblinganalyst.github.io/perspectives/" rel="alternate" type="text/html" />
   <link href="https://gabblinganalyst.github.io/perspectives/feed.xml" rel="self" type="application/atom+xml" />
+  <entry>
+    <id>https://simonwillison.net/2026/Dec/27/hn-51072289/</id>
+    <title>You Can't Force People to Fix Things: An Interview with Colin Percival — Simon Willison</title>
+    <link href="https://simonwillison.net/2026/Dec/27/hn-51072289/" rel="alternate" type="text/html" />
+    <updated>2026-12-27T10:05:56Z</updated>
+    <published>2026-12-27T10:05:56Z</published>
+    <author>
+      <name>Simon Willison</name>
+      <uri>https://simonwillison.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
+  </entry>
+  <entry>
+    <id>https://simonwillison.net/2026/Dec/27/git-repos-static/</id>
+    <title>Publishing Git repos with a static site generator — Simon Willison</title>
+    <link href="https://simonwillison.net/2026/Dec/27/git-repos-static/" rel="alternate" type="text/html" />
+    <updated>2026-12-27T12:25:25Z</updated>
+    <published>2026-12-27T12:25:25Z</published>
+    <author>
+      <name>Simon Willison</name>
+      <uri>https://simonwillison.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
+  </entry>
+  <entry>
+    <id>https://seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/</id>
+    <title>Managers, here's why you should still hire human engineers — Sean Goedecke</title>
+    <link href="https://seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/" rel="alternate" type="text/html" />
+    <updated>2026-12-27T00:00:00Z</updated>
+    <published>2026-12-27T00:00:00Z</published>
+    <author>
+      <name>Sean Goedecke</name>
+      <uri>https://www.seangoedecke.com/</uri>
+    </author>
+    <category term="Technology builder" />
+    <summary type="text">Sean Goedecke (Sean Goedecke).</summary>
+  </entry>
+  <entry>
+    <id>https://simonwillison.net/2026/Dec/27/endings-and-beginnings/</id>
+    <title>Endings and Beginnings — Simon Willison</title>
+    <link href="https://simonwillison.net/2026/Dec/27/endings-and-beginnings/" rel="alternate" type="text/html" />
+    <updated>2026-12-27T11:54:04Z</updated>
+    <published>2026-12-27T11:54:04Z</published>
+    <author>
+      <name>Simon Willison</name>
+      <uri>https://simonwillison.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
+  </entry>
+  <entry>
+    <id>https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/</id>
+    <title>Endings and Beginnings — Armin Ronacher</title>
+    <link href="https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/" rel="alternate" type="text/html" />
+    <updated>2026-12-27T00:00:00Z</updated>
+    <published>2026-12-27T00:00:00Z</published>
+    <author>
+      <name>Armin Ronacher</name>
+      <uri>https://lucumr.pocoo.org/</uri>
+    </author>
+    <category term="Technology builder" />
+    <summary type="text">Armin Ronacher (Armin Ronacher's Thoughts and Writings).</summary>
+  </entry>
+  <entry>
+    <id>https://snscratchpad.com/posts/a-golden-age-for-the-living/</id>
+    <title>A Golden Age for the Living — Satya Nadella</title>
+    <link href="https://snscratchpad.com/posts/a-golden-age-for-the-living/" rel="alternate" type="text/html" />
+    <updated>2026-12-27T00:00:00Z</updated>
+    <published>2026-12-27T00:00:00Z</published>
+    <author>
+      <name>Satya Nadella</name>
+      <uri>https://snscratchpad.com/</uri>
+    </author>
+    <category term="Technology researcher" />
+    <category term="Technology builder" />
+    <summary type="text">Satya Nadella (sn scratchpad).</summary>
+  </entry>
   <entry>
     <id>https://daringfireball.net/2026/12/textism_retooled_and_rejoiced</id>
     <title>★ Textism, Retooled and Rejoiced — John Gruber</title>
@@ -173,6 +255,20 @@
     <category term="Technology builder" />
     <category term="Technology researcher" />
     <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
+  </entry>
+  <entry>
+    <id>https://www.yitay.net/blog/2026-reflections-from-the-perspective-of-my-agent</id>
+    <title>2026 reflections from the perspective of my agent — Yi Tay</title>
+    <link href="https://www.yitay.net/blog/2026-reflections-from-the-perspective-of-my-agent" rel="alternate" type="text/html" />
+    <updated>2026-12-22T16:27:28Z</updated>
+    <published>2026-12-22T16:27:28Z</published>
+    <author>
+      <name>Yi Tay</name>
+      <uri>https://www.yitay.net/blog</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">Yi Tay (Explore AI Research - Yi Tay).</summary>
   </entry>
   <entry>
     <id>https://simonwillison.net/2026/Dec/22/opentelemetry-traces/</id>
@@ -1114,58 +1210,5 @@
     <category term="Technology builder" />
     <category term="Technology researcher" />
     <summary type="text">John Gruber (Daring Fireball).</summary>
-  </entry>
-  <entry>
-    <id>https://seangoedecke.com/software-bugs-are-socially-constructed/</id>
-    <title>Software bugs are socially constructed — Sean Goedecke</title>
-    <link href="https://seangoedecke.com/software-bugs-are-socially-constructed/" rel="alternate" type="text/html" />
-    <updated>2026-12-13T00:00:00Z</updated>
-    <published>2026-12-13T00:00:00Z</published>
-    <author>
-      <name>Sean Goedecke</name>
-      <uri>https://www.seangoedecke.com/</uri>
-    </author>
-    <category term="Technology builder" />
-    <summary type="text">Sean Goedecke (Sean Goedecke).</summary>
-  </entry>
-  <entry>
-    <id>https://xeiaso.net/blog/2026/bullying-works/</id>
-    <title>Bullying works — Xe Iaso</title>
-    <link href="https://xeiaso.net/blog/2026/bullying-works/" rel="alternate" type="text/html" />
-    <updated>2026-12-13T00:00:00Z</updated>
-    <published>2026-12-13T00:00:00Z</published>
-    <author>
-      <name>Xe Iaso</name>
-      <uri>https://xeiaso.net/</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology seller" />
-    <summary type="text">Xe Iaso (Xe Iaso).</summary>
-  </entry>
-  <entry>
-    <id>https://seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/</id>
-    <title>AI cyberattacks will be good for software engineers — Sean Goedecke</title>
-    <link href="https://seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/" rel="alternate" type="text/html" />
-    <updated>2026-12-13T00:00:00Z</updated>
-    <published>2026-12-13T00:00:00Z</published>
-    <author>
-      <name>Sean Goedecke</name>
-      <uri>https://www.seangoedecke.com/</uri>
-    </author>
-    <category term="Technology builder" />
-    <summary type="text">Sean Goedecke (Sean Goedecke).</summary>
-  </entry>
-  <entry>
-    <id>https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/</id>
-    <title>A Language For Nobody — Armin Ronacher</title>
-    <link href="https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/" rel="alternate" type="text/html" />
-    <updated>2026-12-13T00:00:00Z</updated>
-    <published>2026-12-13T00:00:00Z</published>
-    <author>
-      <name>Armin Ronacher</name>
-      <uri>https://lucumr.pocoo.org/</uri>
-    </author>
-    <category term="Technology builder" />
-    <summary type="text">Armin Ronacher (Armin Ronacher's Thoughts and Writings).</summary>
   </entry>
 </feed>

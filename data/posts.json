@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "run_id": "run_20261227T161736Z_927545cd",
-  "generated_at_utc": "2026-12-27 16:17:36 UTC",
-  "generated_at_sgt": "2026-12-28 00:17:36",
+  "run_id": "run_20261228T041719Z_7e6d576a",
+  "generated_at_utc": "2026-12-28 04:17:19 UTC",
+  "generated_at_sgt": "2026-12-28 12:17:19",
   "window_start_sgt": "2026-12-14",
   "window_end_sgt": "2026-12-28",
   "frequent_publisher_rule": {
@@ -108,6 +108,22 @@
       "writer_posts_per_7d": 0.75,
       "writer_is_frequent_publisher": false,
       "writer_publisher_frequency": "Infrequent publisher"
+    },
+    {
+      "url": "https://queue.community/?ref=df-post",
+      "title": "Queue",
+      "writer_id": "john_gruber",
+      "writer_name": "John Gruber",
+      "blog_name": "Daring Fireball",
+      "blog_url": "https://daringfireball.net/",
+      "technology_ecosystem_role_category": "Technology builder, Technology researcher",
+      "published_at": "2026-12-27T20:13:43Z",
+      "published_date": "2026-12-27",
+      "first_seen_at_sgt": "2026-12-23 16:47:42",
+      "writer_posts_28d_count": 46,
+      "writer_posts_per_7d": 11.5,
+      "writer_is_frequent_publisher": true,
+      "writer_publisher_frequency": "Frequent publisher"
     },
     {
       "url": "https://daringfireball.net/2026/12/textism_retooled_and_rejoiced",
@@ -518,22 +534,6 @@
       "blog_url": "https://daringfireball.net/",
       "technology_ecosystem_role_category": "Technology builder, Technology researcher",
       "published_at": "2026-12-21T19:03:40Z",
-      "published_date": "2026-12-21",
-      "first_seen_at_sgt": "2026-12-23 16:47:42",
-      "writer_posts_28d_count": 46,
-      "writer_posts_per_7d": 11.5,
-      "writer_is_frequent_publisher": true,
-      "writer_publisher_frequency": "Frequent publisher"
-    },
-    {
-      "url": "https://queue.community/?ref=df-post",
-      "title": "[Sponsor] Queue: Your New Contacts App",
-      "writer_id": "john_gruber",
-      "writer_name": "John Gruber",
-      "blog_name": "Daring Fireball",
-      "blog_url": "https://daringfireball.net/",
-      "technology_ecosystem_role_category": "Technology builder, Technology researcher",
-      "published_at": "2026-12-21T23:48:28Z",
       "published_date": "2026-12-21",
       "first_seen_at_sgt": "2026-12-23 16:47:42",
       "writer_posts_28d_count": 46,

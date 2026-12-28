@@ -3,7 +3,7 @@
   <title>Perspectives</title>
   <subtitle>A collection of metadata: perspectives shared by individuals through written works.</subtitle>
   <id>https://gabblinganalyst.github.io/perspectives/</id>
-  <updated>2026-12-27T16:18:32Z</updated>
+  <updated>2026-12-28T04:18:15Z</updated>
   <link href="https://gabblinganalyst.github.io/perspectives/" rel="alternate" type="text/html" />
   <link href="https://gabblinganalyst.github.io/perspectives/feed.xml" rel="self" type="application/atom+xml" />
   <entry>
@@ -87,6 +87,20 @@
     <category term="Technology researcher" />
     <category term="Technology builder" />
     <summary type="text">Satya Nadella (sn scratchpad).</summary>
+  </entry>
+  <entry>
+    <id>https://queue.community/?ref=df-post</id>
+    <title>Queue — John Gruber</title>
+    <link href="https://queue.community/?ref=df-post" rel="alternate" type="text/html" />
+    <updated>2026-12-27T20:13:43Z</updated>
+    <published>2026-12-27T20:13:43Z</published>
+    <author>
+      <name>John Gruber</name>
+      <uri>https://daringfireball.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">John Gruber (Daring Fireball).</summary>
   </entry>
   <entry>
     <id>https://daringfireball.net/2026/12/textism_retooled_and_rejoiced</id>
@@ -441,20 +455,6 @@
     <link href="https://bsky.app/profile/atrupar.com/post/3n576n77fgb2c" rel="alternate" type="text/html" />
     <updated>2026-12-21T19:03:40Z</updated>
     <published>2026-12-21T19:03:40Z</published>
-    <author>
-      <name>John Gruber</name>
-      <uri>https://daringfireball.net/</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology researcher" />
-    <summary type="text">John Gruber (Daring Fireball).</summary>
-  </entry>
-  <entry>
-    <id>https://queue.community/?ref=df-post</id>
-    <title>[Sponsor] Queue: Your New Contacts App — John Gruber</title>
-    <link href="https://queue.community/?ref=df-post" rel="alternate" type="text/html" />
-    <updated>2026-12-21T23:48:28Z</updated>
-    <published>2026-12-21T23:48:28Z</published>
     <author>
       <name>John Gruber</name>
       <uri>https://daringfireball.net/</uri>

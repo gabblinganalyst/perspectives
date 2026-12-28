@@ -3,9 +3,23 @@
   <title>Perspectives</title>
   <subtitle>A collection of metadata: perspectives shared by individuals through written works.</subtitle>
   <id>https://gabblinganalyst.github.io/perspectives/</id>
-  <updated>2026-12-28T04:18:15Z</updated>
+  <updated>2026-12-28T16:18:33Z</updated>
   <link href="https://gabblinganalyst.github.io/perspectives/" rel="alternate" type="text/html" />
   <link href="https://gabblinganalyst.github.io/perspectives/feed.xml" rel="self" type="application/atom+xml" />
+  <entry>
+    <id>https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military</id>
+    <title>World Leaders Tweet on X Regarding the U.S. Attack on Cuba — John Gruber</title>
+    <link href="https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military" rel="alternate" type="text/html" />
+    <updated>2026-12-28T15:42:57Z</updated>
+    <published>2026-12-28T15:42:57Z</published>
+    <author>
+      <name>John Gruber</name>
+      <uri>https://daringfireball.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">John Gruber (Daring Fireball).</summary>
+  </entry>
   <entry>
     <id>https://simonwillison.net/2026/Dec/27/hn-51072289/</id>
     <title>You Can't Force People to Fix Things: An Interview with Colin Percival — Simon Willison</title>
@@ -1134,75 +1148,6 @@
     <link href="https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/" rel="alternate" type="text/html" />
     <updated>2026-12-15T19:50:58Z</updated>
     <published>2026-12-15T19:50:58Z</published>
-    <author>
-      <name>John Gruber</name>
-      <uri>https://daringfireball.net/</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology researcher" />
-    <summary type="text">John Gruber (Daring Fireball).</summary>
-  </entry>
-  <entry>
-    <id>https://devblogs.microsoft.com/oldnewthing/20261214-00/?p=112949/</id>
-    <title>Why didn’t Explorer automatically clean up broken notification icons? — Raymond Chen</title>
-    <link href="https://devblogs.microsoft.com/oldnewthing/20261214-00/?p=112949/" rel="alternate" type="text/html" />
-    <updated>2026-12-14T15:00:00Z</updated>
-    <published>2026-12-14T15:00:00Z</published>
-    <author>
-      <name>Raymond Chen</name>
-      <uri>https://devblogs.microsoft.com/oldnewthing/</uri>
-    </author>
-    <category term="Technology builder" />
-    <summary type="text">Raymond Chen (The Old New Thing).</summary>
-  </entry>
-  <entry>
-    <id>https://tinyhand.app/</id>
-    <title>TinyHand — John Gruber</title>
-    <link href="https://tinyhand.app/" rel="alternate" type="text/html" />
-    <updated>2026-12-14T18:08:34Z</updated>
-    <published>2026-12-14T18:08:34Z</published>
-    <author>
-      <name>John Gruber</name>
-      <uri>https://daringfireball.net/</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology researcher" />
-    <summary type="text">John Gruber (Daring Fireball).</summary>
-  </entry>
-  <entry>
-    <id>https://blog.archive.org/2026/11/12/preserving-30-years-of-salon-journalism/</id>
-    <title>The Internet Archive: ‘Preserving 30 Years of Salon Journalism’ — John Gruber</title>
-    <link href="https://blog.archive.org/2026/11/12/preserving-30-years-of-salon-journalism/" rel="alternate" type="text/html" />
-    <updated>2026-12-14T17:57:53Z</updated>
-    <published>2026-12-14T17:57:53Z</published>
-    <author>
-      <name>John Gruber</name>
-      <uri>https://daringfireball.net/</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology researcher" />
-    <summary type="text">John Gruber (Daring Fireball).</summary>
-  </entry>
-  <entry>
-    <id>https://sixcolors.com/post/2026/12/apple-releases-27-3-updates-with-a-new-health-app-and-more-but-no-siri-recap/</id>
-    <title>Apple’s 27.3 OS Releases Are Out, but They’re Punting to 27.4 (or Later) for Siri Recap and Live Rewind on Apple Watch — John Gruber</title>
-    <link href="https://sixcolors.com/post/2026/12/apple-releases-27-3-updates-with-a-new-health-app-and-more-but-no-siri-recap/" rel="alternate" type="text/html" />
-    <updated>2026-12-14T20:05:45Z</updated>
-    <published>2026-12-14T20:05:45Z</published>
-    <author>
-      <name>John Gruber</name>
-      <uri>https://daringfireball.net/</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology researcher" />
-    <summary type="text">John Gruber (Daring Fireball).</summary>
-  </entry>
-  <entry>
-    <id>https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/</id>
-    <title>Apple Newsroom: ‘Apple Expands Siri AI to Be Even More Helpful With 27.3 Software Updates’ — John Gruber</title>
-    <link href="https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/" rel="alternate" type="text/html" />
-    <updated>2026-12-14T21:22:58Z</updated>
-    <published>2026-12-14T21:22:58Z</published>
     <author>
       <name>John Gruber</name>
       <uri>https://daringfireball.net/</uri>

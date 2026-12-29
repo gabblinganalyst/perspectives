@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "run_id": "run_20261228T161732Z_6bc377f9",
-  "generated_at_utc": "2026-12-28 16:17:32 UTC",
-  "generated_at_sgt": "2026-12-29 00:17:32",
+  "run_id": "run_20261229T041736Z_bd0bb1fa",
+  "generated_at_utc": "2026-12-29 04:17:36 UTC",
+  "generated_at_sgt": "2026-12-29 12:17:36",
   "total_writers": 65,
   "tracked_writers_count": 56,
   "untracked_zero_posts_count": 9,
@@ -616,8 +616,8 @@
         "Technology researcher"
       ],
       "has_blog_posts": true,
-      "posts_28d_count": 47,
-      "posts_per_7d": 11.75,
+      "posts_28d_count": 50,
+      "posts_per_7d": 12.5,
       "is_frequent_publisher": true,
       "publisher_frequency": "Frequent publisher"
     },

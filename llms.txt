@@ -1,8 +1,8 @@
 # Perspectives
 
-> A collection of metadata: perspectives shared by individuals through written works.
+> A collection of metadata for insightful perspectives from people with a focus on technology.
 
-Last updated: 2026-12-29 12:17:36 SGT
+Last updated: 2026-12-29 15:48:20 SGT
 Writers in scope: 56
 Writers not yet tracked (0 blog posts): 9
 Indexed works: 86

@@ -1,6 +1,6 @@
 # Perspectives
 
-![Last updated 2026-12-29 12:17:36 SGT](badges/last-updated-2026-12-29.svg)
+![Last updated 2026-12-29 15:48:20 SGT](badges/last-updated-2026-12-29.svg)
 
 ## Disclaimer
 
@@ -8,7 +8,7 @@ This repository presents a collection of metadata of perspectives by individuals
 
 ## Perspectives Metadata
 
-A collection of metadata: perspectives shared by individuals through written works.
+A collection of metadata for insightful perspectives from people with a focus on technology.
 
 The written works of [56](https://gabblinganalyst.github.io/perspectives/writers.html) individuals are within scope.
 

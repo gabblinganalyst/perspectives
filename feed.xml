@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Perspectives</title>
-  <subtitle>A collection of metadata: perspectives shared by individuals through written works.</subtitle>
+  <subtitle>A collection of metadata for insightful perspectives from people with a focus on technology.</subtitle>
   <id>https://gabblinganalyst.github.io/perspectives/</id>
-  <updated>2026-12-29T04:18:32Z</updated>
+  <updated>2026-12-29T07:48:20Z</updated>
   <link href="https://gabblinganalyst.github.io/perspectives/" rel="alternate" type="text/html" />
   <link href="https://gabblinganalyst.github.io/perspectives/feed.xml" rel="self" type="application/atom+xml" />
   <entry>

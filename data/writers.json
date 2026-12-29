@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "run_id": "run_20261229T041736Z_bd0bb1fa",
-  "generated_at_utc": "2026-12-29 04:17:36 UTC",
-  "generated_at_sgt": "2026-12-29 12:17:36",
+  "run_id": "run_20261229T074820Z_527521f0",
+  "generated_at_utc": "2026-12-29 07:48:20 UTC",
+  "generated_at_sgt": "2026-12-29 15:48:20",
   "total_writers": 65,
   "tracked_writers_count": 56,
   "untracked_zero_posts_count": 9,

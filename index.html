@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8"/>
   <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-  <meta content="A collection of metadata: perspectives shared by individuals through written works." name="description"/>
+  <meta content="A collection of metadata for insightful perspectives from people with a focus on technology." name="description"/>
   <meta property="og:title" content="Perspectives"/>
-  <meta property="og:description" content="A collection of metadata: perspectives shared by individuals through written works."/>
+  <meta property="og:description" content="A collection of metadata for insightful perspectives from people with a focus on technology."/>
   <meta property="og:url" content="https://gabblinganalyst.github.io/perspectives/"/>
   <meta property="og:type" content="website"/>
   <link rel="canonical" href="https://gabblinganalyst.github.io/perspectives/"/>
@@ -235,6 +235,22 @@
   align-items: center;
   width: 100%;
   min-height: 36px;
+  list-style: none;
+}
+.footnote-details summary::-webkit-details-marker,
+.writers-details summary::-webkit-details-marker {
+  display: none;
+}
+.footnote-details summary::before {
+  content: "\25B8";
+  display: inline-block;
+  flex-shrink: 0;
+  margin-right: 0.4rem;
+  font-size: 0.85em;
+  color: #555;
+}
+.footnote-details[open] > summary::before {
+  content: "\25BE";
 }
 .footnote-details[open] summary { margin-bottom: 0.4rem; }
 .footnote-details ol {
@@ -311,17 +327,38 @@
   font-size: 0.74rem;
   color: #666;
 }
-.writers-section-heading {
-  font-size: 0.98rem;
-  font-weight: 500;
-  color: #333;
-  margin: 0 0 0.75rem;
-  line-height: 1.45;
+.writers-block { margin-top: 0.75rem; }
+.writers-secondary-block { margin-top: 0.35rem; }
+.writers-details summary {
+  list-style: none;
 }
-#untracked-writers {
-  margin-top: 2rem;
-  padding-top: 1.35rem;
-  border-top: 1px solid var(--hairline);
+.writers-summary {
+  cursor: pointer;
+  display: flex;
+  align-items: baseline;
+  gap: 0.45rem;
+  font-size: 0.98rem;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #333;
+  min-height: 36px;
+  padding: 0.25rem 0;
+}
+.writers-summary::before {
+  content: "\25B8";
+  display: inline-block;
+  flex-shrink: 0;
+  font-size: 0.85em;
+  color: #555;
+}
+.writers-details[open] > .writers-summary::before {
+  content: "\25BE";
+}
+.writers-details[open] > .writers-summary {
+  margin-bottom: 0.55rem;
+}
+.writers-details[open] > .writers-summary .writers-collapsed-count {
+  display: none;
 }
 .back-link {
   display: inline-block;
@@ -352,8 +389,8 @@
     <article class="card">
       <header id="page-header">
         <h1>Perspectives</h1>
-        <div class="metric-label publication-date">Last updated: 2026-12-29 12:17:36 SGT</div>
-        <p class="intro-copy">A collection of metadata: perspectives shared by individuals through written works.</p>
+        <div class="metric-label publication-date" data-utc="2026-12-29 07:48:20 UTC">2026-12-29 15:48:20 SGT</div>
+        <p class="intro-copy">A collection of metadata for insightful perspectives from people with a focus on technology.</p>
       </header>
 
       <section class="section-block" id="recent-works">
@@ -1801,5 +1838,63 @@
   }
 })();
 </script>
+  <script>
+(function () {
+  var els = document.querySelectorAll('.publication-date[data-utc]');
+  if (!els.length) return;
+  function fmtLocal(utcStr) {
+    var m = String(utcStr || '').trim().match(
+      /^(\d{4})-(\d{2})-(\d{2})[ T](\d{2}):(\d{2}):(\d{2})(?:\s*UTC|Z)?$/i
+    );
+    var dt = m
+      ? new Date(Date.UTC(+m[1], +m[2] - 1, +m[3], +m[4], +m[5], +m[6]))
+      : new Date(utcStr);
+    if (isNaN(dt.getTime())) return utcStr;
+    try {
+      var parts = new Intl.DateTimeFormat(undefined, {
+        year: 'numeric',
+        month: '2-digit',
+        day: '2-digit',
+        hour: '2-digit',
+        minute: '2-digit',
+        second: '2-digit',
+        hour12: false,
+        timeZoneName: 'short'
+      }).formatToParts(dt);
+      var get = function (t) {
+        for (var i = 0; i < parts.length; i++) {
+          if (parts[i].type === t) return parts[i].value;
+        }
+        return '';
+      };
+      var hr = get('hour');
+      if (hr === '24') hr = '00';
+      var tz = get('timeZoneName');
+      var res =
+        get('year') + '-' + get('month') + '-' + get('day') + ' ' +
+        hr + ':' + get('minute') + ':' + get('second') +
+        (tz ? ' ' + tz : '');
+      if (get('year')) return res;
+    } catch (_e) {}
+    return dt.toLocaleString();
+  }
+  for (var i = 0; i < els.length; i++) {
+    var u = els[i].getAttribute('data-utc');
+    if (u) els[i].textContent = fmtLocal(u);
+  }
+})();
+</script>
+  <!-- Cloudflare Web Analytics -->
+  <script>
+  (function () {
+    var h = window.location.hostname;
+    if (window.location.protocol !== 'https:' || h === 'localhost' || h === '127.0.0.1') return;
+    var s = document.createElement('script');
+    s.defer = true;
+    s.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+    s.setAttribute('data-cf-beacon', "{\"token\": \"84503d9a08da49709b5d6f538bad0527\"}");
+    document.head.appendChild(s);
+  })();
+  </script>
 </body>
 </html>

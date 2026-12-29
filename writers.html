@@ -234,6 +234,22 @@
   align-items: center;
   width: 100%;
   min-height: 36px;
+  list-style: none;
+}
+.footnote-details summary::-webkit-details-marker,
+.writers-details summary::-webkit-details-marker {
+  display: none;
+}
+.footnote-details summary::before {
+  content: "\25B8";
+  display: inline-block;
+  flex-shrink: 0;
+  margin-right: 0.4rem;
+  font-size: 0.85em;
+  color: #555;
+}
+.footnote-details[open] > summary::before {
+  content: "\25BE";
 }
 .footnote-details[open] summary { margin-bottom: 0.4rem; }
 .footnote-details ol {
@@ -310,17 +326,38 @@
   font-size: 0.74rem;
   color: #666;
 }
-.writers-section-heading {
-  font-size: 0.98rem;
-  font-weight: 500;
-  color: #333;
-  margin: 0 0 0.75rem;
-  line-height: 1.45;
+.writers-block { margin-top: 0.75rem; }
+.writers-secondary-block { margin-top: 0.35rem; }
+.writers-details summary {
+  list-style: none;
 }
-#untracked-writers {
-  margin-top: 2rem;
-  padding-top: 1.35rem;
-  border-top: 1px solid var(--hairline);
+.writers-summary {
+  cursor: pointer;
+  display: flex;
+  align-items: baseline;
+  gap: 0.45rem;
+  font-size: 0.98rem;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #333;
+  min-height: 36px;
+  padding: 0.25rem 0;
+}
+.writers-summary::before {
+  content: "\25B8";
+  display: inline-block;
+  flex-shrink: 0;
+  font-size: 0.85em;
+  color: #555;
+}
+.writers-details[open] > .writers-summary::before {
+  content: "\25BE";
+}
+.writers-details[open] > .writers-summary {
+  margin-bottom: 0.55rem;
+}
+.writers-details[open] > .writers-summary .writers-collapsed-count {
+  display: none;
 }
 .back-link {
   display: inline-block;
@@ -352,100 +389,166 @@
       <header id="page-header">
         <a class="back-link" href="./index.html">&larr; Back to Perspectives</a>
         <h1>Writers</h1>
-        <div class="metric-label publication-date">Last updated: 2026-12-29 12:17:36 SGT</div>
-        <p class="intro-copy">Complete index of writers tracked in Perspectives.</p>
+        <div class="metric-label publication-date" data-utc="2026-12-29 07:48:20 UTC">2026-12-29 15:48:20 SGT</div>
       </header>
 
-      <section class="section-block" id="all-writers">
-        <div class="writers-table-wrap">
-          <table class="writers-table">
-            <thead>
-              <tr><th>#</th><th>Writer</th><th>Blog Name</th></tr>
-            </thead>
-            <tbody>
-              <tr><td>1</td><td>Addy Osmani</td><td><a href="https://addyosmani.com/blog/">Addy Osmani&#x27;s Blog</a></td></tr>
-              <tr><td>2</td><td>Ado Kukic</td><td><a href="https://adocomplete.com/#writings">ado complete</a></td></tr>
-              <tr><td>3</td><td>Alex Kladov (matklad)</td><td><a href="https://matklad.github.io/">matklad</a></td></tr>
-              <tr><td>4</td><td>Alex Stamos</td><td><a href="https://alexstamos.substack.com/">Alex on Security</a></td></tr>
-              <tr><td>5</td><td>Alexandr Wang</td><td><a href="https://alexw.substack.com/">Rational in the Fullness of Time</a></td></tr>
-              <tr><td>6</td><td>Andrew Bosworth</td><td><a href="https://boz.com/">boz.</a></td></tr>
-              <tr><td>7</td><td>Anthony Morris</td><td><a href="https://anthonymorris.dev/words">Anthony Morris — Words</a></td></tr>
-              <tr><td>8</td><td>Armin Ronacher</td><td><a href="https://lucumr.pocoo.org/">Armin Ronacher&#x27;s Thoughts and Writings</a></td></tr>
-              <tr><td>9</td><td>Benedict Chan</td><td><a href="https://benedictchannn.com/blog">Benedict Chan</a></td></tr>
-              <tr><td>10</td><td>Boris Cherny</td><td><a href="https://borischerny.com/">Boris Cherny&#x27;s Blog</a></td></tr>
-              <tr><td>11</td><td>Carl Kolon</td><td><a href="https://carlkolon.com/blog/">Carl Kolon&#x27;s Blog</a></td></tr>
-              <tr><td>12</td><td>Dan Abramov</td><td><a href="https://overreacted.io/">overreacted</a></td></tr>
-              <tr><td>13</td><td>Daniel Gross</td><td><a href="https://danielgross.substack.com/">Daniel&#x27;s Corner</a></td></tr>
-              <tr><td>14</td><td>Edward Z. Yang</td><td><a href="https://blog.ezyang.com/">ezyang&#x27;s blog</a></td></tr>
-              <tr><td>15</td><td>Elad Gil</td><td><a href="https://blog.eladgil.com/">Elad Blog</a></td></tr>
-              <tr><td>16</td><td>Eli Bendersky</td><td><a href="https://eli.thegreenplace.net/">Eli Bendersky&#x27;s website</a></td></tr>
-              <tr><td>17</td><td>Eric Migicovsky</td><td><a href="https://ericmigi.com/">Eric Migicovsky&#x27;s Blog</a></td></tr>
-              <tr><td>18</td><td>Eugene Yan</td><td><a href="https://eugeneyan.com/writing">eugeneyan</a></td></tr>
-              <tr><td>19</td><td>Evan Hahn</td><td><a href="https://evanhahn.com/">Evan Hahn (dot com)</a></td></tr>
-              <tr><td>20</td><td>Felix Rieseberg</td><td><a href="https://felixrieseberg.com/#posts">Felix Rieseberg</a></td></tr>
-              <tr><td>21</td><td>fofr</td><td><a href="https://fofr.ai/">fofr.ai</a></td></tr>
-              <tr><td>22</td><td>Fuzhao Xue</td><td><a href="https://xuefuzhao.notion.site/Fuzhao-Xue-s-Blog-Space-01103bd34d2f465ba90198d8ecd08cf0">Fuzhao Xue&#x27;s Blog Space</a></td></tr>
-              <tr><td>23</td><td>Ian Goh</td><td><a href="https://www.iangoh.com/blog/">Ian Goh&#x27;s Blog</a></td></tr>
-              <tr><td>24</td><td>Ian Hsiao</td><td><a href="https://blog.ianhsiao.me/">Ian Hsiao&#x27;s Blog</a></td></tr>
-              <tr><td>25</td><td>Ivan Leo</td><td><a href="https://ivanleo.com/blog">Ivan Leo&#x27;s Blog</a></td></tr>
-              <tr><td>26</td><td>Jason Wei</td><td><a href="https://www.jasonwei.net/blog">Blog — Jason Wei</a></td></tr>
-              <tr><td>27</td><td>John Gruber</td><td><a href="https://daringfireball.net/">Daring Fireball</a></td></tr>
-              <tr><td>28</td><td>Joshua Saxe</td><td><a href="https://joshuasaxe181906.substack.com/">Joshua Saxe</a></td></tr>
-              <tr><td>29</td><td>Kingston Kuan</td><td><a href="https://kingstonkuan.com/blog">Kingston Kuan</a></td></tr>
-              <tr><td>30</td><td>Lauren Tan</td><td><a href="https://www.no.lol/">no.lol</a></td></tr>
-              <tr><td>31</td><td>Lucas Beyer</td><td><a href="https://lucasb.eyer.be/#articles">Lucas Beyer&#x27;s home</a></td></tr>
-              <tr><td>32</td><td>Marc Andreessen</td><td><a href="https://pmarca.substack.com/">Marc Andreessen Substack</a></td></tr>
-              <tr><td>33</td><td>Matt Cutts</td><td><a href="https://www.mattcutts.com/blog/">Matt Cutts: Gadgets, Google, and SEO</a></td></tr>
-              <tr><td>34</td><td>Matt Godbolt</td><td><a href="https://xania.org/">Matt Godbolt&#x27;s blog (xania.org)</a></td></tr>
-              <tr><td>35</td><td>Michal Zalewski (lcamtuf)</td><td><a href="https://lcamtuf.substack.com/">lcamtuf&#x27;s thing</a></td></tr>
-              <tr><td>36</td><td>Mitchell Hashimoto</td><td><a href="https://mitchellh.com/">Mitchell Hashimoto</a></td></tr>
-              <tr><td>37</td><td>Olivia Tanuwidjaja</td><td><a href="https://tanuwidjajaolivia.medium.com/">Olivia Tanuwidjaja on Medium</a></td></tr>
-              <tr><td>38</td><td>Palmer Luckey</td><td><a href="https://palmerluckey.com/">The Blog of Palmer Luckey</a></td></tr>
-              <tr><td>39</td><td>Patrick Collison</td><td><a href="https://patrickcollison.com/dispatches">Patrick Collison</a></td></tr>
-              <tr><td>40</td><td>Paul Graham</td><td><a href="https://paulgraham.com/">Paul Graham&#x27;s Essays</a></td></tr>
-              <tr><td>41</td><td>Pauline Bakhtiari (Pawlean)</td><td><a href="https://www.pawlean.com/">The Internet of Pauline Bakhtiari</a></td></tr>
-              <tr><td>42</td><td>Phil Schmid</td><td><a href="https://www.philschmid.de/">Philschmid</a></td></tr>
-              <tr><td>43</td><td>Raymond Chen</td><td><a href="https://devblogs.microsoft.com/oldnewthing/">The Old New Thing</a></td></tr>
-              <tr><td>44</td><td>Rob Leathern</td><td><a href="https://robleathern.substack.com/">Rob&#x27;s Notes</a></td></tr>
-              <tr><td>45</td><td>Salvatore Sanfilippo (antirez)</td><td><a href="https://antirez.com/">antirez</a></td></tr>
-              <tr><td>46</td><td>Satya Nadella</td><td><a href="https://snscratchpad.com/">sn scratchpad</a></td></tr>
-              <tr><td>47</td><td>Sean Goedecke</td><td><a href="https://www.seangoedecke.com/">Sean Goedecke</a></td></tr>
-              <tr><td>48</td><td>Shengzhe</td><td><a href="https://shengzhe.ai/posts/">Shengzhe</a></td></tr>
-              <tr><td>49</td><td>Shreya Shankar</td><td><a href="https://www.sh-reya.com/blog">Shreya Shankar&#x27;s Blog</a></td></tr>
-              <tr><td>50</td><td>Simon Willison</td><td><a href="https://simonwillison.net/">Simon Willison&#x27;s Weblog</a></td></tr>
-              <tr><td>51</td><td>Soumith Chintala</td><td><a href="https://soumith.ch/blog">Soumith Chintala</a></td></tr>
-              <tr><td>52</td><td>Sunnie Kapar</td><td><a href="https://sunniekapar.com/">Sunnie Kapar</a></td></tr>
-              <tr><td>53</td><td>Sylvia Look</td><td><a href="https://sylvialook.medium.com/">Sylvia Look on Medium</a></td></tr>
-              <tr><td>54</td><td>Thor Schaeff</td><td><a href="https://thorweb.dev/blog/introduction">Thor&#x27;s Blog</a></td></tr>
-              <tr><td>55</td><td>Xe Iaso</td><td><a href="https://xeiaso.net/">Xe Iaso</a></td></tr>
-              <tr><td>56</td><td>Yi Tay</td><td><a href="https://www.yitay.net/blog">Explore AI Research - Yi Tay</a></td></tr>
-            </tbody>
-          </table>
-        </div>
+      <section class="writers-block" id="all-writers">
+        <details class="writers-details">
+          <summary class="writers-summary">
+            <span>Complete index of writers tracked in Perspectives.<span class="writers-collapsed-count"> (56)</span></span>
+          </summary>
+          <div class="writers-table-wrap">
+            <table class="writers-table">
+              <thead>
+                <tr><th>#</th><th>Writer</th><th>Blog Name</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>1</td><td>Addy Osmani</td><td><a href="https://addyosmani.com/blog/">Addy Osmani&#x27;s Blog</a></td></tr>
+                <tr><td>2</td><td>Ado Kukic</td><td><a href="https://adocomplete.com/#writings">ado complete</a></td></tr>
+                <tr><td>3</td><td>Alex Kladov (matklad)</td><td><a href="https://matklad.github.io/">matklad</a></td></tr>
+                <tr><td>4</td><td>Alex Stamos</td><td><a href="https://alexstamos.substack.com/">Alex on Security</a></td></tr>
+                <tr><td>5</td><td>Alexandr Wang</td><td><a href="https://alexw.substack.com/">Rational in the Fullness of Time</a></td></tr>
+                <tr><td>6</td><td>Andrew Bosworth</td><td><a href="https://boz.com/">boz.</a></td></tr>
+                <tr><td>7</td><td>Anthony Morris</td><td><a href="https://anthonymorris.dev/words">Anthony Morris — Words</a></td></tr>
+                <tr><td>8</td><td>Armin Ronacher</td><td><a href="https://lucumr.pocoo.org/">Armin Ronacher&#x27;s Thoughts and Writings</a></td></tr>
+                <tr><td>9</td><td>Benedict Chan</td><td><a href="https://benedictchannn.com/blog">Benedict Chan</a></td></tr>
+                <tr><td>10</td><td>Boris Cherny</td><td><a href="https://borischerny.com/">Boris Cherny&#x27;s Blog</a></td></tr>
+                <tr><td>11</td><td>Carl Kolon</td><td><a href="https://carlkolon.com/blog/">Carl Kolon&#x27;s Blog</a></td></tr>
+                <tr><td>12</td><td>Dan Abramov</td><td><a href="https://overreacted.io/">overreacted</a></td></tr>
+                <tr><td>13</td><td>Daniel Gross</td><td><a href="https://danielgross.substack.com/">Daniel&#x27;s Corner</a></td></tr>
+                <tr><td>14</td><td>Edward Z. Yang</td><td><a href="https://blog.ezyang.com/">ezyang&#x27;s blog</a></td></tr>
+                <tr><td>15</td><td>Elad Gil</td><td><a href="https://blog.eladgil.com/">Elad Blog</a></td></tr>
+                <tr><td>16</td><td>Eli Bendersky</td><td><a href="https://eli.thegreenplace.net/">Eli Bendersky&#x27;s website</a></td></tr>
+                <tr><td>17</td><td>Eric Migicovsky</td><td><a href="https://ericmigi.com/">Eric Migicovsky&#x27;s Blog</a></td></tr>
+                <tr><td>18</td><td>Eugene Yan</td><td><a href="https://eugeneyan.com/writing">eugeneyan</a></td></tr>
+                <tr><td>19</td><td>Evan Hahn</td><td><a href="https://evanhahn.com/">Evan Hahn (dot com)</a></td></tr>
+                <tr><td>20</td><td>Felix Rieseberg</td><td><a href="https://felixrieseberg.com/#posts">Felix Rieseberg</a></td></tr>
+                <tr><td>21</td><td>fofr</td><td><a href="https://fofr.ai/">fofr.ai</a></td></tr>
+                <tr><td>22</td><td>Fuzhao Xue</td><td><a href="https://xuefuzhao.notion.site/Fuzhao-Xue-s-Blog-Space-01103bd34d2f465ba90198d8ecd08cf0">Fuzhao Xue&#x27;s Blog Space</a></td></tr>
+                <tr><td>23</td><td>Ian Goh</td><td><a href="https://www.iangoh.com/blog/">Ian Goh&#x27;s Blog</a></td></tr>
+                <tr><td>24</td><td>Ian Hsiao</td><td><a href="https://blog.ianhsiao.me/">Ian Hsiao&#x27;s Blog</a></td></tr>
+                <tr><td>25</td><td>Ivan Leo</td><td><a href="https://ivanleo.com/blog">Ivan Leo&#x27;s Blog</a></td></tr>
+                <tr><td>26</td><td>Jason Wei</td><td><a href="https://www.jasonwei.net/blog">Blog — Jason Wei</a></td></tr>
+                <tr><td>27</td><td>John Gruber</td><td><a href="https://daringfireball.net/">Daring Fireball</a></td></tr>
+                <tr><td>28</td><td>Joshua Saxe</td><td><a href="https://joshuasaxe181906.substack.com/">Joshua Saxe</a></td></tr>
+                <tr><td>29</td><td>Kingston Kuan</td><td><a href="https://kingstonkuan.com/blog">Kingston Kuan</a></td></tr>
+                <tr><td>30</td><td>Lauren Tan</td><td><a href="https://www.no.lol/">no.lol</a></td></tr>
+                <tr><td>31</td><td>Lucas Beyer</td><td><a href="https://lucasb.eyer.be/#articles">Lucas Beyer&#x27;s home</a></td></tr>
+                <tr><td>32</td><td>Marc Andreessen</td><td><a href="https://pmarca.substack.com/">Marc Andreessen Substack</a></td></tr>
+                <tr><td>33</td><td>Matt Cutts</td><td><a href="https://www.mattcutts.com/blog/">Matt Cutts: Gadgets, Google, and SEO</a></td></tr>
+                <tr><td>34</td><td>Matt Godbolt</td><td><a href="https://xania.org/">Matt Godbolt&#x27;s blog (xania.org)</a></td></tr>
+                <tr><td>35</td><td>Michal Zalewski (lcamtuf)</td><td><a href="https://lcamtuf.substack.com/">lcamtuf&#x27;s thing</a></td></tr>
+                <tr><td>36</td><td>Mitchell Hashimoto</td><td><a href="https://mitchellh.com/">Mitchell Hashimoto</a></td></tr>
+                <tr><td>37</td><td>Olivia Tanuwidjaja</td><td><a href="https://tanuwidjajaolivia.medium.com/">Olivia Tanuwidjaja on Medium</a></td></tr>
+                <tr><td>38</td><td>Palmer Luckey</td><td><a href="https://palmerluckey.com/">The Blog of Palmer Luckey</a></td></tr>
+                <tr><td>39</td><td>Patrick Collison</td><td><a href="https://patrickcollison.com/dispatches">Patrick Collison</a></td></tr>
+                <tr><td>40</td><td>Paul Graham</td><td><a href="https://paulgraham.com/">Paul Graham&#x27;s Essays</a></td></tr>
+                <tr><td>41</td><td>Pauline Bakhtiari (Pawlean)</td><td><a href="https://www.pawlean.com/">The Internet of Pauline Bakhtiari</a></td></tr>
+                <tr><td>42</td><td>Phil Schmid</td><td><a href="https://www.philschmid.de/">Philschmid</a></td></tr>
+                <tr><td>43</td><td>Raymond Chen</td><td><a href="https://devblogs.microsoft.com/oldnewthing/">The Old New Thing</a></td></tr>
+                <tr><td>44</td><td>Rob Leathern</td><td><a href="https://robleathern.substack.com/">Rob&#x27;s Notes</a></td></tr>
+                <tr><td>45</td><td>Salvatore Sanfilippo (antirez)</td><td><a href="https://antirez.com/">antirez</a></td></tr>
+                <tr><td>46</td><td>Satya Nadella</td><td><a href="https://snscratchpad.com/">sn scratchpad</a></td></tr>
+                <tr><td>47</td><td>Sean Goedecke</td><td><a href="https://www.seangoedecke.com/">Sean Goedecke</a></td></tr>
+                <tr><td>48</td><td>Shengzhe</td><td><a href="https://shengzhe.ai/posts/">Shengzhe</a></td></tr>
+                <tr><td>49</td><td>Shreya Shankar</td><td><a href="https://www.sh-reya.com/blog">Shreya Shankar&#x27;s Blog</a></td></tr>
+                <tr><td>50</td><td>Simon Willison</td><td><a href="https://simonwillison.net/">Simon Willison&#x27;s Weblog</a></td></tr>
+                <tr><td>51</td><td>Soumith Chintala</td><td><a href="https://soumith.ch/blog">Soumith Chintala</a></td></tr>
+                <tr><td>52</td><td>Sunnie Kapar</td><td><a href="https://sunniekapar.com/">Sunnie Kapar</a></td></tr>
+                <tr><td>53</td><td>Sylvia Look</td><td><a href="https://sylvialook.medium.com/">Sylvia Look on Medium</a></td></tr>
+                <tr><td>54</td><td>Thor Schaeff</td><td><a href="https://thorweb.dev/blog/introduction">Thor&#x27;s Blog</a></td></tr>
+                <tr><td>55</td><td>Xe Iaso</td><td><a href="https://xeiaso.net/">Xe Iaso</a></td></tr>
+                <tr><td>56</td><td>Yi Tay</td><td><a href="https://www.yitay.net/blog">Explore AI Research - Yi Tay</a></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </details>
       </section>
 
-      <section class="section-block" id="untracked-writers">
-        <h2 class="writers-section-heading">Complete index of writers not yet tracked in Perspectives due to 0 blog posts on the writer&#x27;s website.</h2>
-        <div class="writers-table-wrap">
-          <table class="writers-table">
-            <thead>
-              <tr><th>#</th><th>Writer</th><th>Website</th></tr>
-            </thead>
-            <tbody>
-              <tr><td>1</td><td>Anne Ouyang</td><td><a href="https://anneouyang.com/">Anne Ouyang</a></td></tr>
-              <tr><td>2</td><td>Azalia Mirhoseini</td><td><a href="https://www.azaliamirhoseini.com/">Azalia Mirhoseini</a></td></tr>
-              <tr><td>3</td><td>Jon Saad-Falcon</td><td><a href="https://jonsaadfalcon.com/">Jon Saad-Falcon</a></td></tr>
-              <tr><td>4</td><td>Jordan Juravsky</td><td><a href="https://www.jordanjuravsky.com/">Jordan Juravsky</a></td></tr>
-              <tr><td>5</td><td>Mark Chen</td><td><a href="https://mychern.github.io/#about">Mark Chen</a></td></tr>
-              <tr><td>6</td><td>Miria Feng</td><td><a href="https://miria00.github.io/miria/">Miria Feng</a></td></tr>
-              <tr><td>7</td><td>Seil Kang</td><td><a href="https://seilk.github.io/">Seil Kang | Yonsei University</a></td></tr>
-              <tr><td>8</td><td>Shayan Talaei</td><td><a href="https://shayantalaei.com/">Shayan Talaei</a></td></tr>
-              <tr><td>9</td><td>Tarun Suresh</td><td><a href="https://tarsur909.github.io/">Tarun Suresh</a></td></tr>
-            </tbody>
-          </table>
-        </div>
+      <section class="writers-secondary-block" id="untracked-writers">
+        <details class="writers-details">
+          <summary class="writers-summary">
+            <span>Writers not yet tracked due to 0 blog posts on their website.<span class="writers-collapsed-count"> (9)</span></span>
+          </summary>
+          <div class="writers-table-wrap">
+            <table class="writers-table">
+              <thead>
+                <tr><th>#</th><th>Writer</th><th>Website</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>1</td><td>Anne Ouyang</td><td><a href="https://anneouyang.com/">Anne Ouyang</a></td></tr>
+                <tr><td>2</td><td>Azalia Mirhoseini</td><td><a href="https://www.azaliamirhoseini.com/">Azalia Mirhoseini</a></td></tr>
+                <tr><td>3</td><td>Jon Saad-Falcon</td><td><a href="https://jonsaadfalcon.com/">Jon Saad-Falcon</a></td></tr>
+                <tr><td>4</td><td>Jordan Juravsky</td><td><a href="https://www.jordanjuravsky.com/">Jordan Juravsky</a></td></tr>
+                <tr><td>5</td><td>Mark Chen</td><td><a href="https://mychern.github.io/#about">Mark Chen</a></td></tr>
+                <tr><td>6</td><td>Miria Feng</td><td><a href="https://miria00.github.io/miria/">Miria Feng</a></td></tr>
+                <tr><td>7</td><td>Seil Kang</td><td><a href="https://seilk.github.io/">Seil Kang | Yonsei University</a></td></tr>
+                <tr><td>8</td><td>Shayan Talaei</td><td><a href="https://shayantalaei.com/">Shayan Talaei</a></td></tr>
+                <tr><td>9</td><td>Tarun Suresh</td><td><a href="https://tarsur909.github.io/">Tarun Suresh</a></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </details>
       </section>
     </article>
   </main>
+  <script>
+(function () {
+  var els = document.querySelectorAll('.publication-date[data-utc]');
+  if (!els.length) return;
+  function fmtLocal(utcStr) {
+    var m = String(utcStr || '').trim().match(
+      /^(\d{4})-(\d{2})-(\d{2})[ T](\d{2}):(\d{2}):(\d{2})(?:\s*UTC|Z)?$/i
+    );
+    var dt = m
+      ? new Date(Date.UTC(+m[1], +m[2] - 1, +m[3], +m[4], +m[5], +m[6]))
+      : new Date(utcStr);
+    if (isNaN(dt.getTime())) return utcStr;
+    try {
+      var parts = new Intl.DateTimeFormat(undefined, {
+        year: 'numeric',
+        month: '2-digit',
+        day: '2-digit',
+        hour: '2-digit',
+        minute: '2-digit',
+        second: '2-digit',
+        hour12: false,
+        timeZoneName: 'short'
+      }).formatToParts(dt);
+      var get = function (t) {
+        for (var i = 0; i < parts.length; i++) {
+          if (parts[i].type === t) return parts[i].value;
+        }
+        return '';
+      };
+      var hr = get('hour');
+      if (hr === '24') hr = '00';
+      var tz = get('timeZoneName');
+      var res =
+        get('year') + '-' + get('month') + '-' + get('day') + ' ' +
+        hr + ':' + get('minute') + ':' + get('second') +
+        (tz ? ' ' + tz : '');
+      if (get('year')) return res;
+    } catch (_e) {}
+    return dt.toLocaleString();
+  }
+  for (var i = 0; i < els.length; i++) {
+    var u = els[i].getAttribute('data-utc');
+    if (u) els[i].textContent = fmtLocal(u);
+  }
+})();
+</script>
+  <!-- Cloudflare Web Analytics -->
+  <script>
+  (function () {
+    var h = window.location.hostname;
+    if (window.location.protocol !== 'https:' || h === 'localhost' || h === '127.0.0.1') return;
+    var s = document.createElement('script');
+    s.defer = true;
+    s.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+    s.setAttribute('data-cf-beacon', "{\"token\": \"84503d9a08da49709b5d6f538bad0527\"}");
+    document.head.appendChild(s);
+  })();
+  </script>
 </body>
 </html>

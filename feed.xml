@@ -3,9 +3,23 @@
   <title>Perspectives</title>
   <subtitle>A collection of metadata for insightful perspectives from people with a focus on technology.</subtitle>
   <id>https://gabblinganalyst.github.io/perspectives/</id>
-  <updated>2026-12-29T07:48:20Z</updated>
+  <updated>2026-12-29T16:18:06Z</updated>
   <link href="https://gabblinganalyst.github.io/perspectives/" rel="alternate" type="text/html" />
   <link href="https://gabblinganalyst.github.io/perspectives/feed.xml" rel="self" type="application/atom+xml" />
+  <entry>
+    <id>https://blog.redwoodresearch.org/p/my-personal-takes-on-metrs-alignment</id>
+    <title>How Anthropic Runs — John Gruber</title>
+    <link href="https://blog.redwoodresearch.org/p/my-personal-takes-on-metrs-alignment" rel="alternate" type="text/html" />
+    <updated>2026-12-29T15:15:09Z</updated>
+    <published>2026-12-29T15:15:09Z</published>
+    <author>
+      <name>John Gruber</name>
+      <uri>https://daringfireball.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">John Gruber (Daring Fireball).</summary>
+  </entry>
   <entry>
     <id>https://new.life.com/stories-details/larry-david-golf</id>
     <title>In the Bunker With Larry David — John Gruber</title>
@@ -1121,75 +1135,6 @@
     <link href="https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on?view_token=eyJhbGciOiJIUzI1NiJ9.eyJpZCI6IjFFNUVwNmh0TnIiLCJwIjoiL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTY5MTkvY2hhdGdwdC1za3lkaXZlLXZvaWNlLWNvbnRyb2wtaGFuZHMtb24iLCJleHAiOjE3OTgwODQxMjgsImlhdCI6MTc5NzY1MjEyOH0.rsKovBBW-zo1zE7hBT9GXtgfi-1-bs-zPAsuRB_E-go" rel="alternate" type="text/html" />
     <updated>2026-12-16T23:46:41Z</updated>
     <published>2026-12-16T23:46:41Z</published>
-    <author>
-      <name>John Gruber</name>
-      <uri>https://daringfireball.net/</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology researcher" />
-    <summary type="text">John Gruber (Daring Fireball).</summary>
-  </entry>
-  <entry>
-    <id>https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/</id>
-    <title>Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) — Simon Willison</title>
-    <link href="https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/" rel="alternate" type="text/html" />
-    <updated>2026-12-15T23:54:07Z</updated>
-    <published>2026-12-15T23:54:07Z</published>
-    <author>
-      <name>Simon Willison</name>
-      <uri>https://simonwillison.net/</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology researcher" />
-    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
-  </entry>
-  <entry>
-    <id>https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/</id>
-    <title>The case of the bug that caused network cards to catch fire, literally — Raymond Chen</title>
-    <link href="https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/" rel="alternate" type="text/html" />
-    <updated>2026-12-15T15:00:00Z</updated>
-    <published>2026-12-15T15:00:00Z</published>
-    <author>
-      <name>Raymond Chen</name>
-      <uri>https://devblogs.microsoft.com/oldnewthing/</uri>
-    </author>
-    <category term="Technology builder" />
-    <summary type="text">Raymond Chen (The Old New Thing).</summary>
-  </entry>
-  <entry>
-    <id>https://www.youtube.com/watch?v=6DPaNzHxq-w</id>
-    <title>The Best Sign That Apple Has iPhone Duo Production Ramped Up: TV Commercials — John Gruber</title>
-    <link href="https://www.youtube.com/watch?v=6DPaNzHxq-w" rel="alternate" type="text/html" />
-    <updated>2026-12-15T18:26:01Z</updated>
-    <published>2026-12-15T18:26:01Z</published>
-    <author>
-      <name>John Gruber</name>
-      <uri>https://daringfireball.net/</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology researcher" />
-    <summary type="text">John Gruber (Daring Fireball).</summary>
-  </entry>
-  <entry>
-    <id>https://daringfireball.net/linked/2026/12/14/siri-ai-273-updates</id>
-    <title>By the Way, Those Siri AI By-the-Way’s Suck — John Gruber</title>
-    <link href="https://daringfireball.net/linked/2026/12/14/siri-ai-273-updates" rel="alternate" type="text/html" />
-    <updated>2026-12-15T01:05:24Z</updated>
-    <published>2026-12-15T01:05:24Z</published>
-    <author>
-      <name>John Gruber</name>
-      <uri>https://daringfireball.net/</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology researcher" />
-    <summary type="text">John Gruber (Daring Fireball).</summary>
-  </entry>
-  <entry>
-    <id>https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/</id>
-    <title>Apple Begins Mac Mini Final Assembly in Houston — John Gruber</title>
-    <link href="https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/" rel="alternate" type="text/html" />
-    <updated>2026-12-15T19:50:58Z</updated>
-    <published>2026-12-15T19:50:58Z</published>
     <author>
       <name>John Gruber</name>
       <uri>https://daringfireball.net/</uri>

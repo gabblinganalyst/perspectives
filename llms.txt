@@ -2,10 +2,10 @@
 
 > A collection of metadata for insightful perspectives from people with a focus on technology.
 
-Last updated: 2026-12-29 15:48:20 SGT
-Writers in scope: 56
-Writers not yet tracked (0 blog posts): 9
-Indexed works: 86
+Last updated: 2026-12-30 00:17:09 SGT
+Writers in scope: 58
+Writers not yet tracked (0 blog posts): 10
+Indexed works: 82
 
 ## Machine-Readable Endpoints
 
@@ -45,6 +45,7 @@ Indexed works: 86
 - John Gruber: https://daringfireball.net/
 - Joshua Saxe: https://joshuasaxe181906.substack.com/
 - Kingston Kuan: https://kingstonkuan.com/blog
+- Kipply: https://kipp.ly/archive
 - Lauren Tan: https://www.no.lol/
 - Lucas Beyer: https://lucasb.eyer.be/#articles
 - Marc Andreessen: https://pmarca.substack.com/
@@ -70,6 +71,7 @@ Indexed works: 86
 - Sunnie Kapar: https://sunniekapar.com/
 - Sylvia Look: https://sylvialook.medium.com/
 - Thor Schaeff: https://thorweb.dev/blog/introduction
+- Victoria Krakovna: https://vkrakovna.wordpress.com/blog/
 - Xe Iaso: https://xeiaso.net/
 - Yi Tay: https://www.yitay.net/blog
 
@@ -77,6 +79,7 @@ Indexed works: 86
 
 - Anne Ouyang: https://anneouyang.com/
 - Azalia Mirhoseini: https://www.azaliamirhoseini.com/
+- François Costa: https://francois141.github.io/blog/
 - Jon Saad-Falcon: https://jonsaadfalcon.com/
 - Jordan Juravsky: https://www.jordanjuravsky.com/
 - Mark Chen: https://mychern.github.io/#about

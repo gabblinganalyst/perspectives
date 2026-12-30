@@ -3,9 +3,148 @@
   <title>Perspectives</title>
   <subtitle>A collection of metadata for insightful perspectives from people with a focus on technology.</subtitle>
   <id>https://gabblinganalyst.github.io/perspectives/</id>
-  <updated>2026-12-29T16:18:06Z</updated>
+  <updated>2026-12-30T04:17:22Z</updated>
   <link href="https://gabblinganalyst.github.io/perspectives/" rel="alternate" type="text/html" />
   <link href="https://gabblinganalyst.github.io/perspectives/feed.xml" rel="self" type="application/atom+xml" />
+  <entry>
+    <id>https://simonwillison.net/2026/Dec/30/amos-wenger/</id>
+    <title>Quoting Amos Wenger — Simon Willison</title>
+    <link href="https://simonwillison.net/2026/Dec/30/amos-wenger/" rel="alternate" type="text/html" />
+    <updated>2026-12-30T01:19:23Z</updated>
+    <published>2026-12-30T01:19:23Z</published>
+    <author>
+      <name>Simon Willison</name>
+      <uri>https://simonwillison.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
+  </entry>
+  <entry>
+    <id>https://simonwillison.net/2026/Dec/30/jarvis/</id>
+    <title>Jarvis — Simon Willison</title>
+    <link href="https://simonwillison.net/2026/Dec/30/jarvis/" rel="alternate" type="text/html" />
+    <updated>2026-12-30T01:28:11Z</updated>
+    <published>2026-12-30T01:28:11Z</published>
+    <author>
+      <name>Simon Willison</name>
+      <uri>https://simonwillison.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
+  </entry>
+  <entry>
+    <id>https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?unlocked_article_code=1.blE.gpBc.v_bp7RVyahCd</id>
+    <title>I Agree With This Part: ‘Humans Are So Stupid’ — John Gruber</title>
+    <link href="https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?unlocked_article_code=1.blE.gpBc.v_bp7RVyahCd" rel="alternate" type="text/html" />
+    <updated>2026-12-30T00:22:22Z</updated>
+    <published>2026-12-30T00:22:22Z</published>
+    <author>
+      <name>John Gruber</name>
+      <uri>https://daringfireball.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">John Gruber (Daring Fireball).</summary>
+  </entry>
+  <entry>
+    <id>https://matklad.github.io/2026/12/30/history-of-human-condition.html</id>
+    <title>A Brief History of Human Condition — Alex Kladov (matklad)</title>
+    <link href="https://matklad.github.io/2026/12/30/history-of-human-condition.html" rel="alternate" type="text/html" />
+    <updated>2026-12-30T00:00:00Z</updated>
+    <published>2026-12-30T00:00:00Z</published>
+    <author>
+      <name>Alex Kladov (matklad)</name>
+      <uri>https://matklad.github.io/</uri>
+    </author>
+    <category term="Technology builder" />
+    <summary type="text">Alex Kladov (matklad) (matklad).</summary>
+  </entry>
+  <entry>
+    <id>https://daringfireball.net/2026/12/anthropic_claude_spyware</id>
+    <title>★ Anthropic Removes Spyware Keylogger From Claude Desktop App, for Both Mac and Windows, After It Was Discovered — John Gruber</title>
+    <link href="https://daringfireball.net/2026/12/anthropic_claude_spyware" rel="alternate" type="text/html" />
+    <updated>2026-12-29T18:00:28Z</updated>
+    <published>2026-12-29T18:00:28Z</published>
+    <author>
+      <name>John Gruber</name>
+      <uri>https://daringfireball.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">John Gruber (Daring Fireball).</summary>
+  </entry>
+  <entry>
+    <id>https://support.apple.com/guide/iphone/use-standby-iph878d77632/ios</id>
+    <title>You Can’t Reorder StandBy Faces, Either — John Gruber</title>
+    <link href="https://support.apple.com/guide/iphone/use-standby-iph878d77632/ios" rel="alternate" type="text/html" />
+    <updated>2026-12-29T21:40:13Z</updated>
+    <published>2026-12-29T21:40:13Z</published>
+    <author>
+      <name>John Gruber</name>
+      <uri>https://daringfireball.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">John Gruber (Daring Fireball).</summary>
+  </entry>
+  <entry>
+    <id>https://www.linkedin.com/feed/update/urn:li:activity:7540331406317715456/</id>
+    <title>Trust in Claude Is Eroding — John Gruber</title>
+    <link href="https://www.linkedin.com/feed/update/urn:li:activity:7540331406317715456/" rel="alternate" type="text/html" />
+    <updated>2026-12-29T18:33:42Z</updated>
+    <published>2026-12-29T18:33:42Z</published>
+    <author>
+      <name>John Gruber</name>
+      <uri>https://daringfireball.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">John Gruber (Daring Fireball).</summary>
+  </entry>
+  <entry>
+    <id>https://mbbischoff.com/radars/FB26086302/</id>
+    <title>There’s No Way to Rearrange iOS Lock Screens, and Clearly There Ought to Be — John Gruber</title>
+    <link href="https://mbbischoff.com/radars/FB26086302/" rel="alternate" type="text/html" />
+    <updated>2026-12-29T18:57:06Z</updated>
+    <published>2026-12-29T18:57:06Z</published>
+    <author>
+      <name>John Gruber</name>
+      <uri>https://daringfireball.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">John Gruber (Daring Fireball).</summary>
+  </entry>
+  <entry>
+    <id>https://mjtsai.com/blog/2026/12/28/1password-breach/</id>
+    <title>Follow-Up on Last Month’s 1Password Breach — John Gruber</title>
+    <link href="https://mjtsai.com/blog/2026/12/28/1password-breach/" rel="alternate" type="text/html" />
+    <updated>2026-12-29T18:36:42Z</updated>
+    <published>2026-12-29T18:36:42Z</published>
+    <author>
+      <name>John Gruber</name>
+      <uri>https://daringfireball.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">John Gruber (Daring Fireball).</summary>
+  </entry>
+  <entry>
+    <id>https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/</id>
+    <title>Datasette video advent calendar retrospective — Simon Willison</title>
+    <link href="https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/" rel="alternate" type="text/html" />
+    <updated>2026-12-29T20:24:35Z</updated>
+    <published>2026-12-29T20:24:35Z</published>
+    <author>
+      <name>Simon Willison</name>
+      <uri>https://simonwillison.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
+  </entry>
   <entry>
     <id>https://blog.redwoodresearch.org/p/my-personal-takes-on-metrs-alignment</id>
     <title>How Anthropic Runs — John Gruber</title>

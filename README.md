@@ -1,6 +1,6 @@
 # Perspectives
 
-![Last updated 2026-12-30 00:17:09 SGT](badges/last-updated-2026-12-30.svg)
+![Last updated 2026-12-30 12:16:25 SGT](badges/last-updated-2026-12-30.svg)
 
 ## Disclaimer
 
@@ -13,7 +13,7 @@ A collection of metadata for insightful perspectives from people with a focus on
 The written works of [58](https://gabblinganalyst.github.io/perspectives/writers.html) individuals are within scope.
 
 1. Here are the people channels
-    * Technology Perspectives: [58 individuals, 82 written works](https://gabblinganalyst.github.io/perspectives/)
+    * Technology Perspectives: [58 individuals, 92 written works](https://gabblinganalyst.github.io/perspectives/)
 2. Here are the programmable agent channels
     * Atom 1.0 Feed: [`feed.xml`](https://gabblinganalyst.github.io/perspectives/feed.xml)
     * Structured Posts JSON: [`data/posts.json`](https://gabblinganalyst.github.io/perspectives/data/posts.json)

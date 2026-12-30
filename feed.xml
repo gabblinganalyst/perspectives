@@ -3,9 +3,23 @@
   <title>Perspectives</title>
   <subtitle>A collection of metadata for insightful perspectives from people with a focus on technology.</subtitle>
   <id>https://gabblinganalyst.github.io/perspectives/</id>
-  <updated>2026-12-30T04:17:22Z</updated>
+  <updated>2026-12-30T16:18:23Z</updated>
   <link href="https://gabblinganalyst.github.io/perspectives/" rel="alternate" type="text/html" />
   <link href="https://gabblinganalyst.github.io/perspectives/feed.xml" rel="self" type="application/atom+xml" />
+  <entry>
+    <id>https://simonwillison.net/2026/Dec/30/helen-toner/</id>
+    <title>Quoting Helen Toner — Simon Willison</title>
+    <link href="https://simonwillison.net/2026/Dec/30/helen-toner/" rel="alternate" type="text/html" />
+    <updated>2026-12-30T12:44:22Z</updated>
+    <published>2026-12-30T12:44:22Z</published>
+    <author>
+      <name>Simon Willison</name>
+      <uri>https://simonwillison.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
+  </entry>
   <entry>
     <id>https://simonwillison.net/2026/Dec/30/amos-wenger/</id>
     <title>Quoting Amos Wenger — Simon Willison</title>
@@ -1184,102 +1198,5 @@
     <category term="Technology financier" />
     <category term="Technology builder" />
     <summary type="text">Elad Gil (Elad Blog).</summary>
-  </entry>
-  <entry>
-    <id>https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/</id>
-    <title>xkcd 3338: Internet Friends — Simon Willison</title>
-    <link href="https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/" rel="alternate" type="text/html" />
-    <updated>2026-12-16T22:17:40Z</updated>
-    <published>2026-12-16T22:17:40Z</published>
-    <author>
-      <name>Simon Willison</name>
-      <uri>https://simonwillison.net/</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology researcher" />
-    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
-  </entry>
-  <entry>
-    <id>https://simonwillison.net/2026/Dec/16/datasette-enrichments/</id>
-    <title>Datasette Enrichments (Datasette Advent Day 16) — Simon Willison</title>
-    <link href="https://simonwillison.net/2026/Dec/16/datasette-enrichments/" rel="alternate" type="text/html" />
-    <updated>2026-12-16T23:54:15Z</updated>
-    <published>2026-12-16T23:54:15Z</published>
-    <author>
-      <name>Simon Willison</name>
-      <uri>https://simonwillison.net/</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology researcher" />
-    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
-  </entry>
-  <entry>
-    <id>https://simonwillison.net/2026/Dec/16/datasette/</id>
-    <title>datasette 1.0a49 — Simon Willison</title>
-    <link href="https://simonwillison.net/2026/Dec/16/datasette/" rel="alternate" type="text/html" />
-    <updated>2026-12-16T05:30:37Z</updated>
-    <published>2026-12-16T05:30:37Z</published>
-    <author>
-      <name>Simon Willison</name>
-      <uri>https://simonwillison.net/</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology researcher" />
-    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
-  </entry>
-  <entry>
-    <id>https://simonwillison.net/2026/Dec/16/sighting-420517649/</id>
-    <title>California Brown Pelican — Simon Willison</title>
-    <link href="https://simonwillison.net/2026/Dec/16/sighting-420517649/" rel="alternate" type="text/html" />
-    <updated>2026-12-16T16:35:00Z</updated>
-    <published>2026-12-16T16:35:00Z</published>
-    <author>
-      <name>Simon Willison</name>
-      <uri>https://simonwillison.net/</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology researcher" />
-    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
-  </entry>
-  <entry>
-    <id>https://devblogs.microsoft.com/oldnewthing/20261216-00/?p=112957/</id>
-    <title>How can my top-level window intercept all keyboard messages destinated for child windows? — Raymond Chen</title>
-    <link href="https://devblogs.microsoft.com/oldnewthing/20261216-00/?p=112957/" rel="alternate" type="text/html" />
-    <updated>2026-12-16T15:00:00Z</updated>
-    <published>2026-12-16T15:00:00Z</published>
-    <author>
-      <name>Raymond Chen</name>
-      <uri>https://devblogs.microsoft.com/oldnewthing/</uri>
-    </author>
-    <category term="Technology builder" />
-    <summary type="text">Raymond Chen (The Old New Thing).</summary>
-  </entry>
-  <entry>
-    <id>https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx</id>
-    <title>Apple + Micron, Sitting in a Tree — John Gruber</title>
-    <link href="https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx" rel="alternate" type="text/html" />
-    <updated>2026-12-16T16:40:53Z</updated>
-    <published>2026-12-16T16:40:53Z</published>
-    <author>
-      <name>John Gruber</name>
-      <uri>https://daringfireball.net/</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology researcher" />
-    <summary type="text">John Gruber (Daring Fireball).</summary>
-  </entry>
-  <entry>
-    <id>https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on?view_token=eyJhbGciOiJIUzI1NiJ9.eyJpZCI6IjFFNUVwNmh0TnIiLCJwIjoiL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTY5MTkvY2hhdGdwdC1za3lkaXZlLXZvaWNlLWNvbnRyb2wtaGFuZHMtb24iLCJleHAiOjE3OTgwODQxMjgsImlhdCI6MTc5NzY1MjEyOH0.rsKovBBW-zo1zE7hBT9GXtgfi-1-bs-zPAsuRB_E-go</id>
-    <title>Allison Johnson on What It’s Like Using ChatGPT’s Skydive — John Gruber</title>
-    <link href="https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on?view_token=eyJhbGciOiJIUzI1NiJ9.eyJpZCI6IjFFNUVwNmh0TnIiLCJwIjoiL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTY5MTkvY2hhdGdwdC1za3lkaXZlLXZvaWNlLWNvbnRyb2wtaGFuZHMtb24iLCJleHAiOjE3OTgwODQxMjgsImlhdCI6MTc5NzY1MjEyOH0.rsKovBBW-zo1zE7hBT9GXtgfi-1-bs-zPAsuRB_E-go" rel="alternate" type="text/html" />
-    <updated>2026-12-16T23:46:41Z</updated>
-    <published>2026-12-16T23:46:41Z</published>
-    <author>
-      <name>John Gruber</name>
-      <uri>https://daringfireball.net/</uri>
-    </author>
-    <category term="Technology builder" />
-    <category term="Technology researcher" />
-    <summary type="text">John Gruber (Daring Fireball).</summary>
   </entry>
 </feed>

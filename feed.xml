@@ -3,9 +3,79 @@
   <title>Perspectives</title>
   <subtitle>A collection of metadata for insightful perspectives from people with a focus on technology.</subtitle>
   <id>https://gabblinganalyst.github.io/perspectives/</id>
-  <updated>2026-12-30T16:18:23Z</updated>
+  <updated>2026-12-31T04:17:32Z</updated>
   <link href="https://gabblinganalyst.github.io/perspectives/" rel="alternate" type="text/html" />
   <link href="https://gabblinganalyst.github.io/perspectives/feed.xml" rel="self" type="application/atom+xml" />
+  <entry>
+    <id>https://talkingpointsmemo.com/edblog/clear-and-present-danger-the-ai-broligarchy/sharetoken/55f8c471-9d85-4531-891b-8bff8e26565a</id>
+    <title>‘Clear and Present Danger: The AI Broligarchy’ — John Gruber</title>
+    <link href="https://talkingpointsmemo.com/edblog/clear-and-present-danger-the-ai-broligarchy/sharetoken/55f8c471-9d85-4531-891b-8bff8e26565a" rel="alternate" type="text/html" />
+    <updated>2026-12-30T18:18:04Z</updated>
+    <published>2026-12-30T18:18:04Z</published>
+    <author>
+      <name>John Gruber</name>
+      <uri>https://daringfireball.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">John Gruber (Daring Fireball).</summary>
+  </entry>
+  <entry>
+    <id>https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html?unlocked_article_code=1.b1E.GDq8.KX1rPBIQ4Mn3</id>
+    <title>The New York Times on SpaceX Distilling Claude to Train Grok on Programming Tasks — John Gruber</title>
+    <link href="https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html?unlocked_article_code=1.b1E.GDq8.KX1rPBIQ4Mn3" rel="alternate" type="text/html" />
+    <updated>2026-12-30T22:30:23Z</updated>
+    <published>2026-12-30T22:30:23Z</published>
+    <author>
+      <name>John Gruber</name>
+      <uri>https://daringfireball.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">John Gruber (Daring Fireball).</summary>
+  </entry>
+  <entry>
+    <id>https://www.curbcuts.co/blog/2026-12-21-emx7fbypzoobjghkpmud9944bguufe</id>
+    <title>The Bull Case for Siri Recap and Live Rewind — John Gruber</title>
+    <link href="https://www.curbcuts.co/blog/2026-12-21-emx7fbypzoobjghkpmud9944bguufe" rel="alternate" type="text/html" />
+    <updated>2026-12-30T17:27:23Z</updated>
+    <published>2026-12-30T17:27:23Z</published>
+    <author>
+      <name>John Gruber</name>
+      <uri>https://daringfireball.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">John Gruber (Daring Fireball).</summary>
+  </entry>
+  <entry>
+    <id>https://xeiaso.net/blog/2026/anubis-steam-deck/</id>
+    <title>How to install Anubis on SteamOS — Xe Iaso</title>
+    <link href="https://xeiaso.net/blog/2026/anubis-steam-deck/" rel="alternate" type="text/html" />
+    <updated>2026-12-30T00:00:00Z</updated>
+    <published>2026-12-30T00:00:00Z</published>
+    <author>
+      <name>Xe Iaso</name>
+      <uri>https://xeiaso.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology seller" />
+    <summary type="text">Xe Iaso (Xe Iaso).</summary>
+  </entry>
+  <entry>
+    <id>https://www.propublica.org/article/david-ortiz-interview-dominican-baseball-santo-caraballo?ref=cupofcoffeenews.com</id>
+    <title>David Ortiz, Red Sox Legend, Embroiled in Usury Partnership Scamming Dominican Teens Out of Millions — John Gruber</title>
+    <link href="https://www.propublica.org/article/david-ortiz-interview-dominican-baseball-santo-caraballo?ref=cupofcoffeenews.com" rel="alternate" type="text/html" />
+    <updated>2026-12-30T16:55:03Z</updated>
+    <published>2026-12-30T16:55:03Z</published>
+    <author>
+      <name>John Gruber</name>
+      <uri>https://daringfireball.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">John Gruber (Daring Fireball).</summary>
+  </entry>
   <entry>
     <id>https://simonwillison.net/2026/Dec/30/helen-toner/</id>
     <title>Quoting Helen Toner — Simon Willison</title>

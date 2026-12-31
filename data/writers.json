@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "run_id": "run_20261231T041631Z_cc06df9f",
-  "generated_at_utc": "2026-12-31 04:16:31 UTC",
-  "generated_at_sgt": "2026-12-31 12:16:31",
-  "total_writers": 68,
-  "tracked_writers_count": 58,
-  "untracked_zero_posts_count": 10,
+  "run_id": "run_20261231T161723Z_dd1f3ed3",
+  "generated_at_utc": "2026-12-31 16:17:23 UTC",
+  "generated_at_sgt": "2027-01-01 00:17:23",
+  "total_writers": 71,
+  "tracked_writers_count": 59,
+  "untracked_zero_posts_count": 12,
   "frequent_publisher_rule": {
     "period_calendar_days": 28,
     "cadence_calendar_days": 7,
@@ -347,6 +347,25 @@
       "publisher_frequency": "Infrequent publisher"
     },
     {
+      "id": "daren",
+      "name": "Daren",
+      "blog_name": "hey, i'm daren!",
+      "blog_url": "https://daren.sg/blogs",
+      "technology_ecosystem_role_category": "Technology builder",
+      "tier": "NO_BLOG_POSTS",
+      "endpoint_url": "https://daren.sg/blogs",
+      "show_by_default": true,
+      "primary_role": "Technology builder",
+      "roles": [
+        "Technology builder"
+      ],
+      "has_blog_posts": false,
+      "posts_28d_count": 0,
+      "posts_per_7d": 0.0,
+      "is_frequent_publisher": false,
+      "publisher_frequency": "Infrequent publisher"
+    },
+    {
       "id": "edward_z_yang",
       "name": "Edward Z. Yang",
       "blog_name": "ezyang's blog",
@@ -381,8 +400,8 @@
         "Technology builder"
       ],
       "has_blog_posts": true,
-      "posts_28d_count": 2,
-      "posts_per_7d": 0.5,
+      "posts_28d_count": 1,
+      "posts_per_7d": 0.25,
       "is_frequent_publisher": false,
       "publisher_frequency": "Infrequent publisher"
     },
@@ -478,8 +497,8 @@
         "Technology builder"
       ],
       "has_blog_posts": true,
-      "posts_28d_count": 1,
-      "posts_per_7d": 0.25,
+      "posts_28d_count": 0,
+      "posts_per_7d": 0.0,
       "is_frequent_publisher": false,
       "publisher_frequency": "Infrequent publisher"
     },
@@ -497,8 +516,8 @@
         "Technology builder"
       ],
       "has_blog_posts": true,
-      "posts_28d_count": 2,
-      "posts_per_7d": 0.5,
+      "posts_28d_count": 1,
+      "posts_per_7d": 0.25,
       "is_frequent_publisher": false,
       "publisher_frequency": "Infrequent publisher"
     },
@@ -635,8 +654,8 @@
         "Technology researcher"
       ],
       "has_blog_posts": true,
-      "posts_28d_count": 61,
-      "posts_per_7d": 15.25,
+      "posts_28d_count": 62,
+      "posts_per_7d": 15.5,
       "is_frequent_publisher": true,
       "publisher_frequency": "Frequent publisher"
     },
@@ -695,8 +714,8 @@
         "Technology researcher"
       ],
       "has_blog_posts": true,
-      "posts_28d_count": 1,
-      "posts_per_7d": 0.25,
+      "posts_28d_count": 2,
+      "posts_per_7d": 0.5,
       "is_frequent_publisher": false,
       "publisher_frequency": "Infrequent publisher"
     },
@@ -1072,6 +1091,26 @@
       "publisher_frequency": "Infrequent publisher"
     },
     {
+      "id": "rohin_shah",
+      "name": "Rohin Shah",
+      "blog_name": "Blog – Rohin Shah",
+      "blog_url": "https://rohinshah.com/blog/",
+      "technology_ecosystem_role_category": "Technology researcher, Technology builder",
+      "tier": "NO_BLOG_POSTS",
+      "endpoint_url": "https://rohinshah.com/blog/",
+      "show_by_default": true,
+      "primary_role": "Technology researcher",
+      "roles": [
+        "Technology researcher",
+        "Technology builder"
+      ],
+      "has_blog_posts": false,
+      "posts_28d_count": 0,
+      "posts_per_7d": 0.0,
+      "is_frequent_publisher": false,
+      "publisher_frequency": "Infrequent publisher"
+    },
+    {
       "id": "salvatore_sanfilippo",
       "name": "Salvatore Sanfilippo (antirez)",
       "blog_name": "antirez",
@@ -1124,10 +1163,10 @@
         "Technology builder"
       ],
       "has_blog_posts": true,
-      "posts_28d_count": 8,
-      "posts_per_7d": 2.0,
-      "is_frequent_publisher": true,
-      "publisher_frequency": "Frequent publisher"
+      "posts_28d_count": 7,
+      "posts_per_7d": 1.75,
+      "is_frequent_publisher": false,
+      "publisher_frequency": "Infrequent publisher"
     },
     {
       "id": "seil_kang",
@@ -1143,6 +1182,26 @@
         "Technology researcher"
       ],
       "has_blog_posts": false,
+      "posts_28d_count": 0,
+      "posts_per_7d": 0.0,
+      "is_frequent_publisher": false,
+      "publisher_frequency": "Infrequent publisher"
+    },
+    {
+      "id": "shawn_tan",
+      "name": "Shawn Tan",
+      "blog_name": "When Trees Fall",
+      "blog_url": "https://blog.wtf.sg/",
+      "technology_ecosystem_role_category": "Technology builder, Technology researcher",
+      "tier": "RSS_ATOM",
+      "endpoint_url": "https://blog.wtf.sg/index.xml",
+      "show_by_default": true,
+      "primary_role": "Technology builder",
+      "roles": [
+        "Technology builder",
+        "Technology researcher"
+      ],
+      "has_blog_posts": true,
       "posts_28d_count": 0,
       "posts_per_7d": 0.0,
       "is_frequent_publisher": false,
@@ -1379,8 +1438,8 @@
         "Technology researcher"
       ],
       "has_blog_posts": true,
-      "posts_28d_count": 1,
-      "posts_per_7d": 0.25,
+      "posts_28d_count": 2,
+      "posts_per_7d": 0.5,
       "is_frequent_publisher": false,
       "publisher_frequency": "Infrequent publisher"
     }

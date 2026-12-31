@@ -2,10 +2,10 @@
 
 > A collection of metadata for insightful perspectives from people with a focus on technology.
 
-Last updated: 2026-12-31 12:16:31 SGT
-Writers in scope: 58
-Writers not yet tracked (0 blog posts): 10
-Indexed works: 91
+Last updated: 2027-01-01 00:17:23 SGT
+Writers in scope: 59
+Writers not yet tracked (0 blog posts): 12
+Indexed works: 84
 
 ## Machine-Readable Endpoints
 
@@ -64,6 +64,7 @@ Indexed works: 91
 - Salvatore Sanfilippo (antirez): https://antirez.com/
 - Satya Nadella: https://snscratchpad.com/
 - Sean Goedecke: https://www.seangoedecke.com/
+- Shawn Tan: https://blog.wtf.sg/
 - Shengzhe: https://shengzhe.ai/posts/
 - Shreya Shankar: https://www.sh-reya.com/blog
 - Simon Willison: https://simonwillison.net/
@@ -79,11 +80,13 @@ Indexed works: 91
 
 - Anne Ouyang: https://anneouyang.com/
 - Azalia Mirhoseini: https://www.azaliamirhoseini.com/
+- Daren: https://daren.sg/blogs
 - François Costa: https://francois141.github.io/blog/
 - Jon Saad-Falcon: https://jonsaadfalcon.com/
 - Jordan Juravsky: https://www.jordanjuravsky.com/
 - Mark Chen: https://mychern.github.io/#about
 - Miria Feng: https://miria00.github.io/miria/
+- Rohin Shah: https://rohinshah.com/blog/
 - Seil Kang: https://seilk.github.io/
 - Shayan Talaei: https://shayantalaei.com/
 - Tarun Suresh: https://tarsur909.github.io/

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "run_id": "run_20261231T161723Z_dd1f3ed3",
-  "generated_at_utc": "2026-12-31 16:17:23 UTC",
-  "generated_at_sgt": "2027-01-01 00:17:23",
+  "run_id": "run_20270101T041722Z_f85f9e75",
+  "generated_at_utc": "2027-01-01 04:17:22 UTC",
+  "generated_at_sgt": "2027-01-01 12:17:22",
   "total_writers": 71,
   "tracked_writers_count": 59,
   "untracked_zero_posts_count": 12,
@@ -419,8 +419,8 @@
         "Technology builder"
       ],
       "has_blog_posts": true,
-      "posts_28d_count": 1,
-      "posts_per_7d": 0.25,
+      "posts_28d_count": 2,
+      "posts_per_7d": 0.5,
       "is_frequent_publisher": false,
       "publisher_frequency": "Infrequent publisher"
     },
@@ -478,8 +478,8 @@
         "Technology builder"
       ],
       "has_blog_posts": true,
-      "posts_28d_count": 1,
-      "posts_per_7d": 0.25,
+      "posts_28d_count": 2,
+      "posts_per_7d": 0.5,
       "is_frequent_publisher": false,
       "publisher_frequency": "Infrequent publisher"
     },
@@ -654,8 +654,8 @@
         "Technology researcher"
       ],
       "has_blog_posts": true,
-      "posts_28d_count": 62,
-      "posts_per_7d": 15.5,
+      "posts_28d_count": 63,
+      "posts_per_7d": 15.75,
       "is_frequent_publisher": true,
       "publisher_frequency": "Frequent publisher"
     },
@@ -890,8 +890,8 @@
         "Technology builder"
       ],
       "has_blog_posts": true,
-      "posts_28d_count": 3,
-      "posts_per_7d": 0.75,
+      "posts_28d_count": 4,
+      "posts_per_7d": 1.0,
       "is_frequent_publisher": false,
       "publisher_frequency": "Infrequent publisher"
     },
@@ -1027,8 +1027,8 @@
         "Technology seller"
       ],
       "has_blog_posts": true,
-      "posts_28d_count": 0,
-      "posts_per_7d": 0.0,
+      "posts_28d_count": 1,
+      "posts_per_7d": 0.25,
       "is_frequent_publisher": false,
       "publisher_frequency": "Infrequent publisher"
     },
@@ -1163,10 +1163,10 @@
         "Technology builder"
       ],
       "has_blog_posts": true,
-      "posts_28d_count": 7,
-      "posts_per_7d": 1.75,
-      "is_frequent_publisher": false,
-      "publisher_frequency": "Infrequent publisher"
+      "posts_28d_count": 8,
+      "posts_per_7d": 2.0,
+      "is_frequent_publisher": true,
+      "publisher_frequency": "Frequent publisher"
     },
     {
       "id": "seil_kang",
@@ -1280,8 +1280,8 @@
         "Technology researcher"
       ],
       "has_blog_posts": true,
-      "posts_28d_count": 42,
-      "posts_per_7d": 10.5,
+      "posts_28d_count": 45,
+      "posts_per_7d": 11.25,
       "is_frequent_publisher": true,
       "publisher_frequency": "Frequent publisher"
     },

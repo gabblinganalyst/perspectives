@@ -3,9 +3,132 @@
   <title>Perspectives</title>
   <subtitle>A collection of metadata for insightful perspectives from people with a focus on technology.</subtitle>
   <id>https://gabblinganalyst.github.io/perspectives/</id>
-  <updated>2026-12-31T16:18:20Z</updated>
+  <updated>2027-01-01T04:18:20Z</updated>
   <link href="https://gabblinganalyst.github.io/perspectives/" rel="alternate" type="text/html" />
   <link href="https://gabblinganalyst.github.io/perspectives/feed.xml" rel="self" type="application/atom+xml" />
+  <entry>
+    <id>https://blog.coredump.cx/p/the-rest-is-noise</id>
+    <title>The rest is noise — Michal Zalewski (lcamtuf)</title>
+    <link href="https://blog.coredump.cx/p/the-rest-is-noise" rel="alternate" type="text/html" />
+    <updated>2027-01-01T01:18:23Z</updated>
+    <published>2027-01-01T01:18:23Z</published>
+    <author>
+      <name>Michal Zalewski (lcamtuf)</name>
+      <uri>https://lcamtuf.substack.com/</uri>
+    </author>
+    <category term="Technology researcher" />
+    <category term="Technology builder" />
+    <summary type="text">Michal Zalewski (lcamtuf) (lcamtuf's thing).</summary>
+  </entry>
+  <entry>
+    <id>https://eli.thegreenplace.net/2026/summary-of-reading-october-december-2026/</id>
+    <title>Summary of reading: October - December 2026 — Eli Bendersky</title>
+    <link href="https://eli.thegreenplace.net/2026/summary-of-reading-october-december-2026/" rel="alternate" type="text/html" />
+    <updated>2027-01-01T01:06:00Z</updated>
+    <published>2027-01-01T01:06:00Z</published>
+    <author>
+      <name>Eli Bendersky</name>
+      <uri>https://eli.thegreenplace.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <summary type="text">Eli Bendersky (Eli Bendersky's website).</summary>
+  </entry>
+  <entry>
+    <id>https://simonwillison.net/2027/Jan/1/ben-collins/</id>
+    <title>Quoting Ben Collins — Simon Willison</title>
+    <link href="https://simonwillison.net/2027/Jan/1/ben-collins/" rel="alternate" type="text/html" />
+    <updated>2027-01-01T01:39:12Z</updated>
+    <published>2027-01-01T01:39:12Z</published>
+    <author>
+      <name>Simon Willison</name>
+      <uri>https://simonwillison.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
+  </entry>
+  <entry>
+    <id>https://seangoedecke.com/moral-mazes/</id>
+    <title>Moral mazes in big tech companies — Sean Goedecke</title>
+    <link href="https://seangoedecke.com/moral-mazes/" rel="alternate" type="text/html" />
+    <updated>2027-01-01T00:00:00Z</updated>
+    <published>2027-01-01T00:00:00Z</published>
+    <author>
+      <name>Sean Goedecke</name>
+      <uri>https://www.seangoedecke.com/</uri>
+    </author>
+    <category term="Technology builder" />
+    <summary type="text">Sean Goedecke (Sean Goedecke).</summary>
+  </entry>
+  <entry>
+    <id>https://daringfireball.net/2026/12/the_ten_badge_commandments</id>
+    <title>★ The Ten Badge Commandments — John Gruber</title>
+    <link href="https://daringfireball.net/2026/12/the_ten_badge_commandments" rel="alternate" type="text/html" />
+    <updated>2026-12-31T20:25:47Z</updated>
+    <published>2026-12-31T20:25:47Z</published>
+    <author>
+      <name>John Gruber</name>
+      <uri>https://daringfireball.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">John Gruber (Daring Fireball).</summary>
+  </entry>
+  <entry>
+    <id>https://simonwillison.net/2026/Dec/31/unkernel/</id>
+    <title>unkernel — Simon Willison</title>
+    <link href="https://simonwillison.net/2026/Dec/31/unkernel/" rel="alternate" type="text/html" />
+    <updated>2026-12-31T23:47:39Z</updated>
+    <published>2026-12-31T23:47:39Z</published>
+    <author>
+      <name>Simon Willison</name>
+      <uri>https://simonwillison.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
+  </entry>
+  <entry>
+    <id>https://evanhahn.com/notes-from-december-2026/</id>
+    <title>Notes from December 2026 — Evan Hahn</title>
+    <link href="https://evanhahn.com/notes-from-december-2026/" rel="alternate" type="text/html" />
+    <updated>2026-12-31T06:00:00Z</updated>
+    <published>2026-12-31T06:00:00Z</published>
+    <author>
+      <name>Evan Hahn</name>
+      <uri>https://evanhahn.com/</uri>
+    </author>
+    <category term="Technology builder" />
+    <summary type="text">Evan Hahn (Evan Hahn (dot com)).</summary>
+  </entry>
+  <entry>
+    <id>https://www.pawlean.com/posts/2026</id>
+    <title>I promise there is warmth — Pauline Bakhtiari (Pawlean)</title>
+    <link href="https://www.pawlean.com/posts/2026" rel="alternate" type="text/html" />
+    <updated>2026-12-31T00:00:00Z</updated>
+    <published>2026-12-31T00:00:00Z</published>
+    <author>
+      <name>Pauline Bakhtiari (Pawlean)</name>
+      <uri>https://www.pawlean.com/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology seller" />
+    <summary type="text">Pauline Bakhtiari (Pawlean) (The Internet of Pauline Bakhtiari).</summary>
+  </entry>
+  <entry>
+    <id>https://simonwillison.net/2026/Dec/31/grok-5-river-1/</id>
+    <title>Grok 5 and River-1-Base — Simon Willison</title>
+    <link href="https://simonwillison.net/2026/Dec/31/grok-5-river-1/" rel="alternate" type="text/html" />
+    <updated>2026-12-31T23:33:36Z</updated>
+    <published>2026-12-31T23:33:36Z</published>
+    <author>
+      <name>Simon Willison</name>
+      <uri>https://simonwillison.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
+  </entry>
   <entry>
     <id>https://kieranhealy.org/blog/archives/2026/12/31/cars-and-income-in-new-york-city/</id>
     <title>Kieran Healy: ‘Cars and Income in New York City’ — John Gruber</title>

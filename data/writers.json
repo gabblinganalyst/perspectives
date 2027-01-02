@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "run_id": "run_20270101T161709Z_e8ed7df9",
-  "generated_at_utc": "2027-01-01 16:17:09 UTC",
-  "generated_at_sgt": "2027-01-02 00:17:09",
+  "run_id": "run_20270102T041713Z_72f1c989",
+  "generated_at_utc": "2027-01-02 04:17:13 UTC",
+  "generated_at_sgt": "2027-01-02 12:17:13",
   "total_writers": 71,
   "tracked_writers_count": 59,
   "untracked_zero_posts_count": 12,
@@ -654,8 +654,8 @@
         "Technology researcher"
       ],
       "has_blog_posts": true,
-      "posts_28d_count": 63,
-      "posts_per_7d": 15.75,
+      "posts_28d_count": 65,
+      "posts_per_7d": 16.25,
       "is_frequent_publisher": true,
       "publisher_frequency": "Frequent publisher"
     },
@@ -1163,8 +1163,8 @@
         "Technology builder"
       ],
       "has_blog_posts": true,
-      "posts_28d_count": 8,
-      "posts_per_7d": 2.0,
+      "posts_28d_count": 9,
+      "posts_per_7d": 2.25,
       "is_frequent_publisher": true,
       "publisher_frequency": "Frequent publisher"
     },
@@ -1280,8 +1280,8 @@
         "Technology researcher"
       ],
       "has_blog_posts": true,
-      "posts_28d_count": 45,
-      "posts_per_7d": 11.25,
+      "posts_28d_count": 46,
+      "posts_per_7d": 11.5,
       "is_frequent_publisher": true,
       "publisher_frequency": "Frequent publisher"
     },

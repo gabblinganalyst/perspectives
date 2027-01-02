@@ -2,10 +2,10 @@
 
 > A collection of metadata for insightful perspectives from people with a focus on technology.
 
-Last updated: 2027-01-02 00:17:09 SGT
+Last updated: 2027-01-02 12:17:13 SGT
 Writers in scope: 59
 Writers not yet tracked (0 blog posts): 12
-Indexed works: 76
+Indexed works: 80
 
 ## Machine-Readable Endpoints
 

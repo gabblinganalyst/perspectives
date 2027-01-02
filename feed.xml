@@ -3,9 +3,64 @@
   <title>Perspectives</title>
   <subtitle>A collection of metadata for insightful perspectives from people with a focus on technology.</subtitle>
   <id>https://gabblinganalyst.github.io/perspectives/</id>
-  <updated>2027-01-01T16:18:07Z</updated>
+  <updated>2027-01-02T04:18:10Z</updated>
   <link href="https://gabblinganalyst.github.io/perspectives/" rel="alternate" type="text/html" />
   <link href="https://gabblinganalyst.github.io/perspectives/feed.xml" rel="self" type="application/atom+xml" />
+  <entry>
+    <id>https://seangoedecke.com/reasons-to-be-optimistic/</id>
+    <title>Ten reasons to be optimistic about software engineering and AI — Sean Goedecke</title>
+    <link href="https://seangoedecke.com/reasons-to-be-optimistic/" rel="alternate" type="text/html" />
+    <updated>2027-01-02T00:00:00Z</updated>
+    <published>2027-01-02T00:00:00Z</published>
+    <author>
+      <name>Sean Goedecke</name>
+      <uri>https://www.seangoedecke.com/</uri>
+    </author>
+    <category term="Technology builder" />
+    <summary type="text">Sean Goedecke (Sean Goedecke).</summary>
+  </entry>
+  <entry>
+    <id>https://quillette.com/2026/11/23/will-we-all-go-together-when-we-go-ai-alignment-scott-alexander-doomerism/</id>
+    <title>‘Will We All Go Together When We Go?’ — John Gruber</title>
+    <link href="https://quillette.com/2026/11/23/will-we-all-go-together-when-we-go-ai-alignment-scott-alexander-doomerism/" rel="alternate" type="text/html" />
+    <updated>2027-01-01T19:53:17Z</updated>
+    <published>2027-01-01T19:53:17Z</published>
+    <author>
+      <name>John Gruber</name>
+      <uri>https://daringfireball.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">John Gruber (Daring Fireball).</summary>
+  </entry>
+  <entry>
+    <id>https://matthewbutterick.com/chron/domination.html</id>
+    <title>Matthew Butterick: ‘Domination: A Contrarian View of AI Risk’ — John Gruber</title>
+    <link href="https://matthewbutterick.com/chron/domination.html" rel="alternate" type="text/html" />
+    <updated>2027-01-01T21:50:50Z</updated>
+    <published>2027-01-01T21:50:50Z</published>
+    <author>
+      <name>John Gruber</name>
+      <uri>https://daringfireball.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">John Gruber (Daring Fireball).</summary>
+  </entry>
+  <entry>
+    <id>https://simonwillison.net/2027/Jan/1/2026-in-llms/</id>
+    <title>2026 in LLMs: The year of tools in a loop — Simon Willison</title>
+    <link href="https://simonwillison.net/2027/Jan/1/2026-in-llms/" rel="alternate" type="text/html" />
+    <updated>2027-01-01T23:58:18Z</updated>
+    <published>2027-01-01T23:58:18Z</published>
+    <author>
+      <name>Simon Willison</name>
+      <uri>https://simonwillison.net/</uri>
+    </author>
+    <category term="Technology builder" />
+    <category term="Technology researcher" />
+    <summary type="text">Simon Willison (Simon Willison's Weblog).</summary>
+  </entry>
   <entry>
     <id>https://xania.org/202701/introducing-ooopsie?utm_source=feed&amp;utm_medium=rss</id>
     <title>Introducing OoOpsie — Matt Godbolt</title>
